@@ -1,0 +1,2501 @@
+customer_id,segment,churn_probability,retention_priority,total_spend,last_purchase_days,support_tickets
+10028,Loyal Customers,0.348,Low,10580.1,56,1
+10150,At Risk,0.348,Low,7626.3,73,1
+11481,At Risk,0.348,Low,7701.81,93,2
+11796,At Risk,0.348,Low,5525.72,77,1
+11851,At Risk,0.348,Low,4187.85,71,5
+11927,Potential Loyalists,0.348,Low,11364.66,123,1
+12373,Potential Loyalists,0.348,Low,8543.5,140,0
+10015,Champions,0.344,Low,18138.4,60,4
+10656,At Risk,0.344,Low,8514.72,111,0
+10956,Loyal Customers,0.344,Low,8220.35,13,1
+11273,Needs Attention,0.344,Low,3860.88,143,0
+11333,Loyal Customers,0.344,Low,13983.42,151,0
+11362,At Risk,0.344,Low,4230.9,69,2
+12057,Loyal Customers,0.344,Low,8512.07,92,3
+12191,Loyal Customers,0.344,Low,7485.8,33,4
+12467,Potential Loyalists,0.344,Low,9647.76,91,2
+10134,Needs Attention,0.34,Low,4792.41,138,1
+10191,Needs Attention,0.34,Low,2217.63,125,0
+10362,Loyal Customers,0.34,Low,13520.57,166,0
+10834,Potential Loyalists,0.34,Low,6028.7,62,1
+10933,Potential Loyalists,0.34,Low,7551.06,240,1
+11929,Potential Loyalists,0.34,Low,8973.96,75,0
+12112,Champions,0.34,Low,10651.9,18,2
+12183,Champions,0.34,Low,17836.48,99,5
+12230,Needs Attention,0.34,Low,3933.33,150,2
+12345,At Risk,0.34,Low,3280.88,46,3
+10189,Champions,0.336,Low,18161.44,45,2
+10325,Loyal Customers,0.336,Low,14405.58,185,1
+10458,Needs Attention,0.336,Low,2209.88,135,1
+10555,Loyal Customers,0.336,Low,14415.17,150,1
+11399,At Risk,0.336,Low,7860.09,137,0
+11785,At Risk,0.336,Low,6566.6,129,2
+11973,Loyal Customers,0.336,Low,10067.05,240,1
+12128,Needs Attention,0.336,Low,1411.26,154,0
+12152,Needs Attention,0.336,Low,2070.1,113,1
+12198,Loyal Customers,0.336,Low,8905.64,41,1
+10049,Potential Loyalists,0.332,Low,4505.78,25,1
+10052,Potential Loyalists,0.332,Low,6700.6,49,0
+10405,Potential Loyalists,0.332,Low,7707.48,64,0
+10469,At Risk,0.332,Low,3156.62,92,0
+10483,At Risk,0.332,Low,4287.56,104,0
+10749,Needs Attention,0.332,Low,5736.12,122,3
+11030,At Risk,0.332,Low,6311.28,137,0
+11339,Needs Attention,0.332,Low,2515.46,148,1
+11630,Potential Loyalists,0.332,Low,3466.76,38,0
+12290,Needs Attention,0.332,Low,3666.06,104,1
+11068,Potential Loyalists,0.328,Low,9385.85,153,2
+11284,Loyal Customers,0.328,Low,10970.61,114,0
+12281,Potential Loyalists,0.328,Low,7823.34,240,2
+12349,Champions,0.328,Low,11642.88,43,3
+12463,Loyal Customers,0.328,Low,6435.5,49,0
+10100,Loyal Customers,0.324,Low,11746.74,163,1
+10477,Loyal Customers,0.324,Low,15287.44,213,1
+10896,At Risk,0.324,Low,3591.24,135,3
+11061,Potential Loyalists,0.324,Low,8122.8,86,0
+11484,Potential Loyalists,0.324,Low,9888.28,99,1
+11669,At Risk,0.324,Low,4903.2,168,4
+12018,Loyal Customers,0.324,Low,19529.3,121,2
+12277,Potential Loyalists,0.324,Low,9748.05,108,1
+10822,At Risk,0.32,Low,4746.7,149,1
+11280,Needs Attention,0.32,Low,5082.36,107,2
+11323,Potential Loyalists,0.32,Low,8828.48,167,0
+11496,Champions,0.32,Low,10287.25,3,4
+11762,At Risk,0.32,Low,5047.17,43,3
+12188,Champions,0.32,Low,18408.32,49,0
+12375,Champions,0.32,Low,10682.16,29,1
+10457,At Risk,0.316,Low,7079.64,96,1
+10653,At Risk,0.316,Low,2596.12,92,2
+10871,At Risk,0.316,Low,2361.99,68,2
+10908,Potential Loyalists,0.316,Low,2970.25,57,2
+11301,Potential Loyalists,0.316,Low,7614.5,94,2
+11435,Potential Loyalists,0.316,Low,4276.8,95,4
+11441,Loyal Customers,0.316,Low,9510.84,90,1
+11487,At Risk,0.316,Low,2975.0,75,0
+11510,Loyal Customers,0.316,Low,10788.75,79,2
+11850,At Risk,0.316,Low,5350.04,108,1
+11978,At Risk,0.316,Low,9529.53,112,1
+12009,Needs Attention,0.316,Low,3831.18,114,2
+12169,At Risk,0.316,Low,6591.4,132,2
+11723,Loyal Customers,0.312,Low,11029.9,79,0
+11880,Loyal Customers,0.312,Low,12938.48,137,1
+12012,Loyal Customers,0.312,Low,11946.75,125,4
+12043,Loyal Customers,0.312,Low,11518.32,79,1
+12187,Loyal Customers,0.312,Low,3832.65,34,2
+12217,Loyal Customers,0.312,Low,8626.86,93,0
+12299,At Risk,0.312,Low,5274.42,69,0
+10014,At Risk,0.308,Low,8275.56,100,1
+10199,Potential Loyalists,0.308,Low,6545.12,26,1
+10244,At Risk,0.308,Low,3786.21,83,2
+10249,Champions,0.308,Low,14106.4,44,3
+10256,Needs Attention,0.308,Low,4286.48,179,0
+10264,At Risk,0.308,Low,9983.36,156,1
+10303,At Risk,0.308,Low,10176.24,141,0
+10964,Potential Loyalists,0.308,Low,4308.54,5,1
+11151,Loyal Customers,0.308,Low,8382.08,23,0
+11187,Loyal Customers,0.308,Low,5867.76,10,4
+11250,Potential Loyalists,0.308,Low,6664.38,17,0
+11827,Potential Loyalists,0.308,Low,7613.28,95,1
+11915,Potential Loyalists,0.308,Low,9835.3,240,0
+12068,Potential Loyalists,0.308,Low,9694.55,179,2
+12250,At Risk,0.308,Low,5529.0,81,2
+12337,Champions,0.308,Low,12506.48,44,3
+10158,Potential Loyalists,0.304,Low,3330.28,23,1
+10272,Needs Attention,0.304,Low,5056.35,155,1
+10473,At Risk,0.304,Low,4014.4,72,1
+11013,Potential Loyalists,0.304,Low,10714.7,123,0
+11616,Loyal Customers,0.304,Low,11373.15,78,1
+11627,Champions,0.304,Low,16627.9,88,1
+11656,Loyal Customers,0.304,Low,18649.17,175,1
+11923,Potential Loyalists,0.304,Low,8985.21,91,2
+10347,At Risk,0.3,Low,5233.29,55,1
+10802,Potential Loyalists,0.3,Low,1568.9,30,0
+10893,At Risk,0.3,Low,5970.21,90,4
+10919,Potential Loyalists,0.3,Low,11446.75,174,0
+10992,At Risk,0.3,Low,4910.19,96,0
+11037,Loyal Customers,0.3,Low,14794.1,175,1
+11402,Loyal Customers,0.3,Low,18476.04,173,0
+11900,Potential Loyalists,0.3,Low,9739.5,109,3
+12095,Loyal Customers,0.3,Low,12732.5,113,0
+12111,Needs Attention,0.3,Low,4121.08,151,0
+12113,Potential Loyalists,0.3,Low,8597.5,128,1
+12447,At Risk,0.3,Low,3644.76,73,0
+10072,At Risk,0.296,Low,9491.52,128,0
+10086,Potential Loyalists,0.296,Low,12124.44,122,0
+10323,Champions,0.296,Low,21971.81,6,1
+10507,Potential Loyalists,0.296,Low,7106.79,60,1
+10615,Loyal Customers,0.296,Low,14575.44,107,2
+11042,At Risk,0.296,Low,4980.9,81,0
+11821,Potential Loyalists,0.296,Low,4005.08,28,1
+11952,Loyal Customers,0.296,Low,11073.9,101,1
+11965,Champions,0.296,Low,12682.88,28,2
+11967,Potential Loyalists,0.296,Low,5785.32,52,2
+10360,Potential Loyalists,0.292,Low,3559.4,16,0
+10724,Champions,0.292,Low,20526.45,75,0
+10764,At Risk,0.292,Low,5047.48,75,0
+10986,Potential Loyalists,0.292,Low,11607.6,120,3
+11303,At Risk,0.292,Low,5493.9,158,0
+11356,Champions,0.292,Low,23247.6,52,0
+11686,Loyal Customers,0.292,Low,10954.58,156,2
+11694,At Risk,0.292,Low,3562.95,201,1
+11801,Champions,0.292,Low,16832.48,85,1
+11813,Potential Loyalists,0.292,Low,3706.56,37,1
+10002,Champions,0.288,Low,19930.88,43,2
+10151,Loyal Customers,0.288,Low,10027.99,154,0
+10363,At Risk,0.288,Low,3557.7,68,1
+11048,Potential Loyalists,0.288,Low,8915.82,240,1
+11368,Loyal Customers,0.288,Low,11572.12,63,2
+11425,At Risk,0.288,Low,5179.08,133,1
+11641,Champions,0.288,Low,12189.24,64,3
+11859,Champions,0.288,Low,26439.12,49,3
+12246,Loyal Customers,0.288,Low,14913.01,190,2
+10125,At Risk,0.284,Low,2437.14,56,1
+10208,At Risk,0.284,Low,6737.05,118,2
+10223,Needs Attention,0.284,Low,5475.3,122,0
+10262,Potential Loyalists,0.284,Low,6200.64,45,2
+10490,At Risk,0.284,Low,1440.69,70,0
+10778,Potential Loyalists,0.284,Low,6190.77,51,1
+10976,At Risk,0.284,Low,6227.67,100,0
+11025,Potential Loyalists,0.284,Low,5783.56,81,6
+11657,Needs Attention,0.284,Low,3437.46,105,1
+11737,Potential Loyalists,0.284,Low,11338.4,106,0
+11898,Needs Attention,0.284,Low,693.21,162,3
+11912,Potential Loyalists,0.284,Low,7563.52,94,2
+12151,At Risk,0.284,Low,3162.93,87,1
+12405,Champions,0.284,Low,10336.6,62,0
+12407,At Risk,0.284,Low,6702.15,91,2
+12473,Potential Loyalists,0.284,Low,7397.7,118,0
+10319,At Risk,0.28,Low,3785.16,70,0
+10609,At Risk,0.28,Low,5252.79,44,2
+10665,Loyal Customers,0.28,Low,6423.06,53,0
+10731,At Risk,0.28,Low,4649.25,88,0
+10898,Loyal Customers,0.28,Low,12446.95,97,2
+10941,Loyal Customers,0.28,Low,10459.36,77,2
+11701,Potential Loyalists,0.28,Low,7065.2,112,1
+12131,Champions,0.28,Low,11484.69,63,0
+12195,Potential Loyalists,0.28,Low,6094.24,60,2
+12214,At Risk,0.28,Low,1656.66,49,1
+12289,Potential Loyalists,0.28,Low,9259.05,113,2
+10101,Loyal Customers,0.276,Low,11796.55,50,2
+10365,Needs Attention,0.276,Low,5283.72,111,1
+10818,Potential Loyalists,0.276,Low,8798.12,77,2
+10853,At Risk,0.276,Low,1883.94,79,3
+11205,Potential Loyalists,0.276,Low,7985.65,67,4
+11290,Loyal Customers,0.276,Low,20223.27,214,2
+11447,Potential Loyalists,0.276,Low,7157.15,118,2
+11456,Needs Attention,0.276,Low,3060.64,109,1
+11517,Potential Loyalists,0.276,Low,8794.0,90,0
+11531,At Risk,0.276,Low,5450.61,87,2
+11536,Champions,0.276,Low,15954.82,70,1
+11661,Potential Loyalists,0.276,Low,11627.82,145,0
+11939,At Risk,0.276,Low,6243.32,117,0
+12063,Potential Loyalists,0.276,Low,5968.0,101,1
+12255,Loyal Customers,0.276,Low,16739.31,112,4
+10520,Champions,0.272,Low,17894.88,58,1
+10521,Potential Loyalists,0.272,Low,6139.47,58,0
+10958,Champions,0.272,Low,13465.06,71,5
+11141,At Risk,0.272,Low,3660.45,143,0
+11668,At Risk,0.272,Low,3462.45,60,2
+11725,At Risk,0.272,Low,5224.95,64,0
+11811,Potential Loyalists,0.272,Low,6990.4,44,3
+12336,At Risk,0.272,Low,4139.56,161,1
+12354,Champions,0.272,Low,10556.46,63,2
+12381,Potential Loyalists,0.272,Low,9069.88,95,2
+10103,Needs Attention,0.268,Low,1711.06,128,1
+10472,At Risk,0.268,Low,5145.7,171,0
+10662,At Risk,0.268,Low,6152.88,66,1
+10717,Needs Attention,0.268,Low,5561.4,114,1
+10829,Potential Loyalists,0.268,Low,7215.75,62,0
+10874,Loyal Customers,0.268,Low,13476.54,127,1
+11184,At Risk,0.268,Low,3379.54,59,0
+11244,Loyal Customers,0.268,Low,10359.9,92,3
+11391,At Risk,0.268,Low,2924.9,56,1
+11488,At Risk,0.268,Low,5121.76,81,3
+11872,Loyal Customers,0.268,Low,9102.03,123,2
+12161,Needs Attention,0.268,Low,3943.74,132,2
+12203,At Risk,0.268,Low,3869.55,75,2
+12424,Loyal Customers,0.268,Low,9244.1,84,1
+12438,Champions,0.268,Low,9578.22,35,1
+10037,Potential Loyalists,0.264,Low,8825.24,75,0
+10231,Needs Attention,0.264,Low,4846.7,153,0
+10310,Needs Attention,0.264,Low,4978.28,113,0
+10718,Needs Attention,0.264,Low,3348.64,109,1
+10751,Champions,0.264,Low,10924.97,34,2
+10757,Potential Loyalists,0.264,Low,9823.55,125,1
+11098,Loyal Customers,0.264,Low,11901.4,99,1
+11142,At Risk,0.264,Low,5626.95,88,0
+11319,Loyal Customers,0.264,Low,11859.75,158,0
+11521,Loyal Customers,0.264,Low,10037.88,64,1
+11624,At Risk,0.264,Low,3801.96,98,0
+12092,Potential Loyalists,0.264,Low,10123.04,68,2
+12322,Loyal Customers,0.264,Low,18457.7,156,1
+12423,Potential Loyalists,0.264,Low,3397.95,40,1
+10279,Champions,0.26,Low,10988.25,65,0
+10294,At Risk,0.26,Low,8282.84,110,1
+10407,At Risk,0.26,Low,6195.24,86,2
+10508,Potential Loyalists,0.26,Low,3343.78,21,1
+10775,Loyal Customers,0.26,Low,11751.0,165,0
+10795,At Risk,0.26,Low,4546.4,96,0
+10944,Loyal Customers,0.26,Low,13313.92,161,0
+10971,Loyal Customers,0.26,Low,6424.08,5,3
+11040,At Risk,0.26,Low,2707.52,101,1
+11062,At Risk,0.26,Low,6290.36,124,0
+11087,Potential Loyalists,0.26,Low,7729.44,79,0
+11299,Loyal Customers,0.26,Low,15516.55,136,0
+11476,Potential Loyalists,0.26,Low,5937.84,63,1
+11595,Loyal Customers,0.26,Low,20854.89,240,0
+11605,At Risk,0.26,Low,1200.0,71,2
+11617,At Risk,0.26,Low,7307.12,106,0
+11644,Loyal Customers,0.26,Low,9532.15,97,3
+11860,Potential Loyalists,0.26,Low,8402.95,83,3
+11975,Loyal Customers,0.26,Low,6582.05,22,1
+12003,Champions,0.26,Low,9957.5,20,2
+12015,At Risk,0.26,Low,6530.67,91,1
+12262,Champions,0.26,Low,12255.11,53,2
+12276,Needs Attention,0.26,Low,4512.82,128,0
+12278,Loyal Customers,0.26,Low,9601.65,64,0
+12301,Potential Loyalists,0.26,Low,8400.21,108,0
+12307,Potential Loyalists,0.26,Low,6400.6,53,0
+12485,Loyal Customers,0.26,Low,13902.0,143,0
+10175,At Risk,0.256,Low,5303.64,80,1
+10425,Loyal Customers,0.256,Low,13059.12,136,1
+10800,Loyal Customers,0.256,Low,14249.65,81,1
+10981,Needs Attention,0.256,Low,3553.18,116,2
+10994,Champions,0.256,Low,16955.68,46,2
+11018,Loyal Customers,0.256,Low,11680.48,150,0
+11459,At Risk,0.256,Low,3590.64,47,1
+11734,Loyal Customers,0.256,Low,17000.34,137,2
+12147,Loyal Customers,0.256,Low,20799.52,181,0
+10527,Potential Loyalists,0.252,Low,2686.81,22,0
+10531,Potential Loyalists,0.252,Low,7752.4,64,1
+10558,Potential Loyalists,0.252,Low,6392.65,72,1
+10910,Loyal Customers,0.252,Low,10801.1,93,1
+10985,Loyal Customers,0.252,Low,7546.92,14,3
+11012,Loyal Customers,0.252,Low,19975.36,165,2
+11041,Potential Loyalists,0.252,Low,7316.6,97,2
+11426,At Risk,0.252,Low,6233.31,117,1
+11910,Champions,0.252,Low,15323.7,17,3
+12021,Potential Loyalists,0.252,Low,6449.45,148,0
+12458,Loyal Customers,0.252,Low,19076.1,137,1
+10240,Potential Loyalists,0.248,Low,4909.08,31,1
+10246,Champions,0.248,Low,13415.68,74,1
+10348,Champions,0.248,Low,11746.56,81,6
+10537,At Risk,0.248,Low,4494.32,73,1
+10564,Potential Loyalists,0.248,Low,13902.75,105,1
+10759,Potential Loyalists,0.248,Low,5643.54,74,1
+10788,At Risk,0.248,Low,2344.22,76,0
+10837,At Risk,0.248,Low,5460.39,99,1
+10875,At Risk,0.248,Low,3147.46,65,2
+10943,Loyal Customers,0.248,Low,9979.41,128,1
+11039,Loyal Customers,0.248,Low,7116.0,50,0
+11237,Potential Loyalists,0.248,Low,8631.92,111,2
+11577,Loyal Customers,0.248,Low,15640.38,94,2
+11738,Loyal Customers,0.248,Low,18654.86,106,2
+12004,At Risk,0.248,Low,5024.19,47,0
+12058,Loyal Customers,0.248,Low,9040.55,103,2
+12089,Loyal Customers,0.248,Low,9055.44,240,2
+12190,At Risk,0.248,Low,3204.5,73,3
+12258,Loyal Customers,0.248,Low,14200.24,128,3
+10202,Champions,0.244,Low,12578.79,89,2
+10248,Potential Loyalists,0.244,Low,6687.64,47,0
+10308,Loyal Customers,0.244,Low,10480.82,66,0
+10541,Potential Loyalists,0.244,Low,10858.92,147,0
+10642,Loyal Customers,0.244,Low,12361.59,219,2
+10658,Potential Loyalists,0.244,Low,7989.8,69,1
+11106,At Risk,0.244,Low,5504.73,93,0
+11252,Champions,0.244,Low,12026.7,3,2
+11316,Potential Loyalists,0.244,Low,6337.52,71,1
+11335,Loyal Customers,0.244,Low,8190.72,62,0
+11508,Loyal Customers,0.244,Low,13467.24,101,5
+11548,Potential Loyalists,0.244,Low,2661.12,28,1
+11696,Needs Attention,0.244,Low,3953.38,109,2
+12130,At Risk,0.244,Low,2683.3,67,0
+10259,At Risk,0.24,Low,8886.84,116,1
+10389,At Risk,0.24,Low,4030.66,97,1
+10560,Champions,0.24,Low,11756.64,101,1
+10572,Loyal Customers,0.24,Low,13408.2,127,0
+10669,Potential Loyalists,0.24,Low,6296.58,50,1
+10726,At Risk,0.24,Low,5488.1,136,0
+10733,Potential Loyalists,0.24,Low,2286.5,23,1
+10761,Loyal Customers,0.24,Low,8137.35,27,1
+10768,Potential Loyalists,0.24,Low,9755.88,128,1
+10836,Potential Loyalists,0.24,Low,11613.85,85,1
+10948,Potential Loyalists,0.24,Low,5386.74,26,1
+11036,Loyal Customers,0.24,Low,9576.18,42,1
+11128,Potential Loyalists,0.24,Low,5039.52,13,3
+11467,Potential Loyalists,0.24,Low,5018.95,53,0
+11649,Potential Loyalists,0.24,Low,6720.55,95,1
+11680,Loyal Customers,0.24,Low,8552.6,58,3
+11712,Needs Attention,0.24,Low,1846.5,128,1
+11771,Potential Loyalists,0.24,Low,8592.28,100,0
+12105,Loyal Customers,0.24,Low,9892.05,81,1
+12175,At Risk,0.24,Low,1657.2,77,5
+12234,Champions,0.24,Low,16278.01,76,3
+12487,Loyal Customers,0.24,Low,14255.12,156,2
+10035,Champions,0.236,Low,14540.4,51,0
+10367,Champions,0.236,Low,15662.22,49,2
+10438,At Risk,0.236,Low,4691.52,69,1
+10495,Potential Loyalists,0.236,Low,7713.0,105,3
+10502,Potential Loyalists,0.236,Low,9018.25,85,2
+10603,Potential Loyalists,0.236,Low,7982.25,99,1
+10732,Potential Loyalists,0.236,Low,9735.84,151,0
+11001,Potential Loyalists,0.236,Low,4770.24,25,1
+11049,Loyal Customers,0.236,Low,9447.66,100,2
+11051,At Risk,0.236,Low,8262.44,121,2
+11654,At Risk,0.236,Low,5045.16,72,0
+11673,Champions,0.236,Low,12693.8,41,0
+11875,Potential Loyalists,0.236,Low,6739.36,85,1
+11940,Potential Loyalists,0.236,Low,3495.62,30,2
+11961,Potential Loyalists,0.236,Low,8258.01,25,1
+10261,Potential Loyalists,0.232,Low,4789.05,41,2
+10327,At Risk,0.232,Low,8159.31,73,1
+10382,Loyal Customers,0.232,Low,9464.55,46,0
+10463,Loyal Customers,0.232,Low,9224.08,63,1
+10513,Champions,0.232,Low,12870.78,23,2
+10524,Loyal Customers,0.232,Low,14107.73,118,2
+10582,Potential Loyalists,0.232,Low,7315.45,65,1
+10659,Loyal Customers,0.232,Low,9223.68,45,1
+10734,Loyal Customers,0.232,Low,5795.96,25,0
+10842,At Risk,0.232,Low,2907.21,46,0
+10862,At Risk,0.232,Low,6277.32,122,0
+11321,Champions,0.232,Low,14822.64,41,0
+11379,At Risk,0.232,Low,4975.29,86,1
+11390,Loyal Customers,0.232,Low,8781.44,47,0
+11428,At Risk,0.232,Low,5045.28,123,2
+11457,Potential Loyalists,0.232,Low,7123.4,53,1
+11652,Loyal Customers,0.232,Low,9578.25,64,1
+11704,Loyal Customers,0.232,Low,25211.43,108,1
+11846,Loyal Customers,0.232,Low,11814.12,68,2
+12194,Champions,0.232,Low,12092.4,82,1
+12243,At Risk,0.232,Low,7943.56,125,0
+12320,Potential Loyalists,0.232,Low,10144.7,122,2
+12420,Potential Loyalists,0.232,Low,8111.95,92,1
+10026,Loyal Customers,0.228,Low,12418.3,102,1
+10069,Champions,0.228,Low,24949.44,82,3
+10192,Loyal Customers,0.228,Low,6507.25,32,0
+10228,Loyal Customers,0.228,Low,17673.32,118,0
+10576,Potential Loyalists,0.228,Low,1734.69,13,2
+10697,Loyal Customers,0.228,Low,11585.43,98,3
+11009,At Risk,0.228,Low,6556.11,85,0
+11071,Loyal Customers,0.228,Low,8284.1,61,0
+11225,Potential Loyalists,0.228,Low,7388.05,80,3
+11293,At Risk,0.228,Low,6279.24,93,2
+11966,Loyal Customers,0.228,Low,9162.12,18,1
+12206,Loyal Customers,0.228,Low,13032.05,83,1
+12254,At Risk,0.228,Low,4336.58,66,0
+12256,Loyal Customers,0.228,Low,11016.78,116,0
+10032,Loyal Customers,0.224,Low,11473.84,100,2
+10227,At Risk,0.224,Low,7137.4,86,0
+10324,Potential Loyalists,0.224,Low,7006.23,32,2
+10612,Loyal Customers,0.224,Low,14865.97,123,1
+10675,At Risk,0.224,Low,3990.68,80,1
+10706,Potential Loyalists,0.224,Low,5947.14,52,0
+10756,At Risk,0.224,Low,1166.3,64,2
+10796,Potential Loyalists,0.224,Low,6308.16,71,1
+10805,Potential Loyalists,0.224,Low,11113.96,85,3
+10955,Loyal Customers,0.224,Low,12931.45,140,0
+11124,At Risk,0.224,Low,3281.32,50,0
+11150,At Risk,0.224,Low,5413.95,95,0
+11233,Potential Loyalists,0.224,Low,1870.48,20,0
+11523,Potential Loyalists,0.224,Low,5026.25,65,2
+11969,Champions,0.224,Low,23501.3,59,0
+12060,Loyal Customers,0.224,Low,8206.04,24,3
+12080,Loyal Customers,0.224,Low,9609.42,98,2
+12139,Potential Loyalists,0.224,Low,5872.68,87,1
+12298,At Risk,0.224,Low,2886.9,127,0
+12408,Potential Loyalists,0.224,Low,6991.84,86,0
+12421,Loyal Customers,0.224,Low,11468.45,83,1
+12499,Potential Loyalists,0.224,Low,8910.6,95,2
+10127,At Risk,0.22,Low,3352.12,74,1
+10186,Potential Loyalists,0.22,Low,3509.4,16,2
+10448,Loyal Customers,0.22,Low,11319.14,68,4
+10492,Potential Loyalists,0.22,Low,7768.45,52,1
+10512,Loyal Customers,0.22,Low,8307.42,48,3
+10594,Loyal Customers,0.22,Low,15317.1,93,2
+10988,Loyal Customers,0.22,Low,7882.1,31,1
+11200,Potential Loyalists,0.22,Low,7476.12,72,1
+11275,Champions,0.22,Low,16377.44,75,1
+11559,Potential Loyalists,0.22,Low,9763.68,73,2
+11736,Champions,0.22,Low,17999.59,91,0
+11893,Loyal Customers,0.22,Low,10313.52,42,4
+12141,Champions,0.22,Low,12899.11,89,3
+12334,Loyal Customers,0.22,Low,6526.2,40,2
+12435,Champions,0.22,Low,21314.8,60,0
+10062,Champions,0.216,Low,15686.24,80,4
+10206,At Risk,0.216,Low,6348.72,110,2
+10538,Potential Loyalists,0.216,Low,3778.88,49,0
+11078,Potential Loyalists,0.216,Low,6171.0,95,1
+11176,Potential Loyalists,0.216,Low,4245.81,8,0
+11230,Loyal Customers,0.216,Low,8816.94,70,0
+11397,Loyal Customers,0.216,Low,17419.15,110,0
+11483,Potential Loyalists,0.216,Low,10781.16,88,1
+11500,Needs Attention,0.216,Low,4931.36,127,0
+11546,At Risk,0.216,Low,6664.38,92,1
+11765,Loyal Customers,0.216,Low,8668.32,45,4
+11968,Loyal Customers,0.216,Low,16576.44,73,0
+12086,Potential Loyalists,0.216,Low,8084.08,96,1
+12088,Loyal Customers,0.216,Low,9382.05,85,0
+12090,Potential Loyalists,0.216,Low,3606.18,22,3
+12401,At Risk,0.216,Low,935.05,51,5
+12448,Loyal Customers,0.216,Low,5880.0,32,2
+10201,Champions,0.212,Low,16731.54,75,2
+10207,At Risk,0.212,Low,5409.3,99,2
+10835,Champions,0.212,Low,12396.58,85,0
+10840,Loyal Customers,0.212,Low,8131.02,59,0
+10846,Potential Loyalists,0.212,Low,9738.95,112,0
+10915,Champions,0.212,Low,13156.5,12,3
+10995,At Risk,0.212,Low,1639.98,84,1
+11103,Potential Loyalists,0.212,Low,5472.86,27,2
+11212,Loyal Customers,0.212,Low,10898.0,91,1
+11253,Potential Loyalists,0.212,Low,6506.82,57,4
+11427,Loyal Customers,0.212,Low,5941.28,30,1
+11455,At Risk,0.212,Low,1882.69,62,1
+11473,Loyal Customers,0.212,Low,18023.31,133,0
+11693,At Risk,0.212,Low,6608.55,127,0
+11954,Champions,0.212,Low,9875.46,38,2
+12134,At Risk,0.212,Low,3885.74,54,2
+12360,Champions,0.212,Low,9367.1,7,0
+12389,Champions,0.212,Low,12480.16,10,1
+12474,Champions,0.212,Low,18000.64,82,0
+10338,Champions,0.208,Low,15582.6,52,2
+10349,Potential Loyalists,0.208,Low,9895.24,87,1
+10452,At Risk,0.208,Low,4726.94,65,0
+10519,Potential Loyalists,0.208,Low,7011.35,65,2
+10643,Loyal Customers,0.208,Low,12179.16,111,1
+10670,Potential Loyalists,0.208,Low,4291.64,64,1
+10677,At Risk,0.208,Low,3691.84,80,0
+10923,Potential Loyalists,0.208,Low,10557.3,111,2
+10945,Loyal Customers,0.208,Low,15384.8,157,0
+11267,Loyal Customers,0.208,Low,6835.15,19,1
+11462,Champions,0.208,Low,10278.1,37,3
+11584,At Risk,0.208,Low,6578.32,118,1
+11845,Potential Loyalists,0.208,Low,5147.65,88,0
+11979,Potential Loyalists,0.208,Low,6915.52,92,0
+12218,Loyal Customers,0.208,Low,11125.25,52,2
+12305,Champions,0.208,Low,20216.7,64,1
+12318,Potential Loyalists,0.208,Low,6224.07,16,3
+12319,Potential Loyalists,0.208,Low,6080.16,48,2
+12364,Champions,0.208,Low,13172.88,30,1
+10073,At Risk,0.204,Low,5635.86,49,0
+10461,Potential Loyalists,0.204,Low,5321.04,11,3
+10547,Potential Loyalists,0.204,Low,10542.7,113,1
+10607,At Risk,0.204,Low,4160.3,59,0
+10623,Loyal Customers,0.204,Low,5569.9,55,0
+10633,At Risk,0.204,Low,5946.51,98,2
+10769,Potential Loyalists,0.204,Low,6131.97,39,2
+11077,At Risk,0.204,Low,5069.2,87,0
+11199,Potential Loyalists,0.204,Low,8499.24,57,0
+11251,Potential Loyalists,0.204,Low,6247.28,73,0
+11282,Champions,0.204,Low,11944.14,64,1
+11576,Potential Loyalists,0.204,Low,1279.23,36,1
+11660,Loyal Customers,0.204,Low,12623.1,110,0
+11708,At Risk,0.204,Low,4437.62,44,2
+11760,Loyal Customers,0.204,Low,10045.05,47,3
+11895,Champions,0.204,Low,8684.7,25,1
+12119,Champions,0.204,Low,9854.67,56,0
+12129,At Risk,0.204,Low,5258.16,92,0
+12177,Loyal Customers,0.204,Low,7434.32,23,2
+12207,Loyal Customers,0.204,Low,9269.08,59,0
+12235,Champions,0.204,Low,13425.84,68,0
+12328,Loyal Customers,0.204,Low,6946.6,9,1
+12391,Potential Loyalists,0.204,Low,6422.1,119,1
+12461,Champions,0.204,Low,13994.88,41,0
+10088,Champions,0.2,Low,12519.6,59,1
+10440,Potential Loyalists,0.2,Low,7014.65,63,2
+10471,Loyal Customers,0.2,Low,12297.6,57,1
+10595,Potential Loyalists,0.2,Low,8832.65,79,0
+10621,Potential Loyalists,0.2,Low,9947.45,104,1
+10645,Champions,0.2,Low,14750.54,16,3
+10797,Champions,0.2,Low,12906.46,74,2
+10827,Loyal Customers,0.2,Low,12098.16,140,0
+10924,Champions,0.2,Low,22026.51,71,1
+11053,At Risk,0.2,Low,991.61,72,1
+11063,Loyal Customers,0.2,Low,12034.96,126,0
+11138,At Risk,0.2,Low,7153.11,75,1
+11166,Potential Loyalists,0.2,Low,6030.8,64,0
+11214,Potential Loyalists,0.2,Low,5283.64,56,0
+11269,At Risk,0.2,Low,3493.32,57,4
+11276,Loyal Customers,0.2,Low,12628.74,85,3
+11310,Loyal Customers,0.2,Low,13412.63,116,1
+11315,Potential Loyalists,0.2,Low,7678.48,60,1
+11358,Loyal Customers,0.2,Low,7732.3,35,0
+11513,At Risk,0.2,Low,5529.4,87,2
+11579,Loyal Customers,0.2,Low,9869.32,60,0
+11773,Champions,0.2,Low,14712.88,92,0
+11830,Champions,0.2,Low,19857.52,48,2
+11885,At Risk,0.2,Low,1705.4,46,1
+12091,Potential Loyalists,0.2,Low,7940.04,55,4
+12209,Potential Loyalists,0.2,Low,626.01,23,3
+12306,Champions,0.2,Low,9812.04,62,1
+12333,Loyal Customers,0.2,Low,9148.44,137,2
+12365,Champions,0.2,Low,17717.5,86,3
+12388,At Risk,0.2,Low,5252.4,70,1
+10027,At Risk,0.196,Low,7183.4,121,1
+10184,Loyal Customers,0.196,Low,26402.53,123,2
+10224,Loyal Customers,0.196,Low,8926.7,16,3
+10252,At Risk,0.196,Low,8488.2,123,0
+10282,At Risk,0.196,Low,1846.78,78,0
+10346,Loyal Customers,0.196,Low,13219.45,46,2
+10359,Loyal Customers,0.196,Low,13018.74,130,2
+10601,Champions,0.196,Low,14212.8,94,1
+10684,Champions,0.196,Low,29833.87,54,2
+10703,Potential Loyalists,0.196,Low,6045.3,95,0
+10891,Loyal Customers,0.196,Low,14216.25,62,0
+10914,Potential Loyalists,0.196,Low,3205.96,63,1
+10973,Champions,0.196,Low,17633.28,60,1
+11019,At Risk,0.196,Low,4483.71,77,2
+11079,Loyal Customers,0.196,Low,15788.32,130,1
+11202,Needs Attention,0.196,Low,4834.05,107,0
+11215,Potential Loyalists,0.196,Low,8255.46,108,0
+11259,Loyal Customers,0.196,Low,12566.28,97,1
+11367,Loyal Customers,0.196,Low,8698.8,50,0
+11439,Loyal Customers,0.196,Low,10747.86,99,1
+11665,Loyal Customers,0.196,Low,9266.7,93,1
+11670,Champions,0.196,Low,11363.87,9,2
+11795,Champions,0.196,Low,15576.26,64,0
+11992,Champions,0.196,Low,12826.88,54,5
+12173,Loyal Customers,0.196,Low,9456.88,45,3
+12406,At Risk,0.196,Low,3287.96,78,1
+10053,At Risk,0.192,Low,4044.94,81,1
+10525,Potential Loyalists,0.192,Low,3591.28,31,2
+10604,At Risk,0.192,Low,1402.42,51,0
+10676,At Risk,0.192,Low,3234.56,83,0
+10737,Loyal Customers,0.192,Low,9313.3,37,1
+10815,Potential Loyalists,0.192,Low,8904.75,81,2
+10961,At Risk,0.192,Low,6273.09,70,0
+11307,Loyal Customers,0.192,Low,13067.04,115,1
+11422,Champions,0.192,Low,13724.48,59,2
+11509,Potential Loyalists,0.192,Low,3187.04,25,0
+11547,Champions,0.192,Low,11751.0,17,1
+11726,Potential Loyalists,0.192,Low,10572.84,77,0
+11751,Loyal Customers,0.192,Low,14153.88,100,2
+11776,Loyal Customers,0.192,Low,11481.7,95,2
+12098,Potential Loyalists,0.192,Low,5974.2,101,0
+12138,Champions,0.192,Low,11363.38,46,0
+12184,Potential Loyalists,0.192,Low,6429.1,120,2
+12252,Champions,0.192,Low,10436.9,6,2
+12282,Loyal Customers,0.192,Low,8824.32,131,1
+10107,Champions,0.188,Low,8681.76,37,3
+10432,Loyal Customers,0.188,Low,8304.45,50,1
+10598,Loyal Customers,0.188,Low,11278.62,40,1
+10700,Potential Loyalists,0.188,Low,7783.6,77,2
+10701,At Risk,0.188,Low,4419.68,94,0
+10744,At Risk,0.188,Low,4805.55,66,1
+10852,At Risk,0.188,Low,6930.3,106,0
+11070,Loyal Customers,0.188,Low,15693.96,95,2
+11107,At Risk,0.188,Low,1542.15,59,1
+11119,At Risk,0.188,Low,3540.74,87,2
+11161,Loyal Customers,0.188,Low,30209.28,155,1
+11380,Loyal Customers,0.188,Low,7273.49,69,1
+11382,Potential Loyalists,0.188,Low,8362.48,82,0
+11388,Champions,0.188,Low,13005.66,47,1
+11404,At Risk,0.188,Low,2959.44,77,2
+11414,Champions,0.188,Low,14764.72,51,4
+11434,Needs Attention,0.188,Low,3513.32,107,1
+11565,Loyal Customers,0.188,Low,9431.44,64,3
+11739,Champions,0.188,Low,15762.64,85,0
+11806,Loyal Customers,0.188,Low,13647.62,110,0
+11863,Potential Loyalists,0.188,Low,10998.18,107,0
+11938,Loyal Customers,0.188,Low,10088.0,100,0
+12164,Loyal Customers,0.188,Low,10628.9,86,1
+12200,Champions,0.188,Low,11979.12,96,2
+12284,Potential Loyalists,0.188,Low,6886.92,40,1
+10065,Potential Loyalists,0.184,Low,11472.72,110,2
+10121,Champions,0.184,Low,18550.07,27,0
+10190,Potential Loyalists,0.184,Low,11116.56,90,1
+10230,At Risk,0.184,Low,4461.06,66,1
+10232,Needs Attention,0.184,Low,1558.89,110,2
+10241,Champions,0.184,Low,15213.78,64,1
+10281,Champions,0.184,Low,16798.2,58,1
+10375,Potential Loyalists,0.184,Low,5811.57,32,0
+10685,Potential Loyalists,0.184,Low,11582.05,74,0
+10855,Loyal Customers,0.184,Low,12099.2,73,1
+10951,At Risk,0.184,Low,3407.16,81,1
+10999,Champions,0.184,Low,8653.15,34,2
+11081,At Risk,0.184,Low,6369.0,116,0
+11140,At Risk,0.184,Low,4443.48,57,2
+11266,At Risk,0.184,Low,6384.39,88,2
+11386,Loyal Customers,0.184,Low,13019.4,112,0
+11688,Potential Loyalists,0.184,Low,6190.44,49,3
+11866,Champions,0.184,Low,11105.99,31,1
+12006,Loyal Customers,0.184,Low,15383.94,66,2
+12040,Loyal Customers,0.184,Low,7203.85,54,2
+12104,Loyal Customers,0.184,Low,13720.5,114,0
+12213,Potential Loyalists,0.184,Low,6360.32,90,0
+12220,Loyal Customers,0.184,Low,6665.8,8,2
+12383,Potential Loyalists,0.184,Low,6366.66,139,1
+12426,Potential Loyalists,0.184,Low,5199.54,92,2
+10094,At Risk,0.18,Low,2336.24,57,3
+10402,Potential Loyalists,0.18,Low,4179.64,33,0
+10465,Potential Loyalists,0.18,Low,7287.36,42,3
+10534,Potential Loyalists,0.18,Low,2467.12,21,2
+10561,Potential Loyalists,0.18,Low,9327.18,124,1
+10610,Loyal Customers,0.18,Low,6758.4,38,4
+10616,Champions,0.18,Low,13509.16,35,1
+10886,Champions,0.18,Low,17936.87,60,2
+10932,Loyal Customers,0.18,Low,11303.1,69,0
+11075,Champions,0.18,Low,8939.3,26,3
+11180,At Risk,0.18,Low,5257.68,90,1
+11279,Champions,0.18,Low,15900.24,54,4
+11557,Loyal Customers,0.18,Low,9599.84,84,1
+11604,Champions,0.18,Low,9035.04,51,1
+11663,Champions,0.18,Low,13957.93,82,2
+11768,Loyal Customers,0.18,Low,9815.82,89,1
+11843,Potential Loyalists,0.18,Low,5485.86,82,0
+11858,Champions,0.18,Low,11734.15,64,1
+12140,Champions,0.18,Low,8743.98,54,1
+12233,Loyal Customers,0.18,Low,11059.85,58,0
+12240,At Risk,0.18,Low,5647.14,49,1
+12418,Loyal Customers,0.18,Low,7513.65,48,0
+10133,Loyal Customers,0.176,Low,10051.44,51,2
+10163,Potential Loyalists,0.176,Low,10778.7,88,1
+10198,At Risk,0.176,Low,8070.12,83,1
+10391,Champions,0.176,Low,13737.78,60,0
+10499,Loyal Customers,0.176,Low,6727.05,13,1
+10543,At Risk,0.176,Low,4622.06,39,0
+10567,At Risk,0.176,Low,4602.55,67,2
+10606,Champions,0.176,Low,13870.2,54,0
+10692,Champions,0.176,Low,10503.92,52,1
+10709,Potential Loyalists,0.176,Low,8548.26,123,1
+10784,At Risk,0.176,Low,4835.04,82,2
+10888,Champions,0.176,Low,12041.12,28,1
+11073,Potential Loyalists,0.176,Low,6465.24,19,3
+11121,Potential Loyalists,0.176,Low,7155.08,84,0
+11219,Potential Loyalists,0.176,Low,6583.24,57,0
+11468,At Risk,0.176,Low,5189.58,44,0
+11516,Loyal Customers,0.176,Low,6845.04,18,2
+11542,Loyal Customers,0.176,Low,9020.32,142,0
+11743,Loyal Customers,0.176,Low,8238.28,29,2
+11865,Loyal Customers,0.176,Low,6687.95,44,0
+11877,Potential Loyalists,0.176,Low,6937.41,54,6
+12219,Potential Loyalists,0.176,Low,6427.15,99,1
+12367,Potential Loyalists,0.176,Low,6577.16,82,0
+12464,Loyal Customers,0.176,Low,8750.28,118,2
+12497,Champions,0.176,Low,11548.56,57,0
+10097,Potential Loyalists,0.172,Low,7406.32,13,1
+10316,Champions,0.172,Low,13443.66,49,0
+10517,Champions,0.172,Low,14317.24,61,1
+10630,Champions,0.172,Low,14405.16,50,1
+10935,At Risk,0.172,Low,2125.14,84,0
+11093,Potential Loyalists,0.172,Low,7419.28,74,2
+11102,Champions,0.172,Low,14728.5,52,2
+11188,Loyal Customers,0.172,Low,11855.05,66,0
+11308,Potential Loyalists,0.172,Low,10139.4,116,1
+11395,Champions,0.172,Low,12542.72,76,0
+11524,Champions,0.172,Low,14786.8,29,2
+11638,Champions,0.172,Low,10236.31,63,2
+11650,Champions,0.172,Low,8847.85,27,3
+11655,Potential Loyalists,0.172,Low,5111.84,24,0
+11666,Champions,0.172,Low,19764.43,85,0
+11691,At Risk,0.172,Low,3803.4,40,1
+11933,Loyal Customers,0.172,Low,12807.25,94,1
+11934,Potential Loyalists,0.172,Low,9374.1,117,1
+11946,Loyal Customers,0.172,Low,6694.0,31,2
+11988,Champions,0.172,Low,12810.0,29,1
+12029,Champions,0.172,Low,10812.48,38,2
+12032,Potential Loyalists,0.172,Low,3155.16,37,0
+12093,Champions,0.172,Low,17305.11,50,3
+12125,Potential Loyalists,0.172,Low,9099.28,70,0
+12133,Potential Loyalists,0.172,Low,7510.52,43,2
+12160,At Risk,0.172,Low,1554.38,41,1
+12166,Loyal Customers,0.172,Low,9775.95,71,2
+12215,Champions,0.172,Low,17934.4,56,1
+12259,At Risk,0.172,Low,5750.32,74,0
+12272,Loyal Customers,0.172,Low,19575.18,141,0
+12274,Potential Loyalists,0.172,Low,7018.4,78,2
+12310,Potential Loyalists,0.172,Low,4164.55,43,0
+12382,At Risk,0.172,Low,2020.82,52,2
+10045,Potential Loyalists,0.168,Low,8160.75,53,2
+10169,Champions,0.168,Low,20427.19,81,1
+10258,Loyal Customers,0.168,Low,16077.92,107,0
+10263,Champions,0.168,Low,14363.44,41,1
+10514,Champions,0.168,Low,22991.78,66,0
+10550,Potential Loyalists,0.168,Low,4923.05,20,3
+10585,Potential Loyalists,0.168,Low,5245.02,11,1
+10637,Potential Loyalists,0.168,Low,11432.58,116,2
+10787,Potential Loyalists,0.168,Low,2848.76,11,4
+10870,At Risk,0.168,Low,4930.2,45,4
+10904,Loyal Customers,0.168,Low,10245.2,3,1
+11020,Loyal Customers,0.168,Low,12090.6,125,1
+11022,Potential Loyalists,0.168,Low,11187.7,123,2
+11055,Champions,0.168,Low,15946.42,84,2
+11183,Champions,0.168,Low,13598.28,92,1
+11192,Loyal Customers,0.168,Low,9378.9,51,2
+11343,Potential Loyalists,0.168,Low,3460.44,52,0
+11392,Potential Loyalists,0.168,Low,10590.55,114,1
+11671,Loyal Customers,0.168,Low,15889.93,108,2
+11699,Potential Loyalists,0.168,Low,2324.66,25,1
+11838,Loyal Customers,0.168,Low,9857.1,90,1
+11999,Champions,0.168,Low,22232.56,20,4
+12019,At Risk,0.168,Low,2279.02,80,3
+12285,Champions,0.168,Low,16325.68,78,2
+12392,Potential Loyalists,0.168,Low,816.62,24,5
+12495,Loyal Customers,0.168,Low,7862.94,87,2
+10013,Champions,0.164,Low,12274.62,62,2
+10074,At Risk,0.164,Low,5096.34,46,0
+10216,Potential Loyalists,0.164,Low,7601.6,21,2
+10275,Potential Loyalists,0.164,Low,7816.08,29,4
+10297,Loyal Customers,0.164,Low,7924.3,31,2
+10387,Loyal Customers,0.164,Low,10003.5,71,0
+10445,Loyal Customers,0.164,Low,12679.6,71,0
+10482,Loyal Customers,0.164,Low,11821.2,103,1
+10532,Loyal Customers,0.164,Low,14016.54,90,1
+10794,Loyal Customers,0.164,Low,12135.84,94,1
+10851,Champions,0.164,Low,12222.84,14,0
+10900,Loyal Customers,0.164,Low,15927.54,82,0
+10905,Potential Loyalists,0.164,Low,7039.64,44,1
+10940,Potential Loyalists,0.164,Low,3849.6,83,0
+11029,Loyal Customers,0.164,Low,9938.64,70,1
+11033,Loyal Customers,0.164,Low,10875.12,60,0
+11218,Loyal Customers,0.164,Low,5945.6,5,0
+11543,Champions,0.164,Low,10304.77,28,3
+11572,Potential Loyalists,0.164,Low,6798.18,59,0
+11615,Loyal Customers,0.164,Low,12261.42,111,1
+11658,Potential Loyalists,0.164,Low,6435.4,144,0
+11732,Potential Loyalists,0.164,Low,2478.84,35,1
+11951,Loyal Customers,0.164,Low,8350.92,38,1
+11971,Potential Loyalists,0.164,Low,6002.1,76,5
+12145,Potential Loyalists,0.164,Low,6930.3,63,1
+12226,Loyal Customers,0.164,Low,6437.82,69,2
+12239,Potential Loyalists,0.164,Low,6250.24,91,2
+12351,Potential Loyalists,0.164,Low,7147.44,23,2
+10017,At Risk,0.16,Low,6454.68,68,0
+10109,Potential Loyalists,0.16,Low,10075.15,123,1
+10154,Potential Loyalists,0.16,Low,8605.35,88,2
+10213,At Risk,0.16,Low,6234.48,97,1
+10218,Loyal Customers,0.16,Low,10973.4,24,1
+10383,Loyal Customers,0.16,Low,5943.76,15,1
+10386,At Risk,0.16,Low,4634.8,78,1
+10431,At Risk,0.16,Low,5077.92,88,2
+10563,Loyal Customers,0.16,Low,10351.8,104,1
+10702,Loyal Customers,0.16,Low,8632.96,136,1
+10884,Loyal Customers,0.16,Low,8289.2,34,1
+10902,Champions,0.16,Low,12672.1,11,1
+11064,Potential Loyalists,0.16,Low,6556.2,37,0
+11117,Loyal Customers,0.16,Low,7568.15,31,0
+11179,Potential Loyalists,0.16,Low,5605.52,38,3
+11324,Champions,0.16,Low,11593.25,29,0
+11374,At Risk,0.16,Low,5453.94,72,0
+11533,At Risk,0.16,Low,4927.95,105,0
+11664,Potential Loyalists,0.16,Low,6459.52,94,0
+11783,Loyal Customers,0.16,Low,9519.45,86,2
+11883,Potential Loyalists,0.16,Low,6456.68,56,1
+11974,Potential Loyalists,0.16,Low,9846.24,68,1
+12245,Champions,0.16,Low,11878.6,28,3
+12273,At Risk,0.16,Low,6418.16,104,0
+12454,Champions,0.16,Low,13877.45,8,0
+10124,Potential Loyalists,0.156,Low,8535.95,94,1
+10219,Potential Loyalists,0.156,Low,6415.98,6,0
+10283,Potential Loyalists,0.156,Low,10134.2,45,0
+10286,Champions,0.156,Low,14436.24,99,0
+10315,Champions,0.156,Low,9129.33,40,1
+10395,Loyal Customers,0.156,Low,9158.7,25,1
+10401,Loyal Customers,0.156,Low,8726.84,12,2
+10679,Loyal Customers,0.156,Low,6909.48,52,1
+10705,Champions,0.156,Low,17011.71,50,1
+10730,Potential Loyalists,0.156,Low,5942.32,48,2
+10841,Potential Loyalists,0.156,Low,2677.1,31,0
+11017,Loyal Customers,0.156,Low,13646.7,111,1
+11059,Champions,0.156,Low,17364.24,94,2
+11154,Loyal Customers,0.156,Low,9418.48,7,0
+11231,Champions,0.156,Low,12661.74,12,0
+11235,Loyal Customers,0.156,Low,7300.24,17,1
+11346,At Risk,0.156,Low,1621.59,64,0
+11405,Potential Loyalists,0.156,Low,3422.3,20,2
+11575,Champions,0.156,Low,13989.0,26,0
+11689,Loyal Customers,0.156,Low,5582.22,19,1
+11714,Potential Loyalists,0.156,Low,6998.49,39,3
+11730,Loyal Customers,0.156,Low,10970.95,58,2
+11857,Potential Loyalists,0.156,Low,4577.22,13,0
+11993,Potential Loyalists,0.156,Low,7523.9,91,2
+12033,Loyal Customers,0.156,Low,16372.62,155,0
+12064,Champions,0.156,Low,18424.56,50,1
+12097,Champions,0.156,Low,10933.9,33,1
+12118,Champions,0.156,Low,10675.84,35,2
+12205,Champions,0.156,Low,13582.62,74,0
+12260,Champions,0.156,Low,10644.65,17,2
+12471,Champions,0.156,Low,9888.6,20,3
+10126,Champions,0.152,Low,17032.8,97,2
+10257,Champions,0.152,Low,29711.22,89,1
+10280,Champions,0.152,Low,19613.3,26,1
+10290,Potential Loyalists,0.152,Low,7554.16,60,2
+10341,Champions,0.152,Low,13124.52,34,0
+10426,At Risk,0.152,Low,4644.52,79,1
+10430,At Risk,0.152,Low,4342.24,40,2
+10626,Loyal Customers,0.152,Low,11784.66,93,1
+10635,Champions,0.152,Low,21952.8,58,2
+10652,Champions,0.152,Low,15501.06,50,1
+10742,Potential Loyalists,0.152,Low,5631.42,38,4
+10754,Potential Loyalists,0.152,Low,7740.35,40,3
+10776,At Risk,0.152,Low,2021.32,70,2
+10857,Loyal Customers,0.152,Low,10131.42,78,1
+10858,Potential Loyalists,0.152,Low,7167.36,85,1
+10916,Potential Loyalists,0.152,Low,6464.36,64,2
+11031,Loyal Customers,0.152,Low,7571.45,18,2
+11032,Potential Loyalists,0.152,Low,4919.78,33,0
+11095,Loyal Customers,0.152,Low,9344.88,34,3
+11168,At Risk,0.152,Low,5288.26,44,0
+11248,At Risk,0.152,Low,6629.4,99,0
+11314,Loyal Customers,0.152,Low,20945.4,116,5
+11366,At Risk,0.152,Low,3708.36,74,0
+11433,Champions,0.152,Low,6962.62,17,1
+11436,Champions,0.152,Low,9676.65,35,3
+11550,Loyal Customers,0.152,Low,14800.05,137,0
+11679,Champions,0.152,Low,12247.68,54,1
+11684,At Risk,0.152,Low,1629.53,52,2
+11721,Potential Loyalists,0.152,Low,8160.35,88,1
+11748,Champions,0.152,Low,11583.36,61,0
+12123,Champions,0.152,Low,17917.36,43,0
+12326,Champions,0.152,Low,15705.27,85,4
+12410,Champions,0.152,Low,19272.12,12,0
+12429,Loyal Customers,0.152,Low,9750.48,61,1
+10043,At Risk,0.148,Low,6799.6,107,0
+10229,Potential Loyalists,0.148,Low,11287.85,95,1
+10238,Loyal Customers,0.148,Low,8178.25,28,0
+10318,Loyal Customers,0.148,Low,8843.65,10,1
+10350,Potential Loyalists,0.148,Low,7423.6,40,0
+10439,Potential Loyalists,0.148,Low,3989.14,7,1
+10536,At Risk,0.148,Low,3461.82,76,2
+10542,Loyal Customers,0.148,Low,8692.86,19,1
+10740,Loyal Customers,0.148,Low,8743.44,74,0
+11004,Loyal Customers,0.148,Low,9297.72,64,0
+11016,Champions,0.148,Low,15399.9,52,0
+11085,Champions,0.148,Low,11667.25,41,1
+11111,At Risk,0.148,Low,5278.08,75,1
+11172,Potential Loyalists,0.148,Low,4249.65,30,1
+11203,Loyal Customers,0.148,Low,9422.1,65,0
+11336,Champions,0.148,Low,11261.7,65,2
+11381,Loyal Customers,0.148,Low,9075.45,79,0
+11501,Potential Loyalists,0.148,Low,7502.4,96,2
+11639,Potential Loyalists,0.148,Low,7241.25,67,1
+11697,Loyal Customers,0.148,Low,7668.92,87,1
+11896,Loyal Customers,0.148,Low,9052.44,51,0
+11925,Loyal Customers,0.148,Low,20384.2,125,0
+11960,Champions,0.148,Low,17024.07,65,2
+12135,Loyal Customers,0.148,Low,5830.12,7,1
+12144,Potential Loyalists,0.148,Low,4286.48,55,3
+12165,At Risk,0.148,Low,5019.74,45,2
+12251,Champions,0.148,Low,12587.13,45,1
+12404,Loyal Customers,0.148,Low,10295.5,94,1
+12481,Champions,0.148,Low,10125.15,13,0
+12482,Potential Loyalists,0.148,Low,3404.88,18,2
+10003,Loyal Customers,0.144,Low,14882.98,105,0
+10004,At Risk,0.144,Low,4155.69,98,0
+10071,Potential Loyalists,0.144,Low,6499.5,61,3
+10193,Potential Loyalists,0.144,Low,7082.94,125,2
+10302,At Risk,0.144,Low,2811.9,47,3
+10378,Loyal Customers,0.144,Low,8688.26,70,0
+10486,Loyal Customers,0.144,Low,13637.15,86,0
+10690,Champions,0.144,Low,12714.52,90,0
+10763,Loyal Customers,0.144,Low,7770.4,35,1
+10765,Potential Loyalists,0.144,Low,6180.15,28,1
+10771,Loyal Customers,0.144,Low,7428.6,37,0
+10824,Loyal Customers,0.144,Low,8841.9,64,3
+10877,Potential Loyalists,0.144,Low,3608.91,17,2
+10937,Loyal Customers,0.144,Low,7900.68,16,1
+11088,Loyal Customers,0.144,Low,7618.56,3,0
+11322,Champions,0.144,Low,8684.4,22,1
+11350,Loyal Customers,0.144,Low,9860.1,74,0
+11369,Loyal Customers,0.144,Low,5464.5,23,0
+11453,At Risk,0.144,Low,4552.65,45,1
+11571,At Risk,0.144,Low,5592.3,52,3
+11802,Loyal Customers,0.144,Low,10756.12,65,0
+11930,Champions,0.144,Low,11154.7,22,1
+11985,At Risk,0.144,Low,4302.93,68,0
+11998,Loyal Customers,0.144,Low,10098.9,75,2
+12081,Champions,0.144,Low,17260.18,30,0
+12162,Potential Loyalists,0.144,Low,2385.52,23,1
+12412,Champions,0.144,Low,14499.48,21,1
+12419,At Risk,0.144,Low,3171.86,58,0
+10104,At Risk,0.14,Low,5520.16,87,0
+10212,Potential Loyalists,0.14,Low,6479.95,56,4
+10278,Loyal Customers,0.14,Low,15226.1,42,2
+10289,Potential Loyalists,0.14,Low,6648.0,41,5
+10329,At Risk,0.14,Low,5125.89,48,0
+10351,Loyal Customers,0.14,Low,9800.7,44,1
+10413,Potential Loyalists,0.14,Low,8262.08,83,1
+10444,At Risk,0.14,Low,5074.08,39,1
+10683,Champions,0.14,Low,31742.59,103,0
+10790,Loyal Customers,0.14,Low,6293.82,20,0
+10808,Loyal Customers,0.14,Low,13150.15,62,0
+10861,Champions,0.14,Low,12255.11,54,1
+10903,Loyal Customers,0.14,Low,14351.28,75,0
+11145,Champions,0.14,Low,15153.12,96,1
+11444,At Risk,0.14,Low,5021.16,92,0
+11558,Potential Loyalists,0.14,Low,2247.1,61,1
+11583,Champions,0.14,Low,9357.18,2,2
+11705,Champions,0.14,Low,21582.64,76,0
+11727,Loyal Customers,0.14,Low,15183.49,117,1
+11818,Champions,0.14,Low,15552.63,15,0
+11856,Potential Loyalists,0.14,Low,4908.4,124,1
+12005,Potential Loyalists,0.14,Low,6594.56,52,0
+12017,At Risk,0.14,Low,5660.34,88,2
+12038,Loyal Customers,0.14,Low,11229.5,61,4
+12041,Champions,0.14,Low,10909.5,28,1
+12047,Champions,0.14,Low,12866.94,74,1
+12085,Champions,0.14,Low,10236.52,31,2
+12110,Champions,0.14,Low,13884.56,48,2
+12171,Loyal Customers,0.14,Low,5571.05,29,0
+12196,Potential Loyalists,0.14,Low,6615.52,64,4
+12403,Potential Loyalists,0.14,Low,3688.46,13,2
+12500,Champions,0.14,Low,16041.34,69,0
+10042,Champions,0.136,Low,10305.12,41,0
+10173,Champions,0.136,Low,10409.7,32,0
+10295,Loyal Customers,0.136,Low,9870.84,85,1
+10410,Champions,0.136,Low,18776.87,40,2
+10580,Potential Loyalists,0.136,Low,10823.32,70,1
+10655,Loyal Customers,0.136,Low,9390.05,32,3
+10755,At Risk,0.136,Low,5545.5,55,0
+10823,Champions,0.136,Low,12256.74,38,2
+10866,At Risk,0.136,Low,1756.32,51,0
+11083,Potential Loyalists,0.136,Low,6799.04,41,1
+11127,Loyal Customers,0.136,Low,6839.85,48,0
+11157,Champions,0.136,Low,12124.4,30,2
+11173,Potential Loyalists,0.136,Low,4445.2,18,3
+11181,Champions,0.136,Low,11120.16,27,2
+11254,Loyal Customers,0.136,Low,8194.72,88,1
+11277,Loyal Customers,0.136,Low,7434.0,28,2
+11278,Potential Loyalists,0.136,Low,5518.8,20,1
+11505,Loyal Customers,0.136,Low,8005.35,4,2
+11607,Champions,0.136,Low,9347.94,24,3
+11653,Loyal Customers,0.136,Low,11004.72,89,2
+11747,Champions,0.136,Low,12736.02,27,0
+11792,Loyal Customers,0.136,Low,9972.1,67,2
+11832,Champions,0.136,Low,11580.6,4,4
+11964,Loyal Customers,0.136,Low,7113.6,4,0
+12010,Champions,0.136,Low,9046.56,10,1
+12077,At Risk,0.136,Low,4896.6,66,2
+12231,Loyal Customers,0.136,Low,5474.5,11,2
+12241,Loyal Customers,0.136,Low,7045.14,58,2
+12263,Champions,0.136,Low,12880.86,70,1
+12316,Potential Loyalists,0.136,Low,4803.5,36,0
+12442,Champions,0.136,Low,12979.04,62,0
+12466,Potential Loyalists,0.136,Low,5726.67,38,3
+10005,Potential Loyalists,0.132,Low,6080.79,64,0
+10041,Potential Loyalists,0.132,Low,4278.92,21,3
+10067,Potential Loyalists,0.132,Low,5235.96,20,1
+10188,Champions,0.132,Low,12653.9,96,2
+10233,Potential Loyalists,0.132,Low,8295.33,34,1
+10253,Champions,0.132,Low,17413.68,96,0
+10277,Potential Loyalists,0.132,Low,6937.75,42,2
+10299,Loyal Customers,0.132,Low,22031.9,166,0
+10352,Potential Loyalists,0.132,Low,7192.9,70,1
+10419,Loyal Customers,0.132,Low,10047.54,45,2
+10433,Potential Loyalists,0.132,Low,6593.73,11,0
+10553,Loyal Customers,0.132,Low,13608.54,89,1
+10661,Champions,0.132,Low,16151.88,28,1
+10748,At Risk,0.132,Low,8128.23,76,2
+10772,Potential Loyalists,0.132,Low,7217.2,68,0
+10996,Champions,0.132,Low,17566.99,29,2
+11090,Champions,0.132,Low,11356.8,46,2
+11198,Loyal Customers,0.132,Low,8810.4,42,0
+11246,Potential Loyalists,0.132,Low,6620.91,58,1
+11291,Champions,0.132,Low,16551.71,55,1
+11304,Potential Loyalists,0.132,Low,4183.6,35,2
+11360,Potential Loyalists,0.132,Low,6155.92,64,2
+11442,Champions,0.132,Low,9977.3,57,0
+11454,Loyal Customers,0.132,Low,8002.0,14,0
+11490,Champions,0.132,Low,11697.44,40,0
+11560,At Risk,0.132,Low,4475.25,72,0
+11640,Champions,0.132,Low,16171.38,71,0
+11731,Loyal Customers,0.132,Low,19014.2,126,1
+11809,Potential Loyalists,0.132,Low,5087.72,22,2
+11903,Potential Loyalists,0.132,Low,3778.53,26,3
+11932,Champions,0.132,Low,13158.85,47,2
+12054,Loyal Customers,0.132,Low,22739.04,110,0
+12167,Champions,0.132,Low,16250.92,23,2
+12228,Loyal Customers,0.132,Low,6817.37,41,3
+12342,Champions,0.132,Low,8982.0,25,2
+12443,Loyal Customers,0.132,Low,6042.05,62,1
+12492,At Risk,0.132,Low,3079.32,80,2
+10130,Potential Loyalists,0.128,Low,7674.9,57,1
+10142,Champions,0.128,Low,13423.56,52,1
+10178,At Risk,0.128,Low,2637.94,65,2
+10339,Potential Loyalists,0.128,Low,5483.6,21,1
+10421,Champions,0.128,Low,12993.72,33,3
+10467,Champions,0.128,Low,12487.7,34,3
+10590,Champions,0.128,Low,9997.44,33,0
+10660,Loyal Customers,0.128,Low,9860.64,55,1
+10798,Potential Loyalists,0.128,Low,6612.88,44,0
+10847,Champions,0.128,Low,13788.32,43,3
+11082,Champions,0.128,Low,17059.2,4,1
+11204,Potential Loyalists,0.128,Low,7448.04,81,0
+11247,Needs Attention,0.128,Low,5322.99,105,0
+11300,Loyal Customers,0.128,Low,14135.58,83,1
+11372,Loyal Customers,0.128,Low,6746.34,21,0
+11495,Loyal Customers,0.128,Low,11214.15,77,2
+11598,Champions,0.128,Low,10275.5,29,0
+11826,Champions,0.128,Low,13573.44,59,1
+12136,Champions,0.128,Low,15019.76,63,1
+12193,Champions,0.128,Low,10846.48,55,3
+10059,Champions,0.124,Low,15788.64,42,0
+10081,Loyal Customers,0.124,Low,8287.32,25,1
+10144,Potential Loyalists,0.124,Low,5171.58,21,1
+10180,Loyal Customers,0.124,Low,17270.16,123,0
+10211,Potential Loyalists,0.124,Low,7206.8,74,1
+10265,Loyal Customers,0.124,Low,9071.85,55,1
+10304,Loyal Customers,0.124,Low,7255.5,22,3
+10399,Loyal Customers,0.124,Low,13480.68,114,1
+10548,Loyal Customers,0.124,Low,10036.25,44,0
+10551,At Risk,0.124,Low,4303.6,41,1
+10624,Champions,0.124,Low,14140.35,52,1
+10634,Champions,0.124,Low,13532.08,38,2
+10826,Potential Loyalists,0.124,Low,4309.75,38,1
+11109,Champions,0.124,Low,13929.6,86,0
+11152,Loyal Customers,0.124,Low,10422.42,56,1
+11332,Potential Loyalists,0.124,Low,3156.45,36,1
+11334,Potential Loyalists,0.124,Low,4182.92,31,1
+11364,Loyal Customers,0.124,Low,13783.35,93,1
+11396,Champions,0.124,Low,14978.95,15,0
+11408,Champions,0.124,Low,17796.9,26,0
+11445,Potential Loyalists,0.124,Low,4451.85,50,3
+11515,Champions,0.124,Low,9787.38,33,1
+11518,Loyal Customers,0.124,Low,11608.14,42,3
+11553,Loyal Customers,0.124,Low,8689.8,31,1
+11609,At Risk,0.124,Low,2673.56,64,2
+11836,Loyal Customers,0.124,Low,7777.6,35,0
+11982,Loyal Customers,0.124,Low,13677.78,82,2
+12286,Potential Loyalists,0.124,Low,5740.05,18,0
+12361,Potential Loyalists,0.124,Low,7728.09,40,1
+12459,Champions,0.124,Low,18602.85,20,0
+10009,Champions,0.12,Low,13869.66,69,2
+10021,Loyal Customers,0.12,Low,23939.96,114,1
+10078,Loyal Customers,0.12,Low,7273.35,28,1
+10093,Potential Loyalists,0.12,Low,8082.87,45,2
+10288,Champions,0.12,Low,12306.0,48,1
+10358,Potential Loyalists,0.12,Low,6502.8,51,1
+10437,Champions,0.12,Low,17890.9,36,0
+10443,Loyal Customers,0.12,Low,6847.05,25,2
+10468,Loyal Customers,0.12,Low,10143.72,44,0
+10474,Potential Loyalists,0.12,Low,8579.25,67,1
+10570,Champions,0.12,Low,12624.48,20,3
+10638,Loyal Customers,0.12,Low,15173.9,49,1
+10648,Loyal Customers,0.12,Low,11538.25,58,2
+10666,Loyal Customers,0.12,Low,6644.08,33,0
+10738,Loyal Customers,0.12,Low,4103.28,28,0
+10743,Loyal Customers,0.12,Low,6075.88,25,0
+10753,Potential Loyalists,0.12,Low,4454.85,16,0
+10921,Loyal Customers,0.12,Low,10923.4,53,0
+10938,Champions,0.12,Low,15640.8,47,0
+11054,Champions,0.12,Low,14284.25,15,2
+11118,Loyal Customers,0.12,Low,18174.32,113,0
+11123,At Risk,0.12,Low,1603.06,52,1
+11131,Loyal Customers,0.12,Low,10807.55,83,0
+11175,Champions,0.12,Low,25499.64,89,1
+11234,Potential Loyalists,0.12,Low,7459.6,49,1
+11347,Loyal Customers,0.12,Low,8176.3,9,1
+11461,Champions,0.12,Low,13715.45,41,1
+11569,Champions,0.12,Low,13264.92,30,0
+11600,Loyal Customers,0.12,Low,14178.78,122,0
+11619,Potential Loyalists,0.12,Low,8172.76,44,0
+11634,Champions,0.12,Low,11497.98,18,1
+11642,Loyal Customers,0.12,Low,5462.1,28,1
+11678,Loyal Customers,0.12,Low,9227.6,58,1
+11700,Champions,0.12,Low,22346.87,82,3
+11864,Potential Loyalists,0.12,Low,7324.4,72,0
+11924,Loyal Customers,0.12,Low,9103.72,34,0
+11956,Loyal Customers,0.12,Low,11935.14,101,0
+11957,Loyal Customers,0.12,Low,11335.75,69,0
+12014,Potential Loyalists,0.12,Low,4958.05,54,2
+12025,Loyal Customers,0.12,Low,10249.25,63,3
+12055,Champions,0.12,Low,16357.6,36,4
+12114,Loyal Customers,0.12,Low,6193.35,37,2
+12292,Loyal Customers,0.12,Low,6400.0,41,2
+12300,Champions,0.12,Low,8823.51,20,0
+12330,Champions,0.12,Low,14265.44,35,0
+12417,Champions,0.12,Low,17018.73,94,2
+12480,At Risk,0.12,Low,2856.92,67,3
+10090,Loyal Customers,0.116,Low,12267.05,46,1
+10138,Champions,0.116,Low,15632.54,76,2
+10160,Champions,0.116,Low,10254.65,51,0
+10284,Potential Loyalists,0.116,Low,8290.25,67,0
+10300,Potential Loyalists,0.116,Low,8270.32,6,1
+10321,Loyal Customers,0.116,Low,10067.65,58,2
+10326,Potential Loyalists,0.116,Low,6263.34,31,0
+10369,Loyal Customers,0.116,Low,9992.08,38,3
+10381,Loyal Customers,0.116,Low,9845.6,34,3
+10417,Champions,0.116,Low,15938.82,80,1
+10476,Loyal Customers,0.116,Low,11430.18,83,0
+10528,Potential Loyalists,0.116,Low,3708.03,20,3
+10686,Champions,0.116,Low,12036.06,91,1
+10693,Loyal Customers,0.116,Low,16832.43,147,0
+10804,Potential Loyalists,0.116,Low,7005.57,34,5
+10848,Potential Loyalists,0.116,Low,4298.19,13,0
+10872,Loyal Customers,0.116,Low,9908.08,30,1
+11072,Potential Loyalists,0.116,Low,6645.72,41,0
+11120,Potential Loyalists,0.116,Low,5583.75,18,0
+11195,Potential Loyalists,0.116,Low,6365.04,67,2
+11208,Loyal Customers,0.116,Low,7536.15,26,0
+11229,At Risk,0.116,Low,4091.28,42,2
+11363,Loyal Customers,0.116,Low,9673.76,59,1
+11410,Loyal Customers,0.116,Low,9509.2,73,0
+11465,Loyal Customers,0.116,Low,10681.92,12,3
+11480,Loyal Customers,0.116,Low,9744.56,72,1
+11514,Potential Loyalists,0.116,Low,5023.55,74,1
+11586,Potential Loyalists,0.116,Low,8745.76,72,0
+11621,Champions,0.116,Low,15713.88,37,2
+11646,At Risk,0.116,Low,5361.12,41,0
+11690,Potential Loyalists,0.116,Low,8408.7,83,1
+11989,Loyal Customers,0.116,Low,18464.49,106,0
+12002,Potential Loyalists,0.116,Low,5818.86,27,2
+12039,Champions,0.116,Low,12367.65,27,6
+12227,Potential Loyalists,0.116,Low,8242.88,124,0
+12271,Potential Loyalists,0.116,Low,5173.0,85,1
+12357,At Risk,0.116,Low,3429.68,47,1
+12414,Champions,0.116,Low,13499.36,88,2
+10034,Champions,0.112,Low,20971.9,82,3
+10058,Potential Loyalists,0.112,Low,7310.8,56,0
+10084,Potential Loyalists,0.112,Low,2436.15,35,1
+10085,Potential Loyalists,0.112,Low,7709.28,48,1
+10106,Champions,0.112,Low,21236.38,57,3
+10113,Potential Loyalists,0.112,Low,7104.09,48,3
+10222,Loyal Customers,0.112,Low,12199.74,71,1
+10370,Champions,0.112,Low,14331.52,93,1
+10400,Loyal Customers,0.112,Low,7863.66,40,0
+10485,Potential Loyalists,0.112,Low,4060.06,6,3
+10494,Potential Loyalists,0.112,Low,2272.08,30,0
+10500,Potential Loyalists,0.112,Low,9211.92,66,1
+10540,Champions,0.112,Low,14220.57,13,2
+10631,Potential Loyalists,0.112,Low,7666.2,62,2
+10780,Potential Loyalists,0.112,Low,3725.1,21,0
+10813,Loyal Customers,0.112,Low,11700.12,82,0
+10860,Champions,0.112,Low,16880.0,94,0
+10922,Loyal Customers,0.112,Low,6112.55,41,2
+11043,Champions,0.112,Low,10549.77,40,0
+11255,Potential Loyalists,0.112,Low,5301.7,26,2
+11387,Loyal Customers,0.112,Low,9135.65,50,1
+11420,Loyal Customers,0.112,Low,8610.08,60,2
+11719,At Risk,0.112,Low,2506.68,65,1
+11742,Champions,0.112,Low,9027.15,24,5
+11782,Loyal Customers,0.112,Low,5074.05,28,0
+11829,Champions,0.112,Low,13679.75,63,1
+11950,Potential Loyalists,0.112,Low,2331.04,37,0
+11995,Potential Loyalists,0.112,Low,3441.54,62,2
+12051,Loyal Customers,0.112,Low,10201.04,52,1
+12176,Loyal Customers,0.112,Low,8336.65,47,0
+12189,Loyal Customers,0.112,Low,7210.12,27,1
+12210,Potential Loyalists,0.112,Low,4741.8,38,1
+12433,Champions,0.112,Low,10401.79,33,1
+10110,Champions,0.108,Low,11858.8,1,1
+10170,Potential Loyalists,0.108,Low,9223.12,56,0
+10171,Loyal Customers,0.108,Low,10093.1,54,3
+10195,Loyal Customers,0.108,Low,8619.0,15,0
+10313,Potential Loyalists,0.108,Low,7912.2,65,1
+10330,Potential Loyalists,0.108,Low,8464.3,113,1
+10446,Loyal Customers,0.108,Low,9903.4,28,1
+10493,Potential Loyalists,0.108,Low,4588.96,35,0
+10578,Champions,0.108,Low,9787.2,37,2
+10901,Potential Loyalists,0.108,Low,4921.22,26,1
+10957,At Risk,0.108,Low,3640.95,77,1
+10960,Champions,0.108,Low,10428.64,17,2
+10979,Champions,0.108,Low,20798.2,65,1
+11015,At Risk,0.108,Low,4737.81,88,0
+11035,Potential Loyalists,0.108,Low,5910.68,70,1
+11056,Loyal Customers,0.108,Low,7513.72,29,1
+11165,Loyal Customers,0.108,Low,7410.4,45,2
+11224,Loyal Customers,0.108,Low,8622.25,52,0
+11285,Champions,0.108,Low,16336.39,77,1
+11297,Champions,0.108,Low,16475.6,96,0
+11359,Champions,0.108,Low,20564.56,16,5
+11401,At Risk,0.108,Low,5698.68,46,4
+11464,Potential Loyalists,0.108,Low,6641.25,31,0
+11541,Loyal Customers,0.108,Low,11604.06,66,0
+11631,Champions,0.108,Low,12566.15,3,1
+11753,Loyal Customers,0.108,Low,8055.45,23,2
+11761,Potential Loyalists,0.108,Low,4087.42,26,1
+11928,Loyal Customers,0.108,Low,7776.0,44,0
+11983,Potential Loyalists,0.108,Low,5479.02,59,2
+12237,Champions,0.108,Low,13566.35,57,0
+12275,Champions,0.108,Low,8820.78,64,1
+12399,Potential Loyalists,0.108,Low,7383.6,64,0
+12440,Champions,0.108,Low,10681.08,59,0
+12489,Champions,0.108,Low,14121.18,29,2
+10008,Loyal Customers,0.104,Low,6694.05,19,1
+10010,At Risk,0.104,Low,2513.31,53,1
+10312,Loyal Customers,0.104,Low,9394.05,6,1
+10317,Champions,0.104,Low,17697.51,42,2
+10344,Champions,0.104,Low,13084.5,14,0
+10414,Champions,0.104,Low,21487.41,12,0
+10449,Champions,0.104,Low,13803.5,7,2
+10497,Loyal Customers,0.104,Low,8395.16,34,0
+10672,Champions,0.104,Low,13986.9,13,1
+10687,Loyal Customers,0.104,Low,11042.84,12,2
+10704,Loyal Customers,0.104,Low,9931.26,59,1
+10786,At Risk,0.104,Low,2254.2,45,1
+10907,Loyal Customers,0.104,Low,9351.15,54,0
+11038,Potential Loyalists,0.104,Low,8730.68,79,2
+11143,Potential Loyalists,0.104,Low,6371.28,30,0
+11170,Champions,0.104,Low,14605.5,20,0
+11206,Potential Loyalists,0.104,Low,8348.85,3,3
+11217,Loyal Customers,0.104,Low,8796.85,78,2
+11240,Champions,0.104,Low,15979.32,34,2
+11330,Loyal Customers,0.104,Low,8672.79,75,2
+11418,Potential Loyalists,0.104,Low,7576.72,50,0
+11438,Champions,0.104,Low,13257.84,65,1
+11463,Potential Loyalists,0.104,Low,7970.34,18,0
+11626,Loyal Customers,0.104,Low,10816.75,39,2
+11759,Loyal Customers,0.104,Low,4440.45,61,1
+11767,Loyal Customers,0.104,Low,9938.25,43,2
+11804,At Risk,0.104,Low,2400.42,53,2
+11823,Champions,0.104,Low,9027.0,38,1
+11828,Potential Loyalists,0.104,Low,8407.2,71,1
+11871,Potential Loyalists,0.104,Low,6372.28,58,2
+11937,Potential Loyalists,0.104,Low,6655.64,86,1
+11984,Loyal Customers,0.104,Low,6552.5,37,0
+12094,Potential Loyalists,0.104,Low,5566.52,45,2
+12150,Loyal Customers,0.104,Low,6323.96,29,1
+12490,Loyal Customers,0.104,Low,7794.2,62,0
+12494,Potential Loyalists,0.104,Low,5000.84,13,0
+12498,Loyal Customers,0.104,Low,9652.04,41,0
+10118,Potential Loyalists,0.1,Low,7032.72,75,0
+10147,Champions,0.1,Low,19407.06,65,2
+10179,Potential Loyalists,0.1,Low,5754.81,31,1
+10243,Loyal Customers,0.1,Low,9113.45,38,0
+10342,Loyal Customers,0.1,Low,10421.2,17,1
+10397,Potential Loyalists,0.1,Low,4780.14,20,1
+10447,Potential Loyalists,0.1,Low,6856.8,75,0
+10589,Champions,0.1,Low,13312.14,19,3
+10664,Potential Loyalists,0.1,Low,7813.55,42,2
+10681,Champions,0.1,Low,14385.36,75,2
+10785,Loyal Customers,0.1,Low,7544.58,37,0
+10789,Champions,0.1,Low,18185.02,78,1
+10806,Potential Loyalists,0.1,Low,10844.75,77,0
+10839,Potential Loyalists,0.1,Low,8185.85,84,0
+10880,Loyal Customers,0.1,Low,13205.94,120,2
+10997,Loyal Customers,0.1,Low,6549.76,38,1
+11000,Champions,0.1,Low,9578.05,32,1
+11021,Loyal Customers,0.1,Low,9266.1,48,1
+11065,At Risk,0.1,Low,2714.88,56,2
+11099,Loyal Customers,0.1,Low,10272.64,69,0
+11216,Loyal Customers,0.1,Low,10623.7,50,2
+11263,Champions,0.1,Low,9193.73,36,0
+11270,Loyal Customers,0.1,Low,7764.42,61,2
+11286,Champions,0.1,Low,14086.7,22,0
+11295,Champions,0.1,Low,19953.9,5,3
+11450,Potential Loyalists,0.1,Low,8130.65,71,0
+11452,Loyal Customers,0.1,Low,3901.35,37,0
+11507,Potential Loyalists,0.1,Low,4758.5,22,0
+11706,Loyal Customers,0.1,Low,8512.55,59,2
+11749,Potential Loyalists,0.1,Low,7531.4,66,0
+11750,Champions,0.1,Low,12094.86,18,1
+11763,Potential Loyalists,0.1,Low,2672.0,60,2
+11779,Potential Loyalists,0.1,Low,5631.28,34,1
+11805,Potential Loyalists,0.1,Low,5096.85,19,0
+11808,Potential Loyalists,0.1,Low,3442.58,30,6
+11972,At Risk,0.1,Low,4190.88,43,2
+11976,Potential Loyalists,0.1,Low,5324.12,60,1
+12202,Champions,0.1,Low,12274.15,47,2
+12332,Champions,0.1,Low,18293.52,47,0
+12343,Potential Loyalists,0.1,Low,6938.72,76,2
+12359,Champions,0.1,Low,12954.6,13,3
+12370,Champions,0.1,Low,14481.8,28,0
+10001,Potential Loyalists,0.096,Low,7913.95,39,0
+10061,Potential Loyalists,0.096,Low,5495.56,15,1
+10082,Potential Loyalists,0.096,Low,9443.88,104,1
+10116,Loyal Customers,0.096,Low,10746.65,19,4
+10276,Champions,0.096,Low,15455.04,42,2
+10353,Champions,0.096,Low,18357.72,24,2
+10411,Loyal Customers,0.096,Low,8363.64,60,1
+10568,Champions,0.096,Low,17351.74,39,1
+10673,Champions,0.096,Low,20680.2,53,0
+10699,Loyal Customers,0.096,Low,8075.82,57,1
+10817,Potential Loyalists,0.096,Low,4264.74,17,1
+10926,Potential Loyalists,0.096,Low,5203.32,35,0
+10978,Champions,0.096,Low,11819.71,47,2
+10990,Loyal Customers,0.096,Low,8900.85,68,1
+11096,Potential Loyalists,0.096,Low,7016.04,42,0
+11171,Potential Loyalists,0.096,Low,6435.36,59,1
+11305,Champions,0.096,Low,28938.72,66,4
+11337,Potential Loyalists,0.096,Low,3723.36,37,2
+11503,Potential Loyalists,0.096,Low,3452.68,41,2
+11758,Champions,0.096,Low,12562.5,55,0
+11793,Potential Loyalists,0.096,Low,7847.22,27,0
+11890,Champions,0.096,Low,13271.51,68,1
+11997,Loyal Customers,0.096,Low,8660.7,70,1
+12070,Champions,0.096,Low,11135.95,45,0
+12109,Potential Loyalists,0.096,Low,6984.6,78,1
+12148,Loyal Customers,0.096,Low,9565.75,61,0
+12314,Potential Loyalists,0.096,Low,5785.15,72,2
+12431,Potential Loyalists,0.096,Low,6401.7,27,1
+12465,Potential Loyalists,0.096,Low,2482.2,23,2
+12493,Potential Loyalists,0.096,Low,6769.64,47,2
+10006,Loyal Customers,0.092,Low,11093.45,39,0
+10076,Potential Loyalists,0.092,Low,5757.06,33,1
+10143,Potential Loyalists,0.092,Low,4472.44,36,2
+10149,Potential Loyalists,0.092,Low,8388.59,107,1
+10152,At Risk,0.092,Low,1977.04,39,0
+10165,Champions,0.092,Low,18326.64,19,1
+10671,Loyal Customers,0.092,Low,8545.05,19,1
+10712,Loyal Customers,0.092,Low,8797.9,63,2
+10719,Potential Loyalists,0.092,Low,4254.09,26,2
+10819,Potential Loyalists,0.092,Low,7832.88,60,1
+10962,Potential Loyalists,0.092,Low,7301.88,16,1
+11221,Champions,0.092,Low,21688.29,64,3
+11264,Loyal Customers,0.092,Low,6348.2,30,0
+11320,Loyal Customers,0.092,Low,9476.94,45,1
+11345,Champions,0.092,Low,10576.08,13,1
+11412,Potential Loyalists,0.092,Low,5544.44,16,3
+11416,Champions,0.092,Low,14239.0,59,0
+11470,Champions,0.092,Low,17707.97,32,1
+11511,Champions,0.092,Low,10485.35,29,1
+11530,Champions,0.092,Low,10453.68,23,0
+11608,Loyal Customers,0.092,Low,6444.88,26,0
+11648,Potential Loyalists,0.092,Low,1180.74,17,0
+11754,Potential Loyalists,0.092,Low,5675.64,20,1
+11820,Potential Loyalists,0.092,Low,5613.36,17,2
+11861,Potential Loyalists,0.092,Low,3529.32,27,0
+11882,Champions,0.092,Low,14969.15,23,1
+12052,Potential Loyalists,0.092,Low,7150.4,70,0
+12072,Loyal Customers,0.092,Low,9060.1,69,2
+12082,Champions,0.092,Low,19409.3,11,2
+12117,Potential Loyalists,0.092,Low,7472.8,52,0
+12208,Potential Loyalists,0.092,Low,3139.62,26,0
+12244,Loyal Customers,0.092,Low,10215.08,16,0
+12323,Potential Loyalists,0.092,Low,5177.32,44,0
+12362,Potential Loyalists,0.092,Low,3375.38,34,2
+12460,Champions,0.092,Low,17344.62,13,0
+10048,Champions,0.088,Low,15319.92,33,0
+10056,Champions,0.088,Low,17020.24,81,2
+10092,Loyal Customers,0.088,Low,11312.0,62,0
+10122,Loyal Customers,0.088,Low,7932.61,79,1
+10157,Champions,0.088,Low,9729.54,7,2
+10203,Loyal Customers,0.088,Low,6281.58,14,2
+10255,Potential Loyalists,0.088,Low,6613.48,51,1
+10340,Potential Loyalists,0.088,Low,7782.48,63,1
+10355,Loyal Customers,0.088,Low,10469.28,47,2
+10388,Loyal Customers,0.088,Low,14487.12,109,1
+10498,Loyal Customers,0.088,Low,12577.68,83,0
+10505,Champions,0.088,Low,13272.56,78,2
+10530,Loyal Customers,0.088,Low,8817.75,37,0
+10639,Champions,0.088,Low,15123.24,66,0
+10714,Loyal Customers,0.088,Low,10649.28,14,0
+10762,Loyal Customers,0.088,Low,11132.1,40,4
+10845,Potential Loyalists,0.088,Low,7364.96,50,0
+10867,Loyal Customers,0.088,Low,6425.9,20,2
+11084,At Risk,0.088,Low,2686.82,61,1
+11134,Champions,0.088,Low,9690.5,29,3
+11238,Loyal Customers,0.088,Low,10575.4,52,2
+11331,Champions,0.088,Low,8990.28,25,1
+11357,Potential Loyalists,0.088,Low,3773.76,61,0
+11574,Champions,0.088,Low,12925.68,49,0
+11755,Champions,0.088,Low,19075.3,9,1
+11777,Loyal Customers,0.088,Low,6863.78,45,1
+11780,Champions,0.088,Low,13596.6,61,2
+11781,Loyal Customers,0.088,Low,7012.86,58,2
+11822,At Risk,0.088,Low,3374.18,44,1
+11847,Champions,0.088,Low,11391.68,32,0
+12037,Potential Loyalists,0.088,Low,7591.29,28,1
+12155,Loyal Customers,0.088,Low,11116.76,10,0
+12170,Champions,0.088,Low,14843.52,18,0
+12280,Champions,0.088,Low,10253.75,37,2
+12386,Champions,0.088,Low,15731.1,78,2
+12394,Potential Loyalists,0.088,Low,6189.66,40,0
+12427,Potential Loyalists,0.088,Low,6499.88,48,2
+12456,Loyal Customers,0.088,Low,9228.65,61,0
+10102,Champions,0.084,Low,16306.08,75,2
+10135,Loyal Customers,0.084,Low,12187.5,42,0
+10182,Champions,0.084,Low,12811.26,22,0
+10484,Loyal Customers,0.084,Low,7473.06,40,0
+10569,Potential Loyalists,0.084,Low,3767.16,25,0
+10618,Champions,0.084,Low,15657.81,53,2
+10694,Champions,0.084,Low,13707.68,54,0
+10710,Potential Loyalists,0.084,Low,8268.36,69,0
+10711,Potential Loyalists,0.084,Low,8330.9,44,0
+11047,Champions,0.084,Low,11636.7,20,0
+11058,Champions,0.084,Low,12663.96,41,1
+11080,Potential Loyalists,0.084,Low,3545.58,12,1
+11086,Loyal Customers,0.084,Low,13261.86,68,1
+11104,Potential Loyalists,0.084,Low,3852.8,22,1
+11196,Champions,0.084,Low,9115.45,25,0
+11342,Loyal Customers,0.084,Low,7234.24,34,3
+11377,Champions,0.084,Low,6413.84,20,1
+11498,Champions,0.084,Low,19400.67,19,2
+11601,Champions,0.084,Low,8783.9,29,1
+11685,Loyal Customers,0.084,Low,7703.3,27,0
+11722,Loyal Customers,0.084,Low,8431.45,20,0
+11745,Potential Loyalists,0.084,Low,1711.78,28,3
+11807,Champions,0.084,Low,11405.7,38,1
+11841,Champions,0.084,Low,25497.01,43,2
+11874,Champions,0.084,Low,14852.74,67,2
+11878,Champions,0.084,Low,14058.52,38,0
+11887,Champions,0.084,Low,15016.2,20,2
+11897,Potential Loyalists,0.084,Low,3915.9,11,1
+11909,Potential Loyalists,0.084,Low,6917.08,50,0
+11921,At Risk,0.084,Low,5027.43,51,2
+11942,Loyal Customers,0.084,Low,8353.64,38,1
+12046,Champions,0.084,Low,12283.75,49,1
+12121,Champions,0.084,Low,16891.7,47,2
+12143,Potential Loyalists,0.084,Low,3739.36,38,2
+12157,Loyal Customers,0.084,Low,6726.48,69,1
+12179,Champions,0.084,Low,15834.84,12,3
+12353,Potential Loyalists,0.084,Low,7027.92,71,2
+12379,Champions,0.084,Low,11902.08,31,2
+12402,Potential Loyalists,0.084,Low,7064.68,57,2
+12411,Champions,0.084,Low,8855.0,52,1
+12437,Champions,0.084,Low,13908.09,83,1
+12457,Champions,0.084,Low,8581.8,61,1
+12479,Champions,0.084,Low,15062.0,76,2
+10111,Loyal Customers,0.08,Low,8883.54,102,1
+10174,Champions,0.08,Low,16022.9,15,1
+10176,Champions,0.08,Low,14906.64,23,1
+10314,Champions,0.08,Low,25688.48,22,0
+10331,Potential Loyalists,0.08,Low,8317.56,61,2
+10335,Potential Loyalists,0.08,Low,2881.12,25,1
+10364,Champions,0.08,Low,13692.7,58,1
+10380,Potential Loyalists,0.08,Low,9906.35,78,1
+10451,Potential Loyalists,0.08,Low,3883.42,28,1
+10488,Loyal Customers,0.08,Low,9358.45,54,1
+10591,Potential Loyalists,0.08,Low,5476.59,27,2
+10654,Champions,0.08,Low,13116.88,73,1
+10741,Champions,0.08,Low,11809.9,38,0
+10760,Potential Loyalists,0.08,Low,3142.34,27,0
+10868,Champions,0.08,Low,17627.31,86,6
+10882,Champions,0.08,Low,14074.34,29,1
+10918,Potential Loyalists,0.08,Low,4957.98,25,2
+10987,Potential Loyalists,0.08,Low,6304.48,110,1
+11074,Loyal Customers,0.08,Low,10354.15,49,1
+11076,Champions,0.08,Low,11201.61,27,0
+11159,Loyal Customers,0.08,Low,8661.1,109,1
+11292,Champions,0.08,Low,13974.93,40,0
+11329,Champions,0.08,Low,28732.99,48,1
+11341,Loyal Customers,0.08,Low,8895.3,44,2
+11466,Champions,0.08,Low,11712.32,11,1
+11471,Loyal Customers,0.08,Low,7409.88,50,0
+11592,Potential Loyalists,0.08,Low,5354.88,62,1
+11618,At Risk,0.08,Low,4880.25,78,1
+11625,Champions,0.08,Low,12482.88,55,0
+11729,Potential Loyalists,0.08,Low,6457.48,79,1
+12223,Loyal Customers,0.08,Low,6394.6,35,0
+12236,Loyal Customers,0.08,Low,8045.7,75,2
+12269,Champions,0.08,Low,13282.02,79,2
+12288,At Risk,0.08,Low,5563.71,62,1
+12378,Loyal Customers,0.08,Low,6141.32,37,1
+12441,Loyal Customers,0.08,Low,5303.7,38,1
+12452,Potential Loyalists,0.08,Low,5395.16,25,1
+10012,Champions,0.076,Low,11653.39,22,1
+10123,Potential Loyalists,0.076,Low,7834.8,62,0
+10139,Loyal Customers,0.076,Low,5920.15,36,1
+10146,Loyal Customers,0.076,Low,10671.12,54,1
+10220,Potential Loyalists,0.076,Low,6074.37,18,1
+10268,Potential Loyalists,0.076,Low,7507.65,59,1
+10270,Loyal Customers,0.076,Low,8755.25,43,0
+10293,At Risk,0.076,Low,4860.3,69,1
+10523,Loyal Customers,0.076,Low,8491.35,8,1
+10575,Loyal Customers,0.076,Low,10442.76,77,1
+10752,Champions,0.076,Low,28194.27,48,0
+10799,Champions,0.076,Low,14707.56,11,2
+10881,Champions,0.076,Low,11243.92,20,1
+10906,Champions,0.076,Low,11851.77,30,1
+10927,Champions,0.076,Low,12875.1,79,1
+10934,Potential Loyalists,0.076,Low,4485.0,23,0
+10977,Potential Loyalists,0.076,Low,6985.6,63,1
+11137,Champions,0.076,Low,10715.58,28,0
+11258,Champions,0.076,Low,13217.64,27,0
+11326,Champions,0.076,Low,25355.1,45,1
+11599,Loyal Customers,0.076,Low,8907.2,43,0
+11614,Potential Loyalists,0.076,Low,3916.46,16,2
+11889,Potential Loyalists,0.076,Low,5705.24,24,1
+11911,Champions,0.076,Low,14999.04,26,2
+11935,Champions,0.076,Low,18744.84,25,2
+12031,Loyal Customers,0.076,Low,9751.28,44,0
+12293,Champions,0.076,Low,14826.16,9,2
+12371,Champions,0.076,Low,16321.68,28,1
+12376,Champions,0.076,Low,11601.66,26,1
+10096,Champions,0.072,Low,17826.66,44,2
+10194,Loyal Customers,0.072,Low,9907.14,62,2
+10393,Loyal Customers,0.072,Low,10634.15,58,1
+10707,Potential Loyalists,0.072,Low,3655.52,43,1
+10782,Loyal Customers,0.072,Low,11339.45,37,2
+10949,Champions,0.072,Low,12934.62,10,1
+11050,Loyal Customers,0.072,Low,8208.76,30,1
+11069,Loyal Customers,0.072,Low,8864.24,63,2
+11155,Potential Loyalists,0.072,Low,5093.97,38,2
+11249,Potential Loyalists,0.072,Low,8473.92,75,1
+11257,Champions,0.072,Low,22736.4,40,1
+11274,Potential Loyalists,0.072,Low,4086.14,36,0
+11302,Loyal Customers,0.072,Low,8995.5,67,2
+11328,Champions,0.072,Low,16932.79,12,0
+11375,Champions,0.072,Low,11282.46,16,0
+11419,Champions,0.072,Low,15971.6,61,1
+11492,Champions,0.072,Low,23170.4,52,4
+11554,Potential Loyalists,0.072,Low,3978.38,22,0
+11692,Loyal Customers,0.072,Low,8192.68,26,1
+11717,Loyal Customers,0.072,Low,4953.96,35,2
+11752,Loyal Customers,0.072,Low,10625.2,21,1
+11788,Champions,0.072,Low,21269.43,31,2
+11913,Champions,0.072,Low,20754.08,38,2
+11955,Champions,0.072,Low,22529.6,16,2
+11958,Loyal Customers,0.072,Low,8189.32,20,0
+11990,Potential Loyalists,0.072,Low,2910.4,24,0
+12067,Potential Loyalists,0.072,Low,2431.54,35,1
+12156,Champions,0.072,Low,10550.7,42,1
+12186,Potential Loyalists,0.072,Low,7640.44,69,2
+12291,Potential Loyalists,0.072,Low,7554.68,55,0
+12338,Loyal Customers,0.072,Low,10902.96,31,2
+12340,Loyal Customers,0.072,Low,9893.56,25,1
+10023,Champions,0.068,Low,14514.92,56,1
+10063,Potential Loyalists,0.068,Low,4105.4,38,1
+10153,Potential Loyalists,0.068,Low,8494.5,39,0
+10162,Champions,0.068,Low,13158.05,27,1
+10250,Potential Loyalists,0.068,Low,3386.92,22,1
+10328,Champions,0.068,Low,9203.53,59,0
+10427,Loyal Customers,0.068,Low,6963.68,31,2
+10584,Potential Loyalists,0.068,Low,10863.55,75,1
+10596,Loyal Customers,0.068,Low,7868.68,12,0
+10723,Champions,0.068,Low,21116.88,7,1
+10889,Champions,0.068,Low,12608.04,38,2
+10920,Potential Loyalists,0.068,Low,7746.12,48,1
+10931,Loyal Customers,0.068,Low,3677.17,17,1
+11060,At Risk,0.068,Low,1513.64,51,1
+11197,Potential Loyalists,0.068,Low,4035.56,35,2
+11210,Potential Loyalists,0.068,Low,6004.38,67,1
+11351,Champions,0.068,Low,10251.54,15,0
+11417,Loyal Customers,0.068,Low,10198.7,46,1
+11556,Champions,0.068,Low,10729.38,21,1
+11645,Champions,0.068,Low,12730.86,23,2
+11881,Champions,0.068,Low,12635.55,25,0
+11888,Potential Loyalists,0.068,Low,4262.34,36,2
+12124,Champions,0.068,Low,9861.48,35,2
+12153,Potential Loyalists,0.068,Low,5782.89,18,0
+12302,Champions,0.068,Low,11697.18,21,1
+12455,Loyal Customers,0.068,Low,7180.48,37,0
+10039,Loyal Customers,0.064,Low,8599.4,35,1
+10070,Loyal Customers,0.064,Low,9327.7,40,1
+10181,Potential Loyalists,0.064,Low,5793.84,21,0
+10226,Loyal Customers,0.064,Low,8877.84,22,0
+10254,Champions,0.064,Low,12605.94,44,1
+10396,Potential Loyalists,0.064,Low,4554.28,36,1
+10464,Loyal Customers,0.064,Low,10793.64,49,1
+10510,Champions,0.064,Low,8744.96,6,1
+10511,Champions,0.064,Low,12990.18,23,0
+10549,Potential Loyalists,0.064,Low,7274.49,38,0
+10554,Loyal Customers,0.064,Low,6386.6,33,1
+10663,Loyal Customers,0.064,Low,7514.88,25,1
+10811,Champions,0.064,Low,9271.2,48,0
+10883,Champions,0.064,Low,16308.7,24,2
+10912,Champions,0.064,Low,11834.04,26,0
+10952,Loyal Customers,0.064,Low,8133.12,28,1
+11008,Champions,0.064,Low,13362.16,27,1
+11283,Champions,0.064,Low,12209.55,22,0
+11340,Champions,0.064,Low,6684.02,19,0
+11477,Loyal Customers,0.064,Low,9358.2,39,0
+11589,Champions,0.064,Low,8909.95,26,1
+11593,Loyal Customers,0.064,Low,10037.36,41,1
+11606,Champions,0.064,Low,14329.44,20,0
+11613,Potential Loyalists,0.064,Low,8476.92,41,1
+11651,Loyal Customers,0.064,Low,8221.12,36,0
+12071,Potential Loyalists,0.064,Low,4929.56,38,0
+12296,Potential Loyalists,0.064,Low,4994.52,26,2
+12422,At Risk,0.064,Low,4933.86,51,2
+10080,Champions,0.06,Low,13871.2,34,1
+10095,Champions,0.06,Low,25059.96,68,0
+10141,Champions,0.06,Low,10149.48,17,0
+10204,Champions,0.06,Low,10866.78,16,1
+10273,Potential Loyalists,0.06,Low,8309.34,42,2
+10371,Champions,0.06,Low,11908.4,50,1
+10459,Champions,0.06,Low,14243.36,23,2
+10526,Loyal Customers,0.06,Low,9864.75,53,0
+10546,Loyal Customers,0.06,Low,7147.8,24,1
+10895,Potential Loyalists,0.06,Low,4821.92,6,1
+10899,Potential Loyalists,0.06,Low,7991.4,54,2
+10950,Potential Loyalists,0.06,Low,5351.84,28,3
+10998,Potential Loyalists,0.06,Low,7167.48,65,1
+11028,Loyal Customers,0.06,Low,8448.15,51,1
+11097,Loyal Customers,0.06,Low,6056.36,12,0
+11226,Loyal Customers,0.06,Low,8287.68,33,0
+11288,Champions,0.06,Low,14347.55,77,0
+11520,Potential Loyalists,0.06,Low,7677.76,67,0
+11594,Loyal Customers,0.06,Low,2782.3,14,1
+11681,Potential Loyalists,0.06,Low,7784.92,53,1
+11803,Loyal Customers,0.06,Low,8027.75,38,0
+11839,Loyal Customers,0.06,Low,9866.7,41,0
+11844,Champions,0.06,Low,8708.64,9,0
+11906,Loyal Customers,0.06,Low,10589.82,43,1
+11962,Potential Loyalists,0.06,Low,3832.96,43,2
+12036,Champions,0.06,Low,14133.84,77,1
+12074,Champions,0.06,Low,16665.6,20,0
+12096,Loyal Customers,0.06,Low,8542.05,39,0
+12100,Potential Loyalists,0.06,Low,4198.11,19,2
+12201,Loyal Customers,0.06,Low,10526.5,53,2
+12238,Potential Loyalists,0.06,Low,8193.76,74,1
+12261,Champions,0.06,Low,9722.76,53,2
+12355,Potential Loyalists,0.06,Low,6498.68,70,1
+12368,Potential Loyalists,0.06,Low,4858.32,72,1
+12445,Potential Loyalists,0.06,Low,4024.74,20,0
+12446,Potential Loyalists,0.06,Low,6117.18,43,0
+10117,Potential Loyalists,0.056,Low,8522.88,49,1
+10307,Loyal Customers,0.056,Low,10407.5,43,0
+10608,Loyal Customers,0.056,Low,6997.08,26,2
+10651,Champions,0.056,Low,13403.18,39,0
+10708,Loyal Customers,0.056,Low,8578.4,41,1
+10739,Loyal Customers,0.056,Low,11369.45,25,0
+10745,Loyal Customers,0.056,Low,11549.68,23,0
+10876,Loyal Customers,0.056,Low,10567.2,57,0
+10879,Champions,0.056,Low,11849.95,35,2
+10966,Potential Loyalists,0.056,Low,5764.02,94,1
+10983,Champions,0.056,Low,6761.65,7,1
+11169,Champions,0.056,Low,8818.11,6,1
+11190,Champions,0.056,Low,11039.21,20,1
+11243,Potential Loyalists,0.056,Low,2806.98,36,1
+11313,Potential Loyalists,0.056,Low,5390.88,34,4
+11383,Loyal Customers,0.056,Low,8498.3,56,1
+11628,Champions,0.056,Low,10047.59,20,0
+11687,Champions,0.056,Low,12020.64,41,0
+11711,Champions,0.056,Low,13659.66,53,1
+11791,Champions,0.056,Low,8642.69,58,2
+11835,Loyal Customers,0.056,Low,9460.15,39,1
+11840,Loyal Customers,0.056,Low,8280.7,65,1
+11914,Champions,0.056,Low,14987.34,15,2
+11944,Loyal Customers,0.056,Low,8980.2,51,1
+12020,Champions,0.056,Low,23566.4,54,1
+12030,Champions,0.056,Low,17314.85,28,1
+12045,Champions,0.056,Low,11399.6,38,2
+12073,Loyal Customers,0.056,Low,7525.36,30,1
+12350,Loyal Customers,0.056,Low,8460.28,16,1
+12380,Champions,0.056,Low,15775.27,31,1
+10099,Champions,0.052,Low,21074.13,61,2
+10172,Champions,0.052,Low,14673.42,10,2
+10260,At Risk,0.052,Low,4988.82,46,2
+10274,Champions,0.052,Low,13927.92,7,2
+10480,Champions,0.052,Low,14083.65,34,1
+10552,Champions,0.052,Low,20651.67,48,0
+10614,Loyal Customers,0.052,Low,8145.68,30,1
+10688,Loyal Customers,0.052,Low,8437.92,20,1
+10865,Champions,0.052,Low,14276.88,38,1
+11222,Champions,0.052,Low,20274.48,25,1
+11695,Champions,0.052,Low,9890.16,45,0
+11848,Potential Loyalists,0.052,Low,6877.02,29,2
+11852,Champions,0.052,Low,16537.76,41,0
+11853,Champions,0.052,Low,11449.6,33,1
+11901,Champions,0.052,Low,11188.4,16,0
+12154,Champions,0.052,Low,14486.57,97,0
+12283,Potential Loyalists,0.052,Low,4469.32,23,1
+12317,Champions,0.052,Low,9733.2,10,2
+12436,Loyal Customers,0.052,Low,9572.45,39,0
+12450,Champions,0.052,Low,10551.4,37,1
+10031,Loyal Customers,0.048,Low,7756.56,55,1
+10087,Potential Loyalists,0.048,Low,11262.12,43,2
+10214,Potential Loyalists,0.048,Low,5410.6,24,1
+10345,Champions,0.048,Low,13703.76,8,1
+10646,Loyal Customers,0.048,Low,8049.88,31,1
+10722,Loyal Customers,0.048,Low,7921.86,22,1
+10750,Loyal Customers,0.048,Low,12381.0,57,0
+10947,Potential Loyalists,0.048,Low,3179.7,32,0
+11114,Loyal Customers,0.048,Low,7970.35,47,2
+11156,Potential Loyalists,0.048,Low,7768.2,42,0
+11281,Champions,0.048,Low,13521.24,4,2
+11561,Potential Loyalists,0.048,Low,2599.32,27,1
+11682,Champions,0.048,Low,12565.44,59,1
+11757,Champions,0.048,Low,12412.2,46,1
+11770,Champions,0.048,Low,10476.55,14,2
+11902,Loyal Customers,0.048,Low,9352.92,19,1
+12016,Champions,0.048,Low,12258.95,17,0
+12103,Champions,0.048,Low,10868.2,14,1
+12192,Champions,0.048,Low,12118.5,60,0
+12199,Champions,0.048,Low,13548.71,1,0
+12313,Loyal Customers,0.048,Low,9356.36,58,1
+12356,Champions,0.048,Low,10110.55,31,2
+12491,Champions,0.048,Low,9323.05,26,1
+12496,Champions,0.048,Low,12044.36,34,2
+10020,Champions,0.044,Low,17230.08,12,0
+10040,Loyal Customers,0.044,Low,12643.2,69,1
+10047,Champions,0.044,Low,10642.5,33,2
+10166,Potential Loyalists,0.044,Low,5032.0,19,1
+10205,Champions,0.044,Low,11719.17,41,0
+10306,Champions,0.044,Low,13951.6,32,2
+10418,Champions,0.044,Low,9000.3,34,1
+10454,Potential Loyalists,0.044,Low,4140.45,31,0
+10597,Loyal Customers,0.044,Low,6498.52,36,2
+10627,Loyal Customers,0.044,Low,6194.1,41,1
+10770,Champions,0.044,Low,10979.46,28,1
+10913,Champions,0.044,Low,14226.08,25,1
+11066,Champions,0.044,Low,9003.44,58,2
+11186,Loyal Customers,0.044,Low,11594.0,43,0
+11431,Champions,0.044,Low,8177.54,17,0
+11446,Potential Loyalists,0.044,Low,5089.24,48,2
+11504,Champions,0.044,Low,24355.32,16,2
+11570,Loyal Customers,0.044,Low,4492.08,11,2
+11581,Champions,0.044,Low,7384.72,7,1
+11585,Champions,0.044,Low,14446.11,76,1
+11703,Champions,0.044,Low,13242.06,10,0
+11831,Champions,0.044,Low,14316.47,34,1
+11868,Potential Loyalists,0.044,Low,5145.9,20,2
+11917,Champions,0.044,Low,11734.03,31,0
+12374,Champions,0.044,Low,21410.01,42,1
+10044,Potential Loyalists,0.04,Low,7340.48,55,0
+10292,Champions,0.04,Low,19932.6,74,1
+10394,Loyal Customers,0.04,Low,9917.15,21,1
+10487,Champions,0.04,Low,9065.21,15,1
+10849,Potential Loyalists,0.04,Low,4912.11,20,1
+10968,Loyal Customers,0.04,Low,9453.36,39,0
+11132,Champions,0.04,Low,13709.61,29,2
+11139,Potential Loyalists,0.04,Low,3659.88,23,2
+11540,Loyal Customers,0.04,Low,6700.6,34,1
+11636,Champions,0.04,Low,9601.8,37,1
+11740,Loyal Customers,0.04,Low,8478.95,44,2
+12084,Champions,0.04,Low,12902.9,48,1
+12432,Loyal Customers,0.04,Low,9965.64,25,1
+12484,Champions,0.04,Low,10693.5,47,0
+10007,Potential Loyalists,0.036,Low,2256.24,27,1
+10301,Champions,0.036,Low,12504.17,25,2
+10420,Loyal Customers,0.036,Low,11591.95,20,1
+10481,Loyal Customers,0.036,Low,8059.52,14,0
+10970,Champions,0.036,Low,8656.27,17,1
+11024,Champions,0.036,Low,14801.71,48,1
+11555,Champions,0.036,Low,9890.3,13,1
+11564,Champions,0.036,Low,15287.65,27,0
+11775,Champions,0.036,Low,16335.27,20,0
+11981,Potential Loyalists,0.036,Low,3689.07,30,2
+12083,Potential Loyalists,0.036,Low,3234.96,53,1
+12127,Loyal Customers,0.036,Low,9669.4,45,0
+12180,Loyal Customers,0.036,Low,9028.65,59,2
+12229,Potential Loyalists,0.036,Low,7873.08,47,0
+10091,Loyal Customers,0.032,Low,8685.35,57,2
+10372,Champions,0.032,Low,21083.8,29,0
+10628,Champions,0.032,Low,12961.53,36,0
+10807,Champions,0.032,Low,17485.23,32,1
+11211,At Risk,0.032,Low,4154.4,52,2
+11353,Loyal Customers,0.032,Low,9485.75,48,1
+11499,Champions,0.032,Low,11085.12,12,1
+11774,Loyal Customers,0.032,Low,9755.16,50,1
+10298,Champions,0.028,Low,17547.44,23,1
+10305,Champions,0.028,Low,16076.16,12,1
+10406,Loyal Customers,0.028,Low,8877.0,64,1
+10412,Loyal Customers,0.028,Low,10603.3,40,0
+10423,Champions,0.028,Low,8613.15,15,0
+10647,Champions,0.028,Low,9127.92,23,1
+10657,Loyal Customers,0.028,Low,9568.08,27,0
+10793,Champions,0.028,Low,15830.0,25,2
+10991,Loyal Customers,0.028,Low,7997.92,36,0
+11228,Champions,0.028,Low,17668.89,24,1
+11460,Champions,0.028,Low,15613.5,22,0
+11527,At Risk,0.028,Low,4307.64,39,2
+11720,Champions,0.028,Low,14067.2,61,1
+12116,Champions,0.028,Low,12554.88,30,0
+10674,Champions,0.024,Low,14756.7,15,2
+10832,Loyal Customers,0.024,Low,10175.0,23,0
+11451,Champions,0.024,Low,20354.3,15,1
+11922,Loyal Customers,0.024,Low,10153.4,60,0
+12327,Champions,0.024,Low,9925.45,9,2
+10632,At Risk,0.02,Low,3787.53,46,0
+11207,Champions,0.02,Low,9688.85,21,1
+12076,Champions,0.02,Low,20971.3,87,0
+12483,Champions,0.02,Low,13657.77,18,0
+10132,Champions,0.016,Low,17601.44,31,0
+10579,Champions,0.016,Low,16065.77,37,1
+10698,Champions,0.016,Low,15640.31,27,1
+10909,Champions,0.016,Low,9701.1,23,0
+10343,Champions,0.012,Low,16821.6,23,0
+10777,Champions,0.012,Low,23527.9,20,1
+10803,Champions,0.012,Low,12507.42,38,0
+11327,Champions,0.012,Low,13623.54,40,1
+11370,Champions,0.012,Low,16387.2,39,0
+11486,Champions,0.012,Low,14998.9,30,2
+11147,Champions,0.008,Low,12441.72,59,1
+11945,At Risk,0.648,Medium,1805.52,222,1
+10161,At Risk,0.644,Medium,7751.4,186,1
+12178,Loyal Customers,0.644,Medium,14058.24,187,1
+10011,Needs Attention,0.64,Medium,916.93,192,0
+10779,Potential Loyalists,0.64,Medium,10458.56,240,1
+10972,At Risk,0.64,Medium,4357.2,91,2
+11349,Loyal Customers,0.636,Medium,17239.62,139,0
+11886,Potential Loyalists,0.636,Medium,7419.51,232,1
+12034,Needs Attention,0.636,Medium,1831.25,143,2
+10573,At Risk,0.624,Medium,2400.0,164,1
+12324,Loyal Customers,0.624,Medium,14835.8,137,3
+11116,Loyal Customers,0.62,Medium,12781.84,138,3
+12142,Potential Loyalists,0.62,Medium,6148.48,73,1
+10374,Loyal Customers,0.612,Medium,19962.88,122,1
+10210,At Risk,0.604,Medium,7139.7,105,3
+11784,Loyal Customers,0.604,Medium,8601.88,172,0
+12444,Needs Attention,0.596,Medium,3712.24,111,2
+11812,Loyal Customers,0.588,Medium,9878.05,143,3
+10119,Loyal Customers,0.584,Medium,14953.92,140,2
+12106,Loyal Customers,0.584,Medium,8324.94,76,0
+12303,At Risk,0.584,Medium,8437.44,118,0
+11239,Potential Loyalists,0.58,Medium,9058.95,153,1
+11092,Needs Attention,0.572,Medium,3042.48,116,0
+11094,At Risk,0.572,Medium,5588.15,126,4
+11814,Potential Loyalists,0.572,Medium,9823.1,164,1
+11194,Potential Loyalists,0.564,Medium,10216.56,115,1
+11819,Needs Attention,0.564,Medium,4463.25,130,0
+12042,Loyal Customers,0.564,Medium,11337.44,147,2
+10422,Potential Loyalists,0.56,Medium,8680.2,120,1
+10518,Loyal Customers,0.56,Medium,8551.14,82,1
+11309,Champions,0.556,Medium,12864.4,89,1
+10390,Potential Loyalists,0.552,Medium,11175.52,136,2
+10911,Needs Attention,0.548,Medium,3744.52,147,2
+11344,At Risk,0.544,Medium,2886.3,65,1
+12149,Potential Loyalists,0.544,Medium,7827.3,156,1
+10247,At Risk,0.536,Medium,8341.65,100,1
+10491,Potential Loyalists,0.536,Medium,9482.8,131,2
+11373,At Risk,0.536,Medium,6730.41,194,0
+10075,Potential Loyalists,0.532,Medium,10502.28,130,0
+10636,At Risk,0.528,Medium,6470.3,127,2
+11718,Loyal Customers,0.528,Medium,11388.44,172,0
+10177,Loyal Customers,0.524,Medium,10976.48,136,2
+11265,Potential Loyalists,0.52,Medium,9608.04,125,0
+12087,At Risk,0.52,Medium,5094.48,101,0
+11287,Needs Attention,0.512,Medium,5480.61,115,3
+11361,Loyal Customers,0.512,Medium,10973.75,102,3
+11497,Loyal Customers,0.512,Medium,11728.5,148,0
+11622,At Risk,0.512,Medium,5662.8,153,0
+12101,Potential Loyalists,0.512,Medium,9805.65,141,1
+12366,Champions,0.512,Medium,11149.86,34,1
+10715,Loyal Customers,0.508,Medium,9265.68,96,0
+11325,Champions,0.508,Medium,16395.75,52,3
+11904,Loyal Customers,0.508,Medium,6672.95,39,1
+11894,Loyal Customers,0.5,Medium,16294.65,109,1
+12265,Potential Loyalists,0.5,Medium,6845.97,62,0
+12297,Loyal Customers,0.5,Medium,9555.2,62,1
+10843,Loyal Customers,0.496,Medium,14343.66,128,0
+11506,Potential Loyalists,0.496,Medium,6852.35,90,0
+10050,Potential Loyalists,0.492,Medium,9023.35,137,1
+10864,Potential Loyalists,0.492,Medium,7548.31,116,1
+10890,Needs Attention,0.492,Medium,3375.9,197,3
+12242,Potential Loyalists,0.492,Medium,7431.0,72,0
+11437,At Risk,0.488,Medium,4438.35,76,0
+11502,Potential Loyalists,0.488,Medium,9847.84,90,0
+12369,Potential Loyalists,0.488,Medium,8960.36,175,0
+10385,At Risk,0.484,Medium,5824.74,172,0
+11566,Potential Loyalists,0.484,Medium,6702.55,108,1
+11676,At Risk,0.484,Medium,5684.56,108,2
+11797,At Risk,0.484,Medium,3621.28,89,1
+10897,At Risk,0.48,Medium,7116.52,153,1
+11268,Needs Attention,0.48,Medium,5061.87,165,0
+11629,Potential Loyalists,0.48,Medium,8393.92,96,0
+10291,At Risk,0.476,Medium,7403.04,88,3
+11398,At Risk,0.476,Medium,4470.8,118,1
+11580,Potential Loyalists,0.476,Medium,6063.4,139,3
+11191,Loyal Customers,0.472,Medium,12703.81,154,1
+11741,At Risk,0.472,Medium,4426.0,108,2
+11756,Loyal Customers,0.472,Medium,16997.52,121,1
+11698,Potential Loyalists,0.468,Medium,8765.32,76,1
+12024,Potential Loyalists,0.468,Medium,10802.72,119,0
+10605,Champions,0.464,Medium,16141.37,43,0
+11407,Needs Attention,0.464,Medium,2787.72,177,1
+11532,Needs Attention,0.464,Medium,3862.36,171,1
+11709,Potential Loyalists,0.464,Medium,8682.85,199,2
+10129,Champions,0.46,Medium,18817.12,98,0
+11710,Potential Loyalists,0.46,Medium,6117.21,9,3
+11787,Champions,0.46,Medium,14038.24,43,3
+11133,At Risk,0.456,Medium,3550.08,57,0
+10953,Loyal Customers,0.452,Medium,12639.2,132,1
+10296,Needs Attention,0.448,Medium,2761.14,106,2
+12384,At Risk,0.448,Medium,8368.28,222,1
+12469,Potential Loyalists,0.444,Medium,8230.55,139,3
+10055,Potential Loyalists,0.44,Medium,11664.2,136,1
+11659,Potential Loyalists,0.44,Medium,5773.24,61,2
+11677,Potential Loyalists,0.44,Medium,8573.34,113,2
+11817,Potential Loyalists,0.44,Medium,7111.24,96,2
+12108,Loyal Customers,0.44,Medium,9883.0,80,3
+10029,Potential Loyalists,0.436,Medium,7797.9,89,1
+12061,Loyal Customers,0.436,Medium,10220.42,171,1
+12049,At Risk,0.428,Medium,4495.64,68,2
+12486,Needs Attention,0.428,Medium,5469.42,192,2
+11371,At Risk,0.424,Medium,2171.0,185,2
+10801,Needs Attention,0.42,Medium,3609.09,111,0
+10917,Loyal Customers,0.42,Medium,10437.77,135,2
+11027,Potential Loyalists,0.42,Medium,6907.52,62,0
+11482,Potential Loyalists,0.42,Medium,7567.08,123,1
+12181,Potential Loyalists,0.42,Medium,9384.76,115,0
+10077,At Risk,0.416,Medium,4978.04,95,2
+10108,Potential Loyalists,0.416,Medium,9091.76,102,1
+10680,Potential Loyalists,0.416,Medium,9823.32,153,0
+11164,Potential Loyalists,0.416,Medium,5651.28,158,0
+11177,Needs Attention,0.416,Medium,4102.02,129,0
+11389,Potential Loyalists,0.416,Medium,9269.28,82,2
+11959,Loyal Customers,0.416,Medium,9404.25,92,0
+12295,Loyal Customers,0.416,Medium,10439.05,99,1
+12439,At Risk,0.416,Medium,6430.59,82,0
+11005,Potential Loyalists,0.412,Medium,11639.35,118,2
+11052,Needs Attention,0.412,Medium,4449.18,147,2
+11867,At Risk,0.412,Medium,5993.37,144,0
+12078,At Risk,0.412,Medium,4128.72,139,0
+11635,Loyal Customers,0.408,Medium,16276.74,126,0
+11825,Potential Loyalists,0.408,Medium,10410.06,104,3
+12347,At Risk,0.408,Medium,3831.66,80,0
+10196,Champions,0.4,Medium,16179.12,95,1
+10816,Loyal Customers,0.4,Medium,12918.05,86,2
+11136,Potential Loyalists,0.4,Medium,10505.2,87,3
+11384,Potential Loyalists,0.4,Medium,9290.0,203,1
+11551,Loyal Customers,0.4,Medium,18046.92,68,1
+11675,Loyal Customers,0.4,Medium,11773.9,170,1
+11778,At Risk,0.4,Medium,2204.8,56,1
+12035,Champions,0.4,Medium,11274.8,42,1
+10442,Potential Loyalists,0.396,Medium,8281.04,98,1
+10809,Champions,0.396,Medium,20259.12,63,2
+10892,At Risk,0.396,Medium,7048.02,75,2
+12007,Potential Loyalists,0.396,Medium,9060.92,139,1
+12287,Needs Attention,0.396,Medium,3158.18,110,3
+10036,Potential Loyalists,0.392,Medium,9021.4,79,2
+10969,Potential Loyalists,0.392,Medium,6853.85,142,0
+11011,Potential Loyalists,0.392,Medium,7256.05,106,2
+11026,At Risk,0.392,Medium,5084.55,102,1
+11837,At Risk,0.392,Medium,3074.16,77,2
+11573,Potential Loyalists,0.388,Medium,11227.15,136,1
+11591,At Risk,0.388,Medium,6483.84,120,3
+10046,At Risk,0.384,Medium,4067.4,78,1
+10496,Potential Loyalists,0.384,Medium,6114.87,59,1
+10562,Needs Attention,0.384,Medium,4261.8,132,1
+10728,Needs Attention,0.384,Medium,1309.46,121,0
+11232,Loyal Customers,0.384,Medium,10800.2,57,2
+11261,Loyal Customers,0.384,Medium,10469.46,67,3
+11271,Potential Loyalists,0.384,Medium,5221.08,180,0
+11590,At Risk,0.384,Medium,6459.96,101,3
+11707,Needs Attention,0.384,Medium,2507.32,157,1
+10613,Potential Loyalists,0.38,Medium,11480.25,94,1
+10830,Loyal Customers,0.38,Medium,10543.84,184,1
+11549,At Risk,0.38,Medium,5302.6,138,2
+11563,Potential Loyalists,0.38,Medium,10046.95,150,0
+11632,Loyal Customers,0.38,Medium,13432.4,179,2
+12304,Potential Loyalists,0.38,Medium,8291.55,86,0
+10245,Loyal Customers,0.376,Medium,12747.24,178,2
+10859,Champions,0.376,Medium,14740.32,65,3
+11769,At Risk,0.376,Medium,1547.36,98,3
+10114,Potential Loyalists,0.372,Medium,3729.96,37,1
+11034,Needs Attention,0.372,Medium,3474.06,127,1
+11672,Potential Loyalists,0.372,Medium,7560.15,161,1
+12216,Potential Loyalists,0.372,Medium,1259.11,34,1
+10019,Loyal Customers,0.368,Medium,9646.14,47,3
+10089,Loyal Customers,0.368,Medium,17207.54,206,1
+10691,Loyal Customers,0.368,Medium,18234.32,125,1
+10716,Needs Attention,0.368,Medium,4800.39,128,0
+11003,Potential Loyalists,0.368,Medium,10261.64,112,0
+11091,At Risk,0.368,Medium,6613.28,113,1
+11535,Potential Loyalists,0.368,Medium,6469.2,71,4
+11587,At Risk,0.368,Medium,7017.63,73,1
+12008,Potential Loyalists,0.368,Medium,9300.96,144,0
+12225,At Risk,0.368,Medium,4642.68,130,1
+12247,Potential Loyalists,0.368,Medium,7359.4,84,1
+10337,Champions,0.364,Medium,14878.24,89,3
+10736,Needs Attention,0.364,Medium,5349.66,123,1
+10936,Potential Loyalists,0.364,Medium,6934.38,43,1
+11907,At Risk,0.364,Medium,1469.86,89,1
+12000,Potential Loyalists,0.364,Medium,7671.95,191,0
+10185,Loyal Customers,0.36,Medium,11859.9,187,0
+10873,Needs Attention,0.36,Medium,5296.17,130,0
+10887,Potential Loyalists,0.36,Medium,7216.6,103,0
+10929,Potential Loyalists,0.36,Medium,8495.16,53,3
+10967,Champions,0.36,Medium,14011.2,63,4
+10974,Potential Loyalists,0.36,Medium,5878.15,81,3
+11067,Potential Loyalists,0.36,Medium,7295.65,83,2
+11227,At Risk,0.36,Medium,2329.9,55,2
+11475,Potential Loyalists,0.36,Medium,6856.96,81,3
+10404,Potential Loyalists,0.356,Medium,8790.44,108,0
+10509,At Risk,0.356,Medium,8277.24,112,0
+10946,Needs Attention,0.356,Medium,4606.44,122,1
+11046,Loyal Customers,0.356,Medium,12940.6,90,1
+11115,Potential Loyalists,0.356,Medium,3726.48,22,2
+11567,Potential Loyalists,0.356,Medium,8175.06,136,2
+11597,Loyal Customers,0.356,Medium,8611.0,12,1
+12132,Potential Loyalists,0.356,Medium,9285.9,134,0
+12348,Champions,0.356,Medium,18197.58,24,0
+10155,Potential Loyalists,0.352,Medium,12575.95,164,1
+10354,Loyal Customers,0.352,Medium,11817.32,98,1
+10565,At Risk,0.352,Medium,1549.72,99,0
+11148,Potential Loyalists,0.352,Medium,6010.35,138,2
+11311,Potential Loyalists,0.352,Medium,8447.28,94,2
+11443,Potential Loyalists,0.352,Medium,11512.56,240,1
+12344,At Risk,0.352,Medium,3701.7,143,2
+10838,At Risk,0.996,High,7336.84,160,1
+11947,At Risk,0.996,High,4413.24,195,0
+10333,At Risk,0.992,High,5208.8,188,1
+10583,Needs Attention,0.992,High,2315.52,240,0
+11534,Needs Attention,0.992,High,3813.69,178,2
+11786,Potential Loyalists,0.992,High,10658.16,182,1
+12069,Needs Attention,0.992,High,3107.18,234,2
+10415,Needs Attention,0.988,High,2912.7,197,0
+10792,Needs Attention,0.988,High,4035.7,163,1
+10939,At Risk,0.988,High,7806.92,222,1
+11135,Potential Loyalists,0.988,High,10061.6,167,1
+11766,Needs Attention,0.988,High,5277.96,133,3
+11879,Needs Attention,0.988,High,3325.29,146,1
+11963,Needs Attention,0.988,High,1782.34,187,1
+10016,Needs Attention,0.984,High,1841.13,179,0
+10018,Needs Attention,0.984,High,4585.28,202,1
+10285,At Risk,0.984,High,6064.08,176,1
+10320,At Risk,0.984,High,6179.56,206,0
+10522,Needs Attention,0.984,High,4550.76,192,0
+10611,Potential Loyalists,0.984,High,10358.1,178,0
+11167,Needs Attention,0.984,High,5467.29,197,3
+11189,Potential Loyalists,0.984,High,11671.35,177,1
+11245,Needs Attention,0.984,High,4330.71,114,4
+11317,Potential Loyalists,0.984,High,9092.7,190,2
+11423,Loyal Customers,0.984,High,15247.38,164,3
+11449,Needs Attention,0.984,High,4307.44,156,4
+11474,Potential Loyalists,0.984,High,9250.25,166,1
+11522,Needs Attention,0.984,High,3997.77,145,2
+12048,Needs Attention,0.984,High,4109.76,208,1
+12475,Potential Loyalists,0.984,High,8305.65,240,3
+12488,At Risk,0.984,High,5639.24,161,0
+10057,Potential Loyalists,0.98,High,11675.65,200,0
+10079,At Risk,0.98,High,10763.84,228,0
+10435,Needs Attention,0.98,High,4773.62,132,4
+10478,At Risk,0.98,High,7732.96,240,3
+10588,Potential Loyalists,0.98,High,12383.88,163,2
+10735,Potential Loyalists,0.98,High,9239.88,167,2
+11105,Needs Attention,0.98,High,1392.11,196,0
+11815,Needs Attention,0.98,High,5768.13,144,1
+11892,At Risk,0.98,High,7311.48,151,0
+11948,At Risk,0.98,High,5980.76,163,1
+12434,At Risk,0.98,High,7105.0,171,3
+10038,Potential Loyalists,0.976,High,11098.5,190,0
+10060,At Risk,0.976,High,7324.74,90,0
+10064,At Risk,0.976,High,10243.56,176,0
+10408,Needs Attention,0.976,High,4295.19,120,1
+10682,At Risk,0.976,High,7882.0,145,0
+10885,Potential Loyalists,0.976,High,9721.8,240,1
+11298,Needs Attention,0.976,High,3461.02,154,0
+11318,Needs Attention,0.976,High,5068.92,188,0
+11385,Needs Attention,0.976,High,5457.18,155,1
+11394,Potential Loyalists,0.976,High,5780.6,83,0
+11406,At Risk,0.976,High,4249.96,150,2
+11413,Potential Loyalists,0.976,High,9878.82,147,2
+11494,At Risk,0.976,High,4761.96,144,2
+11728,Needs Attention,0.976,High,4776.21,170,0
+11816,Needs Attention,0.976,High,3810.99,140,3
+12028,Potential Loyalists,0.976,High,10049.46,208,3
+12346,At Risk,0.976,High,7664.44,124,2
+10120,Potential Loyalists,0.972,High,9568.8,175,2
+10322,Potential Loyalists,0.972,High,9792.05,227,2
+10409,Needs Attention,0.972,High,3952.8,167,0
+10456,Loyal Customers,0.972,High,14713.86,232,1
+10746,Potential Loyalists,0.972,High,8806.48,97,3
+10820,Needs Attention,0.972,High,4113.69,139,1
+10833,Loyal Customers,0.972,High,13080.08,166,1
+10850,Needs Attention,0.972,High,4688.7,136,0
+11112,Loyal Customers,0.972,High,15170.64,240,2
+11178,Potential Loyalists,0.972,High,6416.1,231,1
+11348,At Risk,0.972,High,7168.92,189,0
+11415,Potential Loyalists,0.972,High,8508.4,221,2
+11448,Potential Loyalists,0.972,High,10310.76,240,0
+11588,Needs Attention,0.972,High,5735.07,118,2
+11667,Loyal Customers,0.972,High,10652.39,119,4
+11920,Potential Loyalists,0.972,High,11257.1,194,4
+12062,At Risk,0.972,High,7085.88,240,1
+12182,At Risk,0.972,High,5912.7,148,2
+12312,Needs Attention,0.972,High,3485.0,233,2
+12335,Loyal Customers,0.972,High,13765.15,240,2
+10030,At Risk,0.968,High,6589.05,160,2
+10051,At Risk,0.968,High,6364.82,103,2
+10336,Needs Attention,0.968,High,1628.77,240,0
+10470,At Risk,0.968,High,5189.92,131,1
+10695,At Risk,0.968,High,2499.14,90,0
+11272,Potential Loyalists,0.968,High,6433.7,151,1
+11469,Needs Attention,0.968,High,3374.4,234,2
+11479,Needs Attention,0.968,High,3632.8,158,2
+11623,Needs Attention,0.968,High,5124.69,240,1
+11647,Potential Loyalists,0.968,High,11533.5,180,1
+11724,Needs Attention,0.968,High,3997.26,240,3
+11744,Potential Loyalists,0.968,High,9108.9,173,3
+11746,Needs Attention,0.968,High,4970.07,148,0
+11800,At Risk,0.968,High,6967.08,126,3
+12172,Needs Attention,0.968,High,3196.86,157,1
+12257,Loyal Customers,0.968,High,7851.18,93,1
+12415,Needs Attention,0.968,High,1783.55,219,2
+10266,At Risk,0.964,High,7109.08,142,0
+10379,Loyal Customers,0.964,High,13880.44,173,1
+10725,At Risk,0.964,High,7098.4,149,1
+10758,At Risk,0.964,High,8220.1,155,0
+10856,Potential Loyalists,0.964,High,6658.44,92,4
+11010,At Risk,0.964,High,6161.72,146,1
+11014,Potential Loyalists,0.964,High,11644.95,235,1
+11162,Needs Attention,0.964,High,2444.39,123,1
+11260,Potential Loyalists,0.964,High,8191.4,156,2
+11294,At Risk,0.964,High,5820.72,171,1
+11429,Potential Loyalists,0.964,High,11213.1,145,1
+11493,Potential Loyalists,0.964,High,10290.06,188,0
+11633,Potential Loyalists,0.964,High,9201.44,113,3
+11869,Potential Loyalists,0.964,High,6796.0,157,0
+11941,Needs Attention,0.964,High,2909.46,142,0
+11977,At Risk,0.964,High,4957.28,102,2
+12022,Loyal Customers,0.964,High,18634.16,240,0
+12099,Potential Loyalists,0.964,High,7381.56,99,2
+12107,Needs Attention,0.964,High,3123.09,146,3
+10033,Potential Loyalists,0.96,High,6091.12,240,1
+10136,Loyal Customers,0.96,High,9730.88,176,1
+10200,At Risk,0.96,High,1233.33,84,3
+10221,Potential Loyalists,0.96,High,10850.85,159,2
+10503,Potential Loyalists,0.96,High,8607.95,172,1
+10593,Loyal Customers,0.96,High,11729.27,146,3
+10678,At Risk,0.96,High,6085.68,106,2
+10747,Needs Attention,0.96,High,4463.08,139,1
+10781,Loyal Customers,0.96,High,14200.38,77,3
+10894,Loyal Customers,0.96,High,14863.24,182,4
+10928,Needs Attention,0.96,High,5553.09,154,0
+11241,Potential Loyalists,0.96,High,8781.75,131,3
+11400,Loyal Customers,0.96,High,19056.64,240,2
+11440,Potential Loyalists,0.96,High,9901.2,74,3
+11519,At Risk,0.96,High,5080.2,70,1
+11916,Loyal Customers,0.96,High,15940.3,132,3
+12011,Potential Loyalists,0.96,High,9163.0,174,1
+12027,At Risk,0.96,High,6217.84,126,1
+12146,Champions,0.96,High,17086.3,62,1
+12249,At Risk,0.96,High,5381.0,240,0
+12430,Loyal Customers,0.96,High,10712.73,148,3
+10235,At Risk,0.956,High,8190.24,240,2
+10377,Potential Loyalists,0.956,High,8191.98,91,0
+10428,Loyal Customers,0.956,High,12562.16,100,2
+10515,At Risk,0.956,High,6059.96,139,0
+10586,At Risk,0.956,High,8291.92,193,1
+10825,Loyal Customers,0.956,High,11096.88,158,3
+10828,Potential Loyalists,0.956,High,8565.7,130,3
+10954,Loyal Customers,0.956,High,12822.6,146,1
+11209,Potential Loyalists,0.956,High,5187.72,63,1
+11355,At Risk,0.956,High,8421.4,118,3
+11393,Loyal Customers,0.956,High,16261.84,159,1
+11733,Loyal Customers,0.956,High,13484.16,167,1
+11873,Potential Loyalists,0.956,High,7232.15,127,0
+11884,Loyal Customers,0.956,High,14108.88,161,3
+12398,Loyal Customers,0.956,High,14300.23,134,2
+10024,At Risk,0.952,High,7314.57,138,3
+10197,At Risk,0.952,High,8710.62,159,2
+10373,At Risk,0.952,High,4048.45,134,1
+10489,Needs Attention,0.952,High,2364.9,106,3
+10501,At Risk,0.952,High,6460.17,77,1
+10619,Potential Loyalists,0.952,High,9012.96,137,1
+10729,Needs Attention,0.952,High,4576.23,224,1
+10831,At Risk,0.952,High,6722.84,134,1
+10965,Potential Loyalists,0.952,High,7089.65,219,1
+10982,At Risk,0.952,High,2194.36,83,0
+11002,Potential Loyalists,0.952,High,9240.35,145,0
+11113,At Risk,0.952,High,1241.94,102,2
+11545,At Risk,0.952,High,7657.14,92,0
+11562,At Risk,0.952,High,6056.94,87,1
+11702,At Risk,0.952,High,3223.6,237,1
+11833,At Risk,0.952,High,8477.04,112,0
+11870,Potential Loyalists,0.952,High,5859.88,70,3
+11994,Potential Loyalists,0.952,High,8991.64,103,0
+12102,Loyal Customers,0.952,High,13211.46,216,0
+12159,Loyal Customers,0.952,High,9952.62,98,0
+12174,Loyal Customers,0.952,High,8472.2,24,3
+12248,At Risk,0.952,High,1762.38,82,1
+12363,Needs Attention,0.952,High,5443.0,150,1
+10187,Loyal Customers,0.948,High,16006.86,240,1
+10544,Potential Loyalists,0.948,High,13423.2,131,0
+10556,At Risk,0.948,High,5648.68,134,2
+10557,Loyal Customers,0.948,High,11574.71,134,0
+10689,At Risk,0.948,High,5316.04,173,2
+10720,At Risk,0.948,High,3576.64,147,1
+10975,Potential Loyalists,0.948,High,5153.65,73,0
+10980,At Risk,0.948,High,7473.44,111,1
+11158,Loyal Customers,0.948,High,10400.28,55,0
+11306,Potential Loyalists,0.948,High,8356.75,107,0
+11376,At Risk,0.948,High,5571.28,115,1
+11378,At Risk,0.948,High,6440.1,108,1
+11526,Loyal Customers,0.948,High,10391.9,103,0
+11683,At Risk,0.948,High,4359.0,100,1
+11794,Potential Loyalists,0.948,High,6393.56,76,4
+11842,Potential Loyalists,0.948,High,7196.0,112,3
+11936,Potential Loyalists,0.948,High,7528.85,144,0
+11953,Potential Loyalists,0.948,High,7245.2,143,2
+12013,Potential Loyalists,0.948,High,8309.88,96,1
+12065,Potential Loyalists,0.948,High,11237.2,155,0
+12168,Loyal Customers,0.948,High,9468.3,141,0
+12268,Potential Loyalists,0.948,High,3509.1,30,1
+12396,Champions,0.948,High,12965.76,101,4
+12476,Loyal Customers,0.948,High,8256.35,64,3
+10022,Champions,0.944,High,15458.48,43,3
+10131,Potential Loyalists,0.944,High,6740.65,66,0
+10334,Loyal Customers,0.944,High,17622.78,116,3
+10384,At Risk,0.944,High,4229.28,89,1
+10460,Loyal Customers,0.944,High,16903.46,167,1
+10649,At Risk,0.944,High,4714.64,135,0
+10814,Potential Loyalists,0.944,High,10500.6,130,2
+10993,Loyal Customers,0.944,High,10263.75,169,2
+11057,Potential Loyalists,0.944,High,7551.56,102,1
+11182,At Risk,0.944,High,4652.74,72,0
+11242,At Risk,0.944,High,4229.49,81,0
+11409,Loyal Customers,0.944,High,9157.7,103,4
+11421,Loyal Customers,0.944,High,12003.18,147,1
+11430,Loyal Customers,0.944,High,12093.34,170,2
+11538,At Risk,0.944,High,5610.87,93,0
+11611,At Risk,0.944,High,4437.36,76,1
+11824,Potential Loyalists,0.944,High,8214.96,114,3
+11996,At Risk,0.944,High,6502.23,145,1
+12023,Loyal Customers,0.944,High,10532.15,95,2
+12044,At Risk,0.944,High,5894.19,87,0
+12115,Potential Loyalists,0.944,High,5922.84,66,1
+12126,Potential Loyalists,0.944,High,3738.4,7,0
+12212,At Risk,0.944,High,5247.39,65,0
+12224,Loyal Customers,0.944,High,17735.27,119,2
+12266,At Risk,0.944,High,2252.4,63,1
+12377,Needs Attention,0.944,High,2034.78,136,2
+12477,At Risk,0.944,High,3430.94,68,1
+10115,At Risk,0.94,High,6794.96,83,3
+10479,Loyal Customers,0.94,High,7799.05,24,2
+10650,Potential Loyalists,0.94,High,5670.16,59,1
+10767,Loyal Customers,0.94,High,12395.74,112,1
+11352,Potential Loyalists,0.94,High,8413.55,113,0
+11365,Potential Loyalists,0.94,High,5899.62,57,1
+11491,Loyal Customers,0.94,High,9854.16,78,4
+11578,Potential Loyalists,0.94,High,7860.8,68,5
+11637,Needs Attention,0.94,High,1560.4,124,1
+11789,Champions,0.94,High,13586.9,12,0
+12222,Champions,0.94,High,11180.9,30,1
+12395,Loyal Customers,0.94,High,16126.11,163,0
+12478,Potential Loyalists,0.94,High,8651.76,116,0
+10025,Potential Loyalists,0.936,High,9188.2,132,1
+10098,Loyal Customers,0.936,High,9036.6,19,2
+10148,Loyal Customers,0.936,High,6533.95,37,1
+10167,Champions,0.936,High,14927.04,52,0
+10267,Potential Loyalists,0.936,High,6025.89,57,3
+10287,At Risk,0.936,High,1296.04,90,2
+10466,At Risk,0.936,High,3337.38,97,4
+10504,Champions,0.936,High,11803.52,49,2
+10516,Potential Loyalists,0.936,High,13045.6,218,1
+10535,Potential Loyalists,0.936,High,9561.35,179,0
+10810,At Risk,0.936,High,6721.74,82,1
+10821,At Risk,0.936,High,6308.5,127,1
+10984,Potential Loyalists,0.936,High,7248.95,77,0
+11153,At Risk,0.936,High,3981.04,59,1
+11223,At Risk,0.936,High,2771.85,74,0
+11256,Loyal Customers,0.936,High,23463.84,107,5
+11458,Potential Loyalists,0.936,High,9845.25,127,1
+11603,Loyal Customers,0.936,High,17355.84,109,0
+11855,Champions,0.936,High,19408.4,49,0
+11943,Champions,0.936,High,16177.42,58,0
+11986,Loyal Customers,0.936,High,13366.08,116,4
+12352,Loyal Customers,0.936,High,20702.5,194,1
+12390,Loyal Customers,0.936,High,10201.15,83,1
+10137,At Risk,0.932,High,3140.4,67,1
+10145,Potential Loyalists,0.932,High,7802.45,94,1
+10309,Potential Loyalists,0.932,High,9305.36,91,0
+10361,At Risk,0.932,High,1039.67,78,1
+10392,At Risk,0.932,High,7549.83,84,1
+10398,Champions,0.932,High,13059.28,69,3
+10587,Loyal Customers,0.932,High,9666.88,62,3
+10617,Potential Loyalists,0.932,High,10099.32,108,3
+10791,At Risk,0.932,High,3748.9,96,0
+10959,Potential Loyalists,0.932,High,9249.95,138,2
+11100,Champions,0.932,High,11409.28,61,2
+11146,Loyal Customers,0.932,High,12612.66,188,0
+11220,At Risk,0.932,High,8708.82,111,0
+11525,At Risk,0.932,High,6069.6,106,1
+11735,Potential Loyalists,0.932,High,9562.76,123,0
+11790,Potential Loyalists,0.932,High,6242.16,52,1
+11876,Potential Loyalists,0.932,High,923.26,24,1
+11987,Loyal Customers,0.932,High,7017.3,16,2
+12158,Loyal Customers,0.932,High,10434.24,183,0
+12185,Loyal Customers,0.932,High,13346.4,107,0
+12197,Loyal Customers,0.932,High,6169.6,20,3
+12232,Champions,0.932,High,11939.4,92,1
+12294,Potential Loyalists,0.932,High,7379.04,240,2
+12308,Potential Loyalists,0.932,High,8244.8,99,1
+12309,Loyal Customers,0.932,High,7654.0,25,2
+12409,Potential Loyalists,0.932,High,6588.52,97,3
+10068,At Risk,0.928,High,3487.48,92,2
+10237,At Risk,0.928,High,4723.72,58,0
+10311,Loyal Customers,0.928,High,9182.64,18,0
+10332,Potential Loyalists,0.928,High,8896.36,100,0
+10424,Loyal Customers,0.928,High,13923.03,224,0
+10429,Potential Loyalists,0.928,High,10148.9,94,2
+10436,Champions,0.928,High,13100.99,44,2
+10574,At Risk,0.928,High,2775.8,102,0
+10600,Potential Loyalists,0.928,High,3982.92,60,1
+10812,At Risk,0.928,High,7183.28,132,2
+10925,At Risk,0.928,High,4384.29,50,0
+11045,At Risk,0.928,High,2166.2,195,0
+11101,Potential Loyalists,0.928,High,3541.52,58,0
+11129,Potential Loyalists,0.928,High,8182.3,69,0
+11160,Needs Attention,0.928,High,2138.02,112,0
+11338,Potential Loyalists,0.928,High,9680.4,124,1
+11472,At Risk,0.928,High,5281.68,80,0
+11582,Loyal Customers,0.928,High,18852.33,122,1
+11610,Loyal Customers,0.928,High,11181.1,70,1
+11980,Potential Loyalists,0.928,High,8259.76,71,0
+12122,At Risk,0.928,High,4352.72,96,3
+12372,Loyal Customers,0.928,High,12423.96,240,1
+12400,Potential Loyalists,0.928,High,7089.24,89,4
+10112,Potential Loyalists,0.924,High,6922.35,91,2
+10455,Loyal Customers,0.924,High,10128.9,87,1
+10559,At Risk,0.924,High,5682.68,108,2
+10577,Potential Loyalists,0.924,High,9157.98,59,0
+10581,Potential Loyalists,0.924,High,10676.55,102,0
+10620,Champions,0.924,High,9227.46,18,2
+10625,Loyal Customers,0.924,High,8069.18,64,0
+11262,Loyal Customers,0.924,High,13693.2,148,2
+11544,Loyal Customers,0.924,High,12585.9,76,1
+11713,Loyal Customers,0.924,High,11571.3,79,1
+12056,Loyal Customers,0.924,High,9427.85,89,2
+12385,Loyal Customers,0.924,High,9986.2,72,2
+12462,Champions,0.924,High,16330.41,61,1
+10416,Potential Loyalists,0.92,High,8982.4,90,1
+10462,Loyal Customers,0.92,High,12833.88,91,1
+10989,At Risk,0.92,High,3426.92,98,0
+11044,Loyal Customers,0.92,High,15790.46,126,1
+11108,Champions,0.92,High,12490.38,54,2
+11125,Champions,0.92,High,13574.96,55,4
+11174,Needs Attention,0.92,High,4524.3,114,1
+11289,Loyal Customers,0.92,High,6673.7,51,1
+11512,Loyal Customers,0.92,High,11507.68,120,1
+11529,At Risk,0.92,High,3336.96,87,3
+11620,Loyal Customers,0.92,High,10500.9,44,3
+11716,Loyal Customers,0.92,High,9369.08,96,1
+11764,Champions,0.92,High,12386.5,25,4
+11931,Potential Loyalists,0.92,High,6840.72,41,1
+12059,Loyal Customers,0.92,High,10717.2,39,2
+12331,Loyal Customers,0.92,High,10679.76,116,0
+10140,Loyal Customers,0.916,High,16126.02,102,0
+10225,Potential Loyalists,0.916,High,7735.02,88,1
+10236,Potential Loyalists,0.916,High,4027.42,36,1
+10269,Potential Loyalists,0.916,High,2954.86,11,1
+10357,At Risk,0.916,High,5407.8,66,1
+10450,At Risk,0.916,High,7065.64,118,0
+10566,At Risk,0.916,High,5894.94,106,1
+10599,Loyal Customers,0.916,High,9531.1,16,1
+10640,Loyal Customers,0.916,High,9466.85,31,1
+10713,Potential Loyalists,0.916,High,7137.65,46,0
+10844,Loyal Customers,0.916,High,20312.3,146,2
+11411,Potential Loyalists,0.916,High,7138.52,70,2
+11568,Champions,0.916,High,14765.85,94,0
+11602,Champions,0.916,High,12941.88,41,2
+11899,Champions,0.916,High,14544.42,56,2
+12001,Loyal Customers,0.916,High,13667.76,116,0
+12075,Champions,0.916,High,15241.3,21,3
+12120,Loyal Customers,0.916,High,12653.46,134,1
+12221,Potential Loyalists,0.916,High,7571.16,102,0
+12315,Loyal Customers,0.916,High,5921.2,28,1
+10183,Loyal Customers,0.912,High,9936.8,30,2
+10209,At Risk,0.912,High,4668.57,91,0
+10239,Needs Attention,0.912,High,1454.48,106,3
+10242,At Risk,0.912,High,3101.6,84,0
+10403,Champions,0.912,High,13240.02,50,0
+10434,Potential Loyalists,0.912,High,4976.46,22,3
+10571,Champions,0.912,High,12659.44,27,1
+10668,Loyal Customers,0.912,High,8726.25,42,1
+10783,Needs Attention,0.912,High,3417.76,209,1
+10878,Potential Loyalists,0.912,High,10791.68,114,2
+11006,Potential Loyalists,0.912,High,6774.18,124,0
+11089,Loyal Customers,0.912,High,8861.45,97,1
+11122,Potential Loyalists,0.912,High,4412.7,96,0
+11537,Potential Loyalists,0.912,High,8360.7,76,1
+12163,Potential Loyalists,0.912,High,5596.08,13,0
+12204,Champions,0.912,High,21620.72,67,1
+12270,Potential Loyalists,0.912,High,5564.05,42,2
+12341,At Risk,0.912,High,2126.24,42,1
+12449,Champions,0.912,High,9322.38,54,1
+12468,Champions,0.912,High,16924.59,62,3
+12470,Champions,0.912,High,9836.26,62,0
+10128,Potential Loyalists,0.908,High,6616.68,41,0
+10234,Potential Loyalists,0.908,High,3392.34,23,2
+10356,At Risk,0.908,High,8239.72,109,0
+10539,At Risk,0.908,High,2765.32,43,2
+10773,Champions,0.908,High,16244.72,63,1
+10942,Potential Loyalists,0.908,High,3148.28,25,1
+11296,Loyal Customers,0.908,High,13236.06,131,2
+11485,Champions,0.908,High,17812.9,86,1
+11662,At Risk,0.908,High,6248.34,84,2
+11798,Potential Loyalists,0.908,High,2438.06,34,1
+11891,Potential Loyalists,0.908,High,6861.18,45,1
+11918,Loyal Customers,0.908,High,11745.05,222,1
+12079,At Risk,0.908,High,7996.36,179,3
+12137,At Risk,0.908,High,8113.92,95,1
+12397,Potential Loyalists,0.908,High,6563.52,22,1
+10066,Champions,0.904,High,14846.34,47,1
+10083,Champions,0.904,High,18691.28,44,2
+10217,Champions,0.904,High,16781.52,71,1
+10366,Champions,0.904,High,11338.81,40,1
+10368,Loyal Customers,0.904,High,8266.28,21,1
+10441,Champions,0.904,High,18928.32,72,0
+10506,Champions,0.904,High,18260.34,87,2
+10592,Needs Attention,0.904,High,4970.22,125,1
+10644,Loyal Customers,0.904,High,8175.25,31,3
+11130,Loyal Customers,0.904,High,8758.0,11,1
+11149,Loyal Customers,0.904,High,10932.8,89,2
+11163,Potential Loyalists,0.904,High,8629.96,79,1
+11478,Loyal Customers,0.904,High,12839.35,74,1
+11528,Champions,0.904,High,11313.24,33,1
+11539,Loyal Customers,0.904,High,11536.2,90,2
+11596,At Risk,0.904,High,4448.85,73,1
+11799,Loyal Customers,0.904,High,10832.52,69,2
+11862,Potential Loyalists,0.904,High,6173.0,54,0
+12253,Loyal Customers,0.904,High,9089.88,56,3
+12413,Champions,0.904,High,11553.1,4,1
+10545,Potential Loyalists,0.9,High,6050.1,57,0
+10766,At Risk,0.9,High,6092.08,157,1
+10863,At Risk,0.9,High,6973.41,73,2
+10869,Potential Loyalists,0.9,High,9840.4,84,0
+11007,Loyal Customers,0.9,High,7259.64,57,1
+11144,Loyal Customers,0.9,High,2611.55,20,0
+11213,Champions,0.9,High,12691.84,100,1
+12026,At Risk,0.9,High,4794.0,47,1
+12321,Champions,0.9,High,18973.64,64,3
+12329,Champions,0.9,High,15448.5,17,3
+12425,Loyal Customers,0.9,High,6145.08,7,2
+10168,Potential Loyalists,0.896,High,9790.32,93,2
+10721,Potential Loyalists,0.896,High,7271.25,40,4
+11201,Champions,0.896,High,18206.64,74,1
+11834,Champions,0.896,High,8604.95,36,0
+10105,Champions,0.892,High,10946.46,62,1
+11552,Potential Loyalists,0.892,High,8217.3,84,0
+11970,Loyal Customers,0.892,High,9929.4,64,0
+12358,Champions,0.892,High,16899.76,84,0
+12451,Champions,0.892,High,11870.0,46,2
+10696,Loyal Customers,0.888,High,13319.6,161,3
+11674,At Risk,0.888,High,5389.08,50,0
+10164,At Risk,0.884,High,3254.8,89,0
+10727,Loyal Customers,0.884,High,10845.1,65,2
+11185,Loyal Customers,0.884,High,6799.5,33,0
+11854,Loyal Customers,0.884,High,3968.45,34,2
+10156,Potential Loyalists,0.88,High,7029.68,44,4
+10215,Champions,0.88,High,14653.03,29,0
+10251,Loyal Customers,0.88,High,8895.33,70,1
+11810,Potential Loyalists,0.88,High,5604.33,36,0
+10475,Needs Attention,0.876,High,5553.66,240,1
+10930,At Risk,0.876,High,4443.68,69,2
+12387,Loyal Customers,0.876,High,6894.44,50,0
+12066,Champions,0.872,High,10764.81,33,2
+12325,At Risk,0.872,High,6066.88,240,2
+11949,Champions,0.868,High,12629.85,20,1
+11908,At Risk,0.86,High,5109.64,187,1
+12453,At Risk,0.86,High,5005.12,220,0
+11193,Potential Loyalists,0.856,High,6218.58,10,4
+12416,Loyal Customers,0.852,High,7127.08,5,0
+11126,Loyal Customers,0.848,High,11777.99,136,1
+11919,At Risk,0.848,High,6414.0,240,2
+12311,At Risk,0.84,High,7150.68,161,1
+12050,Potential Loyalists,0.836,High,10300.05,165,1
+10622,At Risk,0.832,High,8264.2,145,2
+12211,Needs Attention,0.824,High,4236.52,171,0
+11424,Needs Attention,0.82,High,3983.97,145,0
+12393,At Risk,0.82,High,7542.56,197,0
+12339,At Risk,0.788,High,7142.8,163,1
+10854,Potential Loyalists,0.772,High,9931.96,141,3
+11110,At Risk,0.772,High,6011.34,143,2
+11312,At Risk,0.768,High,6729.44,181,1
+11489,Potential Loyalists,0.768,High,9767.2,198,3
+12264,At Risk,0.76,High,5717.8,131,1
+11905,Loyal Customers,0.748,High,18706.38,125,1
+11403,At Risk,0.744,High,7980.88,162,1
+11432,Loyal Customers,0.744,High,13837.35,141,2
+11849,Needs Attention,0.744,High,4563.8,104,3
+10533,At Risk,0.74,High,5346.45,171,2
+11354,Loyal Customers,0.736,High,12413.52,131,1
+11643,At Risk,0.736,High,6302.16,179,0
+12267,At Risk,0.732,High,7813.12,240,0
+12428,Needs Attention,0.732,High,4828.56,153,0
+11772,Potential Loyalists,0.728,High,10152.66,122,4
+12053,Needs Attention,0.724,High,3108.9,140,0
+12279,Loyal Customers,0.716,High,9721.52,240,0
+11236,Potential Loyalists,0.712,High,9672.75,212,2
+11023,Needs Attention,0.704,High,2090.34,240,0
+10963,Potential Loyalists,0.7,High,7349.75,125,1
+11991,At Risk,0.7,High,6896.43,138,2
+10376,Potential Loyalists,0.692,High,14461.15,121,3
+10054,Loyal Customers,0.688,High,14673.6,223,1
+10453,Needs Attention,0.688,High,2367.84,199,1
+10774,At Risk,0.688,High,6483.95,147,2
+10529,At Risk,0.672,High,8489.28,131,2
+11926,At Risk,0.672,High,5650.6,79,1
+11612,Needs Attention,0.668,High,2025.39,138,1
+10629,At Risk,0.664,High,7916.0,196,2
+10641,At Risk,0.664,High,3877.92,66,1
+10602,Needs Attention,0.66,High,3550.2,116,2
+10159,At Risk,0.656,High,7741.35,138,2
+10667,Loyal Customers,0.656,High,14849.36,151,2
+11715,At Risk,0.656,High,4615.98,46,1
+10271,Needs Attention,0.652,High,5359.2,159,1
+12472,Needs Attention,0.652,High,3542.79,128,0
