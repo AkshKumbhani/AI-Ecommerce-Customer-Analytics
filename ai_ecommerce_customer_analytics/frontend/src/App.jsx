@@ -1123,10 +1123,10 @@ function App() {
                     </span>
                     <h3>Power BI Executive Analytics Dashboard</h3>
                     <p className="panel-subtitle">
-                      Interactive business intelligence report built with Power BI Desktop & DAX metrics.
+                      Interactive business intelligence report built with Power BI Desktop, DAX calculations & multi-channel segmentation.
                     </p>
                   </div>
-                  <div style={{ display: "flex", gap: "10px", flexWrap: "wrap" }}>
+                  <div style={{ display: "flex", gap: "10px", flexWrap: "wrap", alignItems: "center" }}>
                     <a
                       href="/AI_Ecommerce_Customer_Analytics.pbix"
                       download="AI_Ecommerce_Customer_Analytics.pbix"
@@ -1138,54 +1138,92 @@ function App() {
                   </div>
                 </div>
 
+                {/* Power BI KPI Summary Banner */}
                 <div
                   style={{
-                    background: "linear-gradient(135deg, #1e293b 0%, #0f172a 100%)",
-                    borderRadius: "14px",
-                    padding: "32px 24px",
-                    color: "white",
-                    textAlign: "center",
-                    border: "1px solid rgba(255, 255, 255, 0.1)",
+                    display: "grid",
+                    gridTemplateColumns: "repeat(auto-fit, minmax(180px, 1fr))",
+                    gap: "14px",
                     marginBottom: "20px",
                   }}
                 >
-                  <BarChart3 size={48} color="#f59e0b" style={{ margin: "0 auto 16px" }} />
-                  <h3 style={{ fontSize: "20px", fontWeight: "700", marginBottom: "8px" }}>
-                    Power BI Interactive Analytics Report
-                  </h3>
-                  <p
-                    style={{
-                      maxWidth: "650px",
-                      margin: "0 auto 20px",
-                      fontSize: "14px",
-                      color: "#cbd5e1",
-                      lineHeight: "1.6",
-                    }}
-                  >
-                    This project includes a complete Power BI dataset and dashboard (
-                    <code>AI_Ecommerce_Customer_Analytics.pbix</code>) with RFM customer segmentation,
-                    sales trends, and churn analysis.
-                  </p>
+                  <div className="kpi-card" style={{ padding: "16px" }}>
+                    <div style={{ fontSize: "12px", color: "var(--text-muted)", fontWeight: "600", textTransform: "uppercase" }}>Total Revenue</div>
+                    <div style={{ fontSize: "24px", fontWeight: "800", color: "#10b981", marginTop: "4px" }}>$14.33M</div>
+                    <div style={{ fontSize: "11px", color: "var(--text-muted)", marginTop: "2px" }}>Power BI DAX Calculated</div>
+                  </div>
+                  <div className="kpi-card" style={{ padding: "16px" }}>
+                    <div style={{ fontSize: "12px", color: "var(--text-muted)", fontWeight: "600", textTransform: "uppercase" }}>Customer Count</div>
+                    <div style={{ fontSize: "24px", fontWeight: "800", color: "#3b82f6", marginTop: "4px" }}>1,582</div>
+                    <div style={{ fontSize: "11px", color: "var(--text-muted)", marginTop: "2px" }}>Total Processed Records</div>
+                  </div>
+                  <div className="kpi-card" style={{ padding: "16px" }}>
+                    <div style={{ fontSize: "12px", color: "var(--text-muted)", fontWeight: "600", textTransform: "uppercase" }}>Avg Order Value</div>
+                    <div style={{ fontSize: "24px", fontWeight: "800", color: "#f59e0b", marginTop: "4px" }}>$1.82K</div>
+                    <div style={{ fontSize: "11px", color: "var(--text-muted)", marginTop: "2px" }}>AOV per Transaction</div>
+                  </div>
+                  <div className="kpi-card" style={{ padding: "16px" }}>
+                    <div style={{ fontSize: "12px", color: "var(--text-muted)", fontWeight: "600", textTransform: "uppercase" }}>Churn Rate</div>
+                    <div style={{ fontSize: "24px", fontWeight: "800", color: "#ef4444", marginTop: "4px" }}>23.39%</div>
+                    <div style={{ fontSize: "11px", color: "var(--text-muted)", marginTop: "2px" }}>370 Churned Customers</div>
+                  </div>
+                </div>
 
+                {/* Power BI Dashboard Image Showcase Frame */}
+                <div
+                  style={{
+                    background: "var(--card-bg)",
+                    border: "1px solid var(--border-color)",
+                    borderRadius: "16px",
+                    overflow: "hidden",
+                    boxShadow: "0 10px 30px rgba(0, 0, 0, 0.15)",
+                  }}
+                >
                   <div
                     style={{
-                      background: "rgba(255, 255, 255, 0.06)",
-                      border: "1px solid rgba(255, 255, 255, 0.12)",
-                      borderRadius: "10px",
-                      padding: "16px",
-                      maxWidth: "600px",
-                      margin: "0 auto",
-                      textAlign: "left",
+                      background: "rgba(15, 23, 42, 0.8)",
+                      padding: "12px 20px",
+                      display: "flex",
+                      justifyContent: "space-between",
+                      alignItems: "center",
+                      borderBottom: "1px solid var(--border-color)",
                     }}
                   >
-                    <strong style={{ fontSize: "13px", color: "#93c5fd", display: "block", marginBottom: "8px" }}>
-                      💡 How to Embed Live Power BI in this website:
-                    </strong>
-                    <ol style={{ fontSize: "13px", color: "#e2e8f0", paddingLeft: "18px", lineHeight: "1.6" }}>
-                      <li>Open Power BI Desktop & click <b>Publish</b> to Power BI Service.</li>
-                      <li>In Power BI Service, click <b>File &gt; Embed report &gt; Publish to web (public)</b>.</li>
-                      <li>Copy the generated <code>iframe</code> link and paste it into the project.</li>
-                    </ol>
+                    <div style={{ display: "flex", alignItems: "center", gap: "8px" }}>
+                      <span style={{ width: "10px", height: "10px", borderRadius: "50%", background: "#ef4444", display: "inline-block" }}></span>
+                      <span style={{ width: "10px", height: "10px", borderRadius: "50%", background: "#f59e0b", display: "inline-block" }}></span>
+                      <span style={{ width: "10px", height: "10px", borderRadius: "50%", background: "#10b981", display: "inline-block" }}></span>
+                      <span style={{ marginLeft: "10px", fontSize: "13px", color: "#94a3b8", fontWeight: "600" }}>
+                        AI_Ecommerce_Customer_Analytics.pbix — Power BI Desktop Dashboard
+                      </span>
+                    </div>
+                    <span
+                      style={{
+                        background: "rgba(245, 158, 11, 0.15)",
+                        color: "#f59e0b",
+                        border: "1px solid rgba(245, 158, 11, 0.3)",
+                        padding: "3px 10px",
+                        borderRadius: "12px",
+                        fontSize: "11px",
+                        fontWeight: "700",
+                      }}
+                    >
+                      Power BI Pro Showcase
+                    </span>
+                  </div>
+
+                  <div style={{ padding: "12px", background: "#0b0f19", display: "flex", justifyContent: "center" }}>
+                    <img
+                      src="/powerbi_dashboard.jpg"
+                      alt="Power BI Customer Analytics Dashboard"
+                      style={{
+                        width: "100%",
+                        height: "auto",
+                        borderRadius: "8px",
+                        display: "block",
+                        border: "1px solid rgba(255, 255, 255, 0.08)",
+                      }}
+                    />
                   </div>
                 </div>
               </section>
