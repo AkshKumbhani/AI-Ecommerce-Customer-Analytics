@@ -149,9 +149,9 @@ export default function ChatAssistant({ customers, formatCurrency }) {
   };
 
   return (
-    <div style={{ display: "grid", gridTemplateColumns: "300px 1fr", gap: "18px", width: "100%", alignItems: "stretch", marginTop: 4 }}>
+    <div className="copilot-layout">
       {/* Left Sidebar: Knowledge & Capability Library */}
-      <div className="glass-panel" style={{ padding: "18px", display: "flex", flexDirection: "column", gap: "14px", height: "550px" }}>
+      <div className="glass-panel copilot-sidebar">
         <div>
           <span className="hero-badge-tag" style={{ background: "#eff6ff", color: "#1d4ed8", border: "1px solid #bfdbfe", marginBottom: 6 }}>
             <Sparkles size={11} style={{ marginRight: 4 }} /> Universal AI Engine
