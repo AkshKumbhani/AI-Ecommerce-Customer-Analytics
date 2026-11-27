@@ -61,8 +61,7 @@ export default function App() {
 
   return (
     <div className="app-container">
-      {/* Background Ambient Aura */}
-      <div className="ambient-glow" />
+      {/* Modern Navigation Header */}
 
       {/* Modern Navigation Header */}
       <header className="app-header">
