@@ -1,5 +1,5 @@
 import React, { useState, useRef, useEffect } from "react";
-import { Bot, User, Send, Sparkles, HelpCircle, ArrowUpRight } from "lucide-react";
+import { Bot, User, Send, Sparkles, ArrowUpRight } from "lucide-react";
 
 export default function ChatAssistant({ customers, formatCurrency }) {
   const [inputQuery, setInputQuery] = useState("");
@@ -13,10 +13,10 @@ export default function ChatAssistant({ customers, formatCurrency }) {
   ]);
 
   const quickPrompts = [
-    "Show me our top 3 VIP spenders",
-    "What is our churn risk in Bengaluru?",
-    "Which acquisition channel has best ROI?",
-    "How many accounts are in critical danger?",
+    "Top 3 VIP spenders",
+    "Churn risk in Bengaluru?",
+    "Best ROI channel?",
+    "Critical danger accounts?",
   ];
 
   const scrollToBottom = () => {
@@ -67,35 +67,35 @@ export default function ChatAssistant({ customers, formatCurrency }) {
   };
 
   return (
-    <div className="glass-panel" style={{ border: "1px solid #bfdbfe", padding: "26px", borderRadius: 16 }}>
+    <div className="glass-panel" style={{ border: "1px solid #bfdbfe", padding: "16px", borderRadius: 14, width: "100%", boxSizing: "border-box" }}>
       {/* Copilot Header */}
-      <div className="panel-header-v2" style={{ borderBottom: "1px solid #e2e8f0", paddingBottom: 16, marginBottom: 18 }}>
+      <div className="panel-header-v2" style={{ borderBottom: "1px solid #e2e8f0", paddingBottom: 12, marginBottom: 14 }}>
         <div className="panel-title-group">
-          <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
-            <div style={{ width: 36, height: 36, borderRadius: 10, background: "#eff6ff", border: "1px solid #bfdbfe", display: "flex", alignItems: "center", justifyContent: "center" }}>
-              <Bot size={20} color="#2563eb" />
+          <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
+            <div style={{ width: 32, height: 32, borderRadius: 8, background: "#eff6ff", border: "1px solid #bfdbfe", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
+              <Bot size={18} color="#2563eb" />
             </div>
             <div>
-              <h3 style={{ fontSize: 17, fontWeight: 800, color: "#0f172a" }}>
-                AI Analytics Copilot (Natural Language Query)
+              <h3 style={{ fontSize: 15, fontWeight: 800, color: "#0f172a" }}>
+                AI Analytics Copilot
               </h3>
-              <p style={{ fontSize: 12.5, color: "#64748b" }}>
-                Ask business questions in plain English and receive instant data-backed answers
+              <p style={{ fontSize: 11.5, color: "#64748b" }}>
+                Ask business questions in natural English
               </p>
             </div>
           </div>
         </div>
-        <span className="hero-status-pill" style={{ background: "#ecfdf5", border: "1px solid #a7f3d0" }}>
-          <Sparkles size={13} color="#059669" /> NLP Assistant Ready
+        <span className="hero-status-pill" style={{ background: "#ecfdf5", border: "1px solid #a7f3d0", padding: "4px 8px", fontSize: 11 }}>
+          <Sparkles size={11} color="#059669" /> NLP Ready
         </span>
       </div>
 
       {/* Suggested Quick Prompt Pills */}
-      <div style={{ marginBottom: 18 }}>
-        <span style={{ fontSize: 12, fontWeight: 700, color: "#475569", display: "block", marginBottom: 8 }}>
-          💡 Suggested Inquiries (Click to Ask):
+      <div style={{ marginBottom: 14 }}>
+        <span style={{ fontSize: 11.5, fontWeight: 700, color: "#475569", display: "block", marginBottom: 6 }}>
+          💡 Suggested Inquiries:
         </span>
-        <div style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>
+        <div style={{ display: "flex", flexWrap: "wrap", gap: 6 }}>
           {quickPrompts.map((prompt, i) => (
             <button
               key={i}
@@ -105,13 +105,13 @@ export default function ChatAssistant({ customers, formatCurrency }) {
               style={{
                 background: "#f8fafc",
                 borderColor: "#cbd5e1",
-                fontSize: 12,
-                padding: "6px 12px",
+                fontSize: 11,
+                padding: "4px 9px",
                 color: "#1e40af",
               }}
             >
               <span>{prompt}</span>
-              <ArrowUpRight size={12} color="#2563eb" />
+              <ArrowUpRight size={11} color="#2563eb" />
             </button>
           ))}
         </div>
@@ -120,15 +120,17 @@ export default function ChatAssistant({ customers, formatCurrency }) {
       {/* Modern Clean Chat Container */}
       <div
         style={{
-          height: "360px",
+          height: "320px",
           overflowY: "auto",
-          padding: "18px",
+          padding: "12px",
           background: "#f8fafc",
           border: "1px solid #e2e8f0",
-          borderRadius: 14,
+          borderRadius: 12,
           display: "flex",
           flexDirection: "column",
-          gap: 14,
+          gap: 10,
+          width: "100%",
+          boxSizing: "border-box",
         }}
       >
         {messages.map((m, idx) => (
@@ -138,23 +140,26 @@ export default function ChatAssistant({ customers, formatCurrency }) {
               display: "flex",
               justifyContent: m.sender === "user" ? "flex-end" : "flex-start",
               alignItems: "flex-start",
-              gap: 10,
+              gap: 8,
+              width: "100%",
             }}
           >
             {m.sender === "bot" && (
-              <div style={{ width: 32, height: 32, borderRadius: "50%", background: "#eff6ff", border: "1px solid #bfdbfe", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
-                <Bot size={17} color="#2563eb" />
+              <div style={{ width: 28, height: 28, borderRadius: "50%", background: "#eff6ff", border: "1px solid #bfdbfe", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
+                <Bot size={15} color="#2563eb" />
               </div>
             )}
 
             <div
               style={{
-                maxWidth: "75%",
-                padding: "12px 18px",
-                borderRadius: 14,
-                fontSize: 13,
-                lineHeight: 1.6,
-                boxShadow: "0 1px 3px rgba(0, 0, 0, 0.05)",
+                maxWidth: "88%",
+                padding: "10px 14px",
+                borderRadius: 12,
+                fontSize: 12.5,
+                lineHeight: 1.5,
+                boxShadow: "0 1px 2px rgba(0, 0, 0, 0.05)",
+                wordBreak: "break-word",
+                overflowWrap: "anywhere",
                 ...(m.sender === "user"
                   ? {
                       background: "linear-gradient(135deg, #1d4ed8 0%, #2563eb 100%)",
@@ -169,14 +174,14 @@ export default function ChatAssistant({ customers, formatCurrency }) {
                     }),
               }}
             >
-              <pre style={{ whiteSpace: "pre-wrap", fontFamily: "inherit", margin: 0, fontWeight: 500 }}>
+              <div style={{ whiteSpace: "pre-wrap", fontFamily: "inherit", margin: 0, fontWeight: 500 }}>
                 {m.text}
-              </pre>
+              </div>
             </div>
 
             {m.sender === "user" && (
-              <div style={{ width: 32, height: 32, borderRadius: "50%", background: "#2563eb", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0, color: "white" }}>
-                <User size={16} />
+              <div style={{ width: 28, height: 28, borderRadius: "50%", background: "#2563eb", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0, color: "white" }}>
+                <User size={14} />
               </div>
             )}
           </div>
@@ -185,16 +190,18 @@ export default function ChatAssistant({ customers, formatCurrency }) {
       </div>
 
       {/* Input Form Bar */}
-      <form onSubmit={handleSend} style={{ display: "flex", gap: 10, marginTop: 16 }}>
+      <form onSubmit={handleSend} style={{ display: "flex", gap: 8, marginTop: 12, width: "100%", boxSizing: "border-box" }}>
         <input
           type="text"
-          placeholder="Ask a question about customers, revenue, churn risk, or marketing channels..."
+          placeholder="Ask Copilot (e.g. VIP spenders, Churn risk)..."
           className="modern-input"
           style={{
             background: "#ffffff",
-            padding: "13px 18px",
-            fontSize: 13.5,
+            padding: "10px 12px",
+            fontSize: 12.5,
             borderColor: "#cbd5e1",
+            flex: 1,
+            minWidth: 0,
           }}
           value={inputQuery}
           onChange={(e) => setInputQuery(e.target.value)}
@@ -202,10 +209,10 @@ export default function ChatAssistant({ customers, formatCurrency }) {
         <button
           type="submit"
           className="btn-predict"
-          style={{ padding: "0 24px", height: "46px" }}
+          style={{ padding: "0 16px", height: "40px", flexShrink: 0 }}
         >
-          <span>Ask Copilot</span>
-          <Send size={14} />
+          <span>Send</span>
+          <Send size={12} />
         </button>
       </form>
     </div>
