@@ -1,5 +1,5 @@
 import React, { useState, useRef, useEffect } from "react";
-import { Bot, User, Send, Sparkles, ArrowUpRight, TrendingUp, ShieldAlert, BarChart3, Database, MessageSquare } from "lucide-react";
+import { Bot, User, Send, Sparkles, ArrowUpRight, ShieldAlert, BarChart3, Database, RefreshCw, Zap } from "lucide-react";
 
 export default function ChatAssistant({ customers, formatCurrency }) {
   const [inputQuery, setInputQuery] = useState("");
@@ -15,7 +15,7 @@ export default function ChatAssistant({ customers, formatCurrency }) {
   const capabilities = [
     {
       category: "Customer Insights",
-      icon: <Database size={15} color="#2563eb" />,
+      icon: <Database size={14} color="#2563eb" />,
       items: [
         { title: "Top 3 VIP Spenders", query: "Show me our top 3 VIP spenders" },
         { title: "High Value Regular Accounts", query: "Who are our top customers with >15 orders?" },
@@ -23,7 +23,7 @@ export default function ChatAssistant({ customers, formatCurrency }) {
     },
     {
       category: "Risk & Churn Prevention",
-      icon: <ShieldAlert size={15} color="#e11d48" />,
+      icon: <ShieldAlert size={14} color="#e11d48" />,
       items: [
         { title: "Critical Danger Churn Accounts", query: "How many accounts are in critical danger?" },
         { title: "Regional Risk in Bengaluru", query: "What is our churn risk in Bengaluru?" },
@@ -31,7 +31,7 @@ export default function ChatAssistant({ customers, formatCurrency }) {
     },
     {
       category: "Marketing ROI & Channels",
-      icon: <BarChart3 size={15} color="#059669" />,
+      icon: <BarChart3 size={14} color="#059669" />,
       items: [
         { title: "Highest ROI Channels", query: "Which acquisition channel has best ROI?" },
         { title: "Organic Search Revenue", query: "What is our organic search acquisition revenue?" },
@@ -87,21 +87,21 @@ export default function ChatAssistant({ customers, formatCurrency }) {
   };
 
   return (
-    <div style={{ display: "grid", gridTemplateColumns: "320px 1fr", gap: "20px", width: "100%", alignItems: "stretch" }}>
+    <div style={{ display: "grid", gridTemplateColumns: "300px 1fr", gap: "18px", width: "100%", alignItems: "stretch", marginTop: 4 }}>
       {/* Left Sidebar: Knowledge & Capability Library */}
-      <div className="glass-panel" style={{ padding: "20px", display: "flex", flexDirection: "column", gap: "16px", height: "540px" }}>
+      <div className="glass-panel" style={{ padding: "18px", display: "flex", flexDirection: "column", gap: "14px", height: "550px" }}>
         <div>
           <span className="hero-badge-tag" style={{ background: "#eff6ff", color: "#1d4ed8", border: "1px solid #bfdbfe", marginBottom: 6 }}>
             <Sparkles size={11} style={{ marginRight: 4 }} /> Knowledge Base
           </span>
           <h4 style={{ fontSize: 16, fontWeight: 800, color: "#0f172a" }}>Copilot Queries</h4>
-          <p style={{ fontSize: 12, color: "#64748b", marginTop: 2 }}>Click any card to prompt AI directly</p>
+          <p style={{ fontSize: 12, color: "#64748b", marginTop: 2 }}>Click any card to ask AI instantly</p>
         </div>
 
-        <div style={{ display: "flex", flexDirection: "column", gap: 14, overflowY: "auto", flex: 1, paddingRight: 4 }}>
+        <div style={{ display: "flex", flexDirection: "column", gap: 12, overflowY: "auto", flex: 1, paddingRight: 4 }}>
           {capabilities.map((cat, i) => (
             <div key={i} style={{ background: "#f8fafc", padding: 12, borderRadius: 10, border: "1px solid #e2e8f0" }}>
-              <div style={{ display: "flex", alignItems: "center", gap: 6, marginBottom: 8, fontSize: 12, fontWeight: 700, color: "#334155" }}>
+              <div style={{ display: "flex", alignItems: "center", gap: 6, marginBottom: 8, fontSize: 11.5, fontWeight: 700, color: "#334155" }}>
                 {cat.icon}
                 <span>{cat.category}</span>
               </div>
@@ -113,16 +113,18 @@ export default function ChatAssistant({ customers, formatCurrency }) {
                     className="control-pill"
                     style={{
                       justifyContent: "space-between",
-                      fontSize: 11.5,
+                      fontSize: 11,
                       padding: "6px 10px",
                       background: "#ffffff",
                       borderColor: "#cbd5e1",
                       textAlign: "left",
                       color: "#1e40af",
+                      width: "100%",
+                      borderRadius: 8,
                     }}
                   >
                     <span>{item.title}</span>
-                    <ArrowUpRight size={12} color="#2563eb" style={{ flexShrink: 0 }} />
+                    <ArrowUpRight size={11} color="#2563eb" style={{ flexShrink: 0 }} />
                   </button>
                 ))}
               </div>
@@ -132,9 +134,9 @@ export default function ChatAssistant({ customers, formatCurrency }) {
       </div>
 
       {/* Right Column: Chat Window */}
-      <div className="glass-panel" style={{ padding: "20px", display: "flex", flexDirection: "column", height: "540px", position: "relative" }}>
-        {/* Header */}
-        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", borderBottom: "1px solid #e2e8f0", paddingBottom: 14, marginBottom: 14 }}>
+      <div className="glass-panel" style={{ padding: "18px 20px", display: "flex", flexDirection: "column", height: "550px", position: "relative" }}>
+        {/* Header (Clean, padded, fully in view) */}
+        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", borderBottom: "1px solid #e2e8f0", paddingBottom: 14, marginBottom: 14, flexWrap: "wrap", gap: 10 }}>
           <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
             <div style={{ width: 36, height: 36, borderRadius: 10, background: "#2563eb", display: "flex", alignItems: "center", justifyContent: "center", color: "white" }}>
               <Bot size={20} />
@@ -142,16 +144,16 @@ export default function ChatAssistant({ customers, formatCurrency }) {
             <div>
               <h3 style={{ fontSize: 16, fontWeight: 800, color: "#0f172a" }}>CustomerPulse AI Copilot</h3>
               <div style={{ display: "flex", alignItems: "center", gap: 6, fontSize: 11.5, color: "#059669", fontWeight: 700 }}>
-                <span className="status-dot-pulse" style={{ width: 6, height: 6 }} /> Active Assistant • 120 Accounts Connected
+                <span className="status-dot-pulse" style={{ width: 6, height: 6 }} /> Active • 120 Accounts Connected
               </div>
             </div>
           </div>
           <button
             onClick={() => setMessages([{ sender: "bot", text: "Conversation history refreshed. How can I assist you with your analytics data?" }])}
             className="control-pill"
-            style={{ fontSize: 11, padding: "4px 10px" }}
+            style={{ fontSize: 11, padding: "5px 10px", gap: 4 }}
           >
-            Clear History
+            <RefreshCw size={11} /> Reset
           </button>
         </div>
 
@@ -178,8 +180,8 @@ export default function ChatAssistant({ customers, formatCurrency }) {
               }}
             >
               {m.sender === "bot" && (
-                <div style={{ width: 30, height: 30, borderRadius: "50%", background: "#eff6ff", border: "1px solid #bfdbfe", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
-                  <Bot size={16} color="#2563eb" />
+                <div style={{ width: 28, height: 28, borderRadius: "50%", background: "#eff6ff", border: "1px solid #bfdbfe", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
+                  <Bot size={15} color="#2563eb" />
                 </div>
               )}
 
@@ -211,8 +213,8 @@ export default function ChatAssistant({ customers, formatCurrency }) {
               </div>
 
               {m.sender === "user" && (
-                <div style={{ width: 30, height: 30, borderRadius: "50%", background: "#2563eb", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0, color: "white" }}>
-                  <User size={15} />
+                <div style={{ width: 28, height: 28, borderRadius: "50%", background: "#2563eb", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0, color: "white" }}>
+                  <User size={14} />
                 </div>
               )}
             </div>
@@ -240,7 +242,7 @@ export default function ChatAssistant({ customers, formatCurrency }) {
           <button
             type="submit"
             className="btn-predict"
-            style={{ padding: "0 20px", height: "46px", borderRadius: 10 }}
+            style={{ padding: "0 22px", height: "46px", borderRadius: 10 }}
           >
             <span>Ask</span>
             <Send size={14} />
