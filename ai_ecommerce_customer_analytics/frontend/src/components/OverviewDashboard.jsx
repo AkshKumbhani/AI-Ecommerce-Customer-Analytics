@@ -1,7 +1,7 @@
 import React from "react";
 import { Doughnut, Bar } from "react-chartjs-2";
 import { CHANNELS, COHORT_RETENTION_DATA } from "../mockData";
-import { BarChart3, PieChart, Layers, Calendar } from "lucide-react";
+import { BarChart3, PieChart, Layers, Calendar, DollarSign } from "lucide-react";
 
 export default function OverviewDashboard({ customers, currency, formatCurrency }) {
   // RFM Segmentation counts
@@ -34,15 +34,28 @@ export default function OverviewDashboard({ customers, currency, formatCurrency 
     return channelCusts.reduce((sum, c) => sum + c.total_spend, 0);
   });
 
+  // Modern Multi-Color Gradient Palette for Channels
+  const channelColors = [
+    "#3b82f6", // Google Ads
+    "#10b981", // Organic Search
+    "#8b5cf6", // Social Media
+    "#f59e0b", // Email Marketing
+    "#06b6d4", // Referral Partner
+    "#6366f1", // Direct Brand
+  ];
+
+  const maxVal = Math.max(...channelSpend.map((v) => Math.round(v * currency.rate)));
+
   const barData = {
     labels: CHANNELS.map((ch) => ch.name),
     datasets: [
       {
         label: `Revenue (${currency.symbol})`,
         data: channelSpend.map((val) => Math.round(val * currency.rate)),
-        backgroundColor: "rgba(37, 99, 235, 0.85)",
-        hoverBackgroundColor: "#1d4ed8",
-        borderRadius: 6,
+        backgroundColor: channelColors,
+        borderRadius: 8,
+        borderSkipped: false,
+        barPercentage: 0.65,
       },
     ],
   };
@@ -50,14 +63,42 @@ export default function OverviewDashboard({ customers, currency, formatCurrency 
   const chartOptions = {
     responsive: true,
     maintainAspectRatio: false,
+    layout: {
+      padding: {
+        top: 25,
+        bottom: 10,
+        left: 5,
+        right: 15,
+      },
+    },
     plugins: {
       legend: {
-        labels: { color: "#334155", font: { family: "Inter", size: 11, weight: 600 } },
+        display: false, // Cleaner look without duplicate legend
+      },
+      tooltip: {
+        backgroundColor: "#0f172a",
+        padding: 10,
+        titleFont: { size: 12, weight: 700 },
+        bodyFont: { size: 12 },
+        callbacks: {
+          label: (context) => ` Revenue: ${currency.symbol}${context.raw.toLocaleString()}`,
+        },
       },
     },
     scales: {
-      x: { ticks: { color: "#64748b" }, grid: { color: "rgba(0, 0, 0, 0.04)" } },
-      y: { ticks: { color: "#64748b" }, grid: { color: "rgba(0, 0, 0, 0.04)" } },
+      x: {
+        ticks: { color: "#475569", font: { size: 11, weight: 600 } },
+        grid: { display: false },
+      },
+      y: {
+        suggestedMax: Math.round(maxVal * 1.22), // Extra head room so bars never touch or cut at the top
+        ticks: {
+          color: "#64748b",
+          font: { size: 10 },
+          callback: (value) => `${currency.symbol}${value >= 1000 ? (value / 1000).toFixed(0) + "k" : value}`,
+        },
+        grid: { color: "rgba(0, 0, 0, 0.05)" },
+      },
     },
   };
 
@@ -65,6 +106,7 @@ export default function OverviewDashboard({ customers, currency, formatCurrency 
     <div className="overview-tab-container">
       {/* Visual Analytics Charts Row */}
       <div className="dashboard-grid">
+        {/* RFM Segmentation Donut */}
         <div className="col-6 glass-panel">
           <div className="panel-header-v2">
             <div className="panel-title-group">
@@ -76,23 +118,24 @@ export default function OverviewDashboard({ customers, currency, formatCurrency 
             </div>
             <span className="tab-badge">ML Clustered</span>
           </div>
-          <div style={{ height: "280px" }}>
+          <div style={{ height: "300px", padding: "10px 0" }}>
             <Doughnut data={doughnutData} options={{ responsive: true, maintainAspectRatio: false }} />
           </div>
         </div>
 
+        {/* Acquisition Channel Bar Chart */}
         <div className="col-6 glass-panel">
           <div className="panel-header-v2">
             <div className="panel-title-group">
               <h3>
                 <BarChart3 size={16} style={{ display: "inline", verticalAlign: "middle", marginRight: 6, color: "#0284c7" }} /> 
-                Acquisition Channel Economics
+                Acquisition Channel Revenue Breakdown
               </h3>
-              <p>Gross revenue attribution across primary marketing channels</p>
+              <p>Gross revenue performance across marketing sources ({currency.label})</p>
             </div>
-            <span className="tab-badge">ROI Verified</span>
+            <span className="tab-badge" style={{ background: "#e0f2fe", color: "#0369a1" }}>ROI Verified</span>
           </div>
-          <div style={{ height: "280px" }}>
+          <div style={{ height: "300px", position: "relative" }}>
             <Bar data={barData} options={chartOptions} />
           </div>
         </div>
