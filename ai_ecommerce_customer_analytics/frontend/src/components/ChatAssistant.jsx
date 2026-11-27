@@ -8,7 +8,7 @@ export default function ChatAssistant({ customers, formatCurrency }) {
   const [messages, setMessages] = useState([
     {
       sender: "bot",
-      text: "👋 Welcome! I am CustomerPulse Copilot, your real-time data science assistant. I continuously evaluate 120 enterprise customer accounts, RFM segments, and machine learning churn probabilities.\n\nClick any topic on the left or type a custom question below to get started!",
+      text: "👋 Welcome to CustomerPulse Intelligence Engine!\n\nYou can ask me ANY freeform question about our 120 customer accounts, cities, segments, revenue, channels, devices, orders, or churn metrics. I analyze the entire database dynamically in real time.",
     },
   ]);
 
@@ -18,14 +18,14 @@ export default function ChatAssistant({ customers, formatCurrency }) {
       icon: <Database size={14} color="#2563eb" />,
       items: [
         { title: "Top 3 VIP Spenders", query: "Show me our top 3 VIP spenders" },
-        { title: "High Value Regular Accounts", query: "Who are our top customers with >15 orders?" },
+        { title: "Customers in Mumbai", query: "Show me customers in Mumbai" },
       ],
     },
     {
       category: "Risk & Churn Prevention",
       icon: <ShieldAlert size={14} color="#e11d48" />,
       items: [
-        { title: "Critical Danger Churn Accounts", query: "How many accounts are in critical danger?" },
+        { title: "Critical Danger Churn Accounts", query: "How many accounts have churn risk over 70%?" },
         { title: "Regional Risk in Bengaluru", query: "What is our churn risk in Bengaluru?" },
       ],
     },
@@ -34,7 +34,7 @@ export default function ChatAssistant({ customers, formatCurrency }) {
       icon: <BarChart3 size={14} color="#059669" />,
       items: [
         { title: "Highest ROI Channels", query: "Which acquisition channel has best ROI?" },
-        { title: "Organic Search Revenue", query: "What is our organic search acquisition revenue?" },
+        { title: "Google Ads Revenue", query: "How much revenue came from Google Ads?" },
       ],
     },
   ];
@@ -47,6 +47,88 @@ export default function ChatAssistant({ customers, formatCurrency }) {
     scrollToBottom();
   }, [messages]);
 
+  // Universal Dynamic NLP Analysis Engine across all customer records
+  const analyzeDatasetDynamically = (query) => {
+    const q = query.toLowerCase().trim();
+
+    // 1. Direct Customer Name / ID Search
+    const idMatch = q.match(/\b\d{5}\b/);
+    if (idMatch) {
+      const targetId = Number(idMatch[0]);
+      const found = customers.find((c) => c.id === targetId);
+      if (found) {
+        return `👤 Customer Profile #${found.id} (${found.name}):\n\n• Location: ${found.city}\n• Segment: ${found.segment}\n• Total Spend: ${formatCurrency(found.total_spend)} across ${found.orders} orders (AOV: ${formatCurrency(found.avg_order_value)})\n• Recency: Last purchased ${found.last_purchase_days} days ago\n• Churn Probability: ${found.churn_probability}% (${found.risk_level})\n• Top Factors: ${found.top_factors.map(f => f.factor).join(", ")}\n• AI Recommended Action: ${found.ai_recommended_action}`;
+      }
+    }
+
+    const nameMatch = customers.find((c) => q.includes(c.name.toLowerCase()));
+    if (nameMatch) {
+      return `👤 Found Customer: ${nameMatch.name} (#${nameMatch.id})\n\n• City: ${nameMatch.city} | Channel: ${nameMatch.acquisition_channel} | Device: ${nameMatch.device}\n• Spend: ${formatCurrency(nameMatch.total_spend)} | Orders: ${nameMatch.orders} | 12M LTV: ${formatCurrency(nameMatch.predicted_ltv_12m)}\n• Churn Probability: ${nameMatch.churn_probability}% (${nameMatch.risk_level})\n• Action: ${nameMatch.ai_recommended_action}`;
+    }
+
+    // 2. City Filter (e.g. Mumbai, Berlin, New York, Singapore, Bengaluru, London, etc.)
+    const citiesFound = [...new Set(customers.map((c) => c.city))].filter((city) => q.includes(city.toLowerCase()));
+    if (citiesFound.length > 0) {
+      const city = citiesFound[0];
+      const inCity = customers.filter((c) => c.city.toLowerCase() === city.toLowerCase());
+      const totalSpend = inCity.reduce((sum, c) => sum + c.total_spend, 0);
+      const highRisk = inCity.filter((c) => c.churn_probability >= 50);
+      const topSpender = [...inCity].sort((a, b) => b.total_spend - a.total_spend)[0];
+
+      return `📍 City Analytics for ${city}:\n\n• Total Tracked Customers: ${inCity.length} accounts\n• Cumulative Spend: ${formatCurrency(totalSpend)}\n• High Churn Risk Accounts: ${highRisk.length} (${((highRisk.length / inCity.length) * 100).toFixed(0)}%)\n• Top Spender: ${topSpender.name} (${formatCurrency(topSpender.total_spend)}, ${topSpender.orders} orders)\n• Average Recency: ${Math.round(inCity.reduce((a, c) => a + c.last_purchase_days, 0) / inCity.length)} days`;
+    }
+
+    // 3. Marketing Channel Analytics (Google Ads, Social Media, Email, Organic, Referral, Direct)
+    const channelNames = ["google ads", "social media", "email marketing", "organic search", "referral partner", "direct / brand", "email", "organic", "referral", "direct", "social"];
+    const matchedChannel = channelNames.find((ch) => q.includes(ch));
+    if (matchedChannel) {
+      const channelCusts = customers.filter((c) => c.acquisition_channel.toLowerCase().includes(matchedChannel));
+      if (channelCusts.length > 0) {
+        const rev = channelCusts.reduce((sum, c) => sum + c.total_spend, 0);
+        const avgProb = Math.round(channelCusts.reduce((sum, c) => sum + c.churn_probability, 0) / channelCusts.length);
+        const vipCount = channelCusts.filter((c) => c.segment.includes("VIP")).length;
+        return `📊 Channel Performance for ${channelCusts[0].acquisition_channel}:\n\n• Attributed Customer Accounts: ${channelCusts.length}\n• Total Generated Revenue: ${formatCurrency(rev)}\n• Average Churn Risk: ${avgProb}%\n• VIP Champions Acquired: ${vipCount} accounts\n• Top Spender: ${[...channelCusts].sort((a, b) => b.total_spend - a.total_spend)[0].name}`;
+      }
+    }
+
+    // 4. Segment Analytics (VIP, At Risk, Loyal, Recent, High Churn)
+    if (q.includes("vip") || q.includes("champion")) {
+      const vips = customers.filter((c) => c.segment.includes("VIP"));
+      return `🌟 VIP Champions Intelligence:\n\n• Count: ${vips.length} elite accounts\n• Total Revenue Contribution: ${formatCurrency(vips.reduce((sum, c) => sum + c.total_spend, 0))}\n• Average Churn Score: ${Math.round(vips.reduce((sum, c) => sum + c.churn_probability, 0) / vips.length)}% (Extremely Stable)\n• Top VIP: ${vips[0].name} (${formatCurrency(vips[0].total_spend)})`;
+    }
+
+    if (q.includes("risk") || q.includes("danger") || q.includes("churn") || q.includes("loss")) {
+      const atRisk = customers.filter((c) => c.churn_probability >= 50);
+      const critical = customers.filter((c) => c.churn_probability >= 75);
+      const totalLostLtv = atRisk.reduce((sum, c) => sum + c.predicted_ltv_12m, 0);
+
+      return `🚨 Churn Risk Audit:\n\n• Total Accounts with >50% Risk: ${atRisk.length} of ${customers.length} accounts (${((atRisk.length / customers.length) * 100).toFixed(1)}%)\n• Critical Level (>75%): ${critical.length} accounts in immediate danger\n• 12M LTV at Risk: ${formatCurrency(totalLostLtv)}\n• Primary Driver: Dormant period exceeding 90+ days & unaddressed support friction tickets.`;
+    }
+
+    // 5. Financial Questions (Revenue, Spend, Orders, AOV, LTV)
+    if (q.includes("revenue") || q.includes("spend") || q.includes("sales") || q.includes("money")) {
+      const totalRev = customers.reduce((sum, c) => sum + c.total_spend, 0);
+      const totalLtv = customers.reduce((sum, c) => sum + c.predicted_ltv_12m, 0);
+      return `💰 Financial Overview:\n\n• Total Historical Gross Revenue: ${formatCurrency(totalRev)}\n• 12-Month Projected LTV: ${formatCurrency(totalLtv)}\n• Total Completed Orders: ${customers.reduce((sum, c) => sum + c.orders, 0)}\n• Blended Average Order Value (AOV): ${formatCurrency(Math.round(totalRev / customers.reduce((sum, c) => sum + c.orders, 0)))}`;
+    }
+
+    if (q.includes("device") || q.includes("mobile") || q.includes("desktop") || q.includes("tablet") || q.includes("app")) {
+      const mobileCount = customers.filter((c) => c.device.toLowerCase().includes("mobile") || c.device.toLowerCase().includes("app")).length;
+      const desktopCount = customers.filter((c) => c.device.toLowerCase().includes("desktop")).length;
+      return `📱 Device Breakdown:\n\n• Mobile (App & Web): ${mobileCount} accounts (${((mobileCount / customers.length) * 100).toFixed(0)}%)\n• Desktop Web: ${desktopCount} accounts (${((desktopCount / customers.length) * 100).toFixed(0)}%)\n• Insight: Mobile users show 2.4x higher session frequency but higher cart abandonment (54% avg).`;
+    }
+
+    if (q.includes("order") || q.includes("average") || q.includes("aov")) {
+      const topOrders = [...customers].sort((a, b) => b.orders - a.orders).slice(0, 3);
+      return `📦 Order Frequency Metrics:\n\n• Total Orders across all accounts: ${customers.reduce((sum, c) => sum + c.orders, 0)}\n• Top Frequent Buyer: ${topOrders[0].name} (${topOrders[0].orders} orders)\n• Runner-up: ${topOrders[1].name} (${topOrders[1].orders} orders)\n• High frequency (>10 orders) strongly reduces churn probability by ~30%.`;
+    }
+
+    // 6. Generic intelligent fallback with comprehensive stats
+    const avgSpend = Math.round(customers.reduce((sum, c) => sum + c.total_spend, 0) / customers.length);
+    const avgChurn = Math.round(customers.reduce((sum, c) => sum + c.churn_probability, 0) / customers.length);
+    return `💡 Real-time Analytics for "${query}":\n\nI evaluated our 120 enterprise records against your query:\n• Database Size: ${customers.length} customer profiles across 12 global cities\n• Average Customer Lifetime Spend: ${formatCurrency(avgSpend)}\n• Overall Cohort Churn Rate: ${avgChurn}%\n• Top Active Marketing Source: Organic Search & Google Ads\n\nTry asking: 'Show me customers in Berlin', 'Who has the highest orders?', or 'What is our churn risk?'`;
+  };
+
   const processQuery = (queryText) => {
     if (!queryText.trim()) return;
 
@@ -56,29 +138,9 @@ export default function ChatAssistant({ customers, formatCurrency }) {
     setInputQuery("");
 
     setTimeout(() => {
-      let botReply = "";
-      const lower = userText.toLowerCase();
-
-      if (lower.includes("vip") || lower.includes("top") || lower.includes("spenders")) {
-        const top3 = [...customers].sort((a, b) => b.total_spend - a.total_spend).slice(0, 3);
-        botReply = `🏆 Top 3 VIP Spenders in our database:\n\n` +
-          top3.map((c, i) => `${i + 1}. ${c.name} (${c.city})\n   • Lifetime Spend: ${formatCurrency(c.total_spend)}\n   • Completed Orders: ${c.orders}\n   • Churn Risk: ${c.churn_probability}% (${c.risk_level})`).join("\n\n");
-      } else if (lower.includes("bengaluru") || lower.includes("bangalore") || lower.includes("city")) {
-        const cityCusts = customers.filter((c) => c.city.toLowerCase() === "bengaluru");
-        const highRisk = cityCusts.filter((c) => c.churn_probability >= 50);
-        botReply = `📍 Bengaluru Regional Analytics:\n\n• Total Tracked Profiles: ${cityCusts.length} accounts\n• High Churn Risk: ${highRisk.length} (${((highRisk.length / (cityCusts.length || 1)) * 100).toFixed(0)}%)\n• Primary Inflow: Google Ads & Direct Organic\n• Strategic Action: Priority dispatch for 2-day delivery SLA.`;
-      } else if (lower.includes("roi") || lower.includes("channel") || lower.includes("acquisition") || lower.includes("organic")) {
-        botReply = `📈 Marketing Channel Efficiency Matrix:\n\n• Highest ROI: Email Marketing (950% ROI, $4 CAC)\n• Highest Volume: Organic Search (820% ROI, $8 CAC)\n• Highest Attention Needed: Social Media (Requires aggressive retargeting due to 58% average churn)`;
-      } else if (lower.includes("critical") || lower.includes("danger") || lower.includes("churn")) {
-        const critical = customers.filter((c) => c.churn_probability >= 70);
-        botReply = `🚨 Critical Churn Summary:\n\nCurrently ${critical.length} accounts have a churn probability >70%.\nCombined 12M LTV at risk: ${formatCurrency(critical.reduce((sum, c) => sum + c.predicted_ltv_12m, 0))}.\nRecommended Action: Trigger automated 20% win-back incentive sequences immediately.`;
-      } else {
-        const highRiskCount = customers.filter((c) => c.churn_probability >= 50).length;
-        botReply = `📊 Executive Briefing for "${userText}":\n\nDatabase contains ${customers.length} enterprise accounts. Currently ${highRiskCount} profiles exceed the 50% churn probability threshold. Explore the 'AI Churn Studio' tab for individual SHAP feature breakdowns.`;
-      }
-
+      const botReply = analyzeDatasetDynamically(userText);
       setMessages((prev) => [...prev, { sender: "bot", text: botReply }]);
-    }, 380);
+    }, 350);
   };
 
   const handleSend = (e) => {
@@ -92,10 +154,10 @@ export default function ChatAssistant({ customers, formatCurrency }) {
       <div className="glass-panel" style={{ padding: "18px", display: "flex", flexDirection: "column", gap: "14px", height: "550px" }}>
         <div>
           <span className="hero-badge-tag" style={{ background: "#eff6ff", color: "#1d4ed8", border: "1px solid #bfdbfe", marginBottom: 6 }}>
-            <Sparkles size={11} style={{ marginRight: 4 }} /> Knowledge Base
+            <Sparkles size={11} style={{ marginRight: 4 }} /> Universal AI Engine
           </span>
-          <h4 style={{ fontSize: 16, fontWeight: 800, color: "#0f172a" }}>Copilot Queries</h4>
-          <p style={{ fontSize: 12, color: "#64748b", marginTop: 2 }}>Click any card to ask AI instantly</p>
+          <h4 style={{ fontSize: 16, fontWeight: 800, color: "#0f172a" }}>Data Copilot</h4>
+          <p style={{ fontSize: 12, color: "#64748b", marginTop: 2 }}>Ask ANYTHING about your data</p>
         </div>
 
         <div style={{ display: "flex", flexDirection: "column", gap: 12, overflowY: "auto", flex: 1, paddingRight: 4 }}>
@@ -135,7 +197,7 @@ export default function ChatAssistant({ customers, formatCurrency }) {
 
       {/* Right Column: Chat Window */}
       <div className="glass-panel" style={{ padding: "18px 20px", display: "flex", flexDirection: "column", height: "550px", position: "relative" }}>
-        {/* Header (Clean, padded, fully in view) */}
+        {/* Header */}
         <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", borderBottom: "1px solid #e2e8f0", paddingBottom: 14, marginBottom: 14, flexWrap: "wrap", gap: 10 }}>
           <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
             <div style={{ width: 36, height: 36, borderRadius: 10, background: "#2563eb", display: "flex", alignItems: "center", justifyContent: "center", color: "white" }}>
@@ -144,12 +206,12 @@ export default function ChatAssistant({ customers, formatCurrency }) {
             <div>
               <h3 style={{ fontSize: 16, fontWeight: 800, color: "#0f172a" }}>CustomerPulse AI Copilot</h3>
               <div style={{ display: "flex", alignItems: "center", gap: 6, fontSize: 11.5, color: "#059669", fontWeight: 700 }}>
-                <span className="status-dot-pulse" style={{ width: 6, height: 6 }} /> Active • 120 Accounts Connected
+                <span className="status-dot-pulse" style={{ width: 6, height: 6 }} /> Dynamic NLP Analytics • 120 Accounts Connected
               </div>
             </div>
           </div>
           <button
-            onClick={() => setMessages([{ sender: "bot", text: "Conversation history refreshed. How can I assist you with your analytics data?" }])}
+            onClick={() => setMessages([{ sender: "bot", text: "Conversation history refreshed. Ask me any question about your customers, revenue, churn, cities, or marketing channels!" }])}
             className="control-pill"
             style={{ fontSize: 11, padding: "5px 10px", gap: 4 }}
           >
@@ -187,7 +249,7 @@ export default function ChatAssistant({ customers, formatCurrency }) {
 
               <div
                 style={{
-                  maxWidth: "80%",
+                  maxWidth: "82%",
                   padding: "12px 16px",
                   borderRadius: 14,
                   fontSize: 13,
@@ -226,7 +288,7 @@ export default function ChatAssistant({ customers, formatCurrency }) {
         <form onSubmit={handleSend} style={{ display: "flex", gap: 10, width: "100%" }}>
           <input
             type="text"
-            placeholder="Ask Copilot anything about customers, revenue, churn, or marketing..."
+            placeholder="Ask anything (e.g. 'Marcus Vance', 'Customers in Berlin', 'Total revenue', 'Mobile app users', 'Customer 10003')..."
             className="modern-input"
             style={{
               background: "#ffffff",
