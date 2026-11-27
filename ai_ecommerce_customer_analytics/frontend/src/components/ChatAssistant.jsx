@@ -1,80 +1,211 @@
-import React, { useState } from "react";
-import { MessageSquare, Send, Sparkles, Bot, User, CheckCircle2 } from "lucide-react";
+import React, { useState, useRef, useEffect } from "react";
+import { Bot, User, Send, Sparkles, HelpCircle, ArrowUpRight } from "lucide-react";
 
 export default function ChatAssistant({ customers, formatCurrency }) {
   const [inputQuery, setInputQuery] = useState("");
+  const messagesEndRef = useRef(null);
+
   const [messages, setMessages] = useState([
     {
       sender: "bot",
-      text: "👋 Hello! I am your AI E-Commerce Analytics Copilot. You can ask me natural language queries like:\n• 'Show me our top 3 VIP spenders'\n• 'What is our churn risk in Bengaluru?'\n• 'Which acquisition channel has best ROI?'",
+      text: "Hello! I am your AI E-Commerce Analytics Copilot. Ask me any operational or financial question about your customer data, churn risks, or marketing ROI.",
     },
   ]);
 
-  const handleSend = (e) => {
-    e.preventDefault();
-    if (!inputQuery.trim()) return;
+  const quickPrompts = [
+    "Show me our top 3 VIP spenders",
+    "What is our churn risk in Bengaluru?",
+    "Which acquisition channel has best ROI?",
+    "How many accounts are in critical danger?",
+  ];
 
-    const userText = inputQuery.trim();
+  const scrollToBottom = () => {
+    messagesEndRef.current?.scrollIntoView({ behavior: "smooth" });
+  };
+
+  useEffect(() => {
+    scrollToBottom();
+  }, [messages]);
+
+  const processQuery = (queryText) => {
+    if (!queryText.trim()) return;
+
+    const userText = queryText.trim();
     const newMessages = [...messages, { sender: "user", text: userText }];
+    setMessages(newMessages);
     setInputQuery("");
 
-    // Simulate intelligent NLP processing
     setTimeout(() => {
       let botReply = "";
       const lower = userText.toLowerCase();
 
       if (lower.includes("vip") || lower.includes("top") || lower.includes("spenders")) {
         const top3 = [...customers].sort((a, b) => b.total_spend - a.total_spend).slice(0, 3);
-        botReply = `🏆 Top 3 VIP Spenders in our database:\n` +
-          top3.map((c, i) => `${i + 1}. ${c.name} (${c.city}) - Spend: ${formatCurrency(c.total_spend)} | Orders: ${c.orders} | Risk: ${c.churn_probability}%`).join("\n");
+        botReply = `🏆 Top 3 VIP Spenders in our database:\n\n` +
+          top3.map((c, i) => `${i + 1}. ${c.name} (${c.city})\n   • Lifetime Spend: ${formatCurrency(c.total_spend)}\n   • Completed Orders: ${c.orders}\n   • Churn Risk: ${c.churn_probability}% (${c.risk_level})`).join("\n\n");
       } else if (lower.includes("bengaluru") || lower.includes("bangalore") || lower.includes("city")) {
         const cityCusts = customers.filter((c) => c.city.toLowerCase() === "bengaluru");
         const highRisk = cityCusts.filter((c) => c.churn_probability >= 50);
-        botReply = `📍 Bengaluru Customer Intelligence:\n• Total Tracked: ${cityCusts.length} accounts\n• High Churn Risk: ${highRisk.length} (${((highRisk.length / (cityCusts.length || 1)) * 100).toFixed(0)}%)\n• Primary Channel: Google Ads & Direct Brand`;
+        botReply = `📍 Bengaluru Regional Analytics:\n\n• Total Tracked Profiles: ${cityCusts.length} accounts\n• High Churn Risk: ${highRisk.length} (${((highRisk.length / (cityCusts.length || 1)) * 100).toFixed(0)}%)\n• Primary Inflow: Google Ads & Direct Organic\n• Strategic Action: Priority dispatch for 2-day delivery SLA.`;
       } else if (lower.includes("roi") || lower.includes("channel") || lower.includes("acquisition")) {
-        botReply = `📈 Marketing Channel Efficiency:\n• Highest ROI: Email Marketing (950% ROI, $4 CAC)\n• Highest Volume: Organic Search (820% ROI, $8 CAC)\n• Highest Risk: Social Media (Requires aggressive retargeting due to 58% average churn)`;
+        botReply = `📈 Marketing Channel Efficiency Matrix:\n\n• Highest ROI: Email Marketing (950% ROI, $4 CAC)\n• Highest Volume: Organic Search (820% ROI, $8 CAC)\n• Highest Attention Needed: Social Media (Requires aggressive retargeting due to 58% average churn)`;
+      } else if (lower.includes("critical") || lower.includes("danger") || lower.includes("churn")) {
+        const critical = customers.filter((c) => c.churn_probability >= 70);
+        botReply = `🚨 Critical Churn Summary:\n\nCurrently ${critical.length} accounts have a churn probability >70%.\nCombined 12M LTV at risk: ${formatCurrency(critical.reduce((sum, c) => sum + c.predicted_ltv_12m, 0))}.\nRecommended Action: Trigger automated 20% win-back incentive sequences immediately.`;
       } else {
         const highRiskCount = customers.filter((c) => c.churn_probability >= 50).length;
-        botReply = `📊 Executive Overview for "${userText}":\nWe have ${customers.length} total active enterprise profiles. Currently ${highRiskCount} accounts flag with >50% churn probability. Recommend executing our automated 15% win-back incentive sequence.`;
+        botReply = `📊 Executive Briefing for "${userText}":\n\nDatabase contains ${customers.length} enterprise accounts. Currently ${highRiskCount} profiles exceed the 50% churn probability threshold. Explore the 'AI Churn Studio' tab for individual SHAP feature breakdowns.`;
       }
 
-      setMessages([...newMessages, { sender: "bot", text: botReply }]);
-    }, 450);
+      setMessages((prev) => [...prev, { sender: "bot", text: botReply }]);
+    }, 400);
+  };
+
+  const handleSend = (e) => {
+    e.preventDefault();
+    processQuery(inputQuery);
   };
 
   return (
-    <div className="glass-panel" style={{ border: "1px solid rgba(56, 189, 248, 0.3)" }}>
-      <div className="panel-header-v2">
+    <div className="glass-panel" style={{ border: "1px solid #bfdbfe", padding: "26px", borderRadius: 16 }}>
+      {/* Copilot Header */}
+      <div className="panel-header-v2" style={{ borderBottom: "1px solid #e2e8f0", paddingBottom: 16, marginBottom: 18 }}>
         <div className="panel-title-group">
-          <h3>
-            <Bot size={16} color="#38bdf8" style={{ display: "inline", verticalAlign: "middle", marginRight: 6 }} /> Natural Language Data Copilot ("Chat with Your Analytics")
-          </h3>
-          <p>Ask operational questions in plain English and receive instant semantic answers</p>
+          <div style={{ display: "flex", alignItems: "center", gap: 10 }}>
+            <div style={{ width: 36, height: 36, borderRadius: 10, background: "#eff6ff", border: "1px solid #bfdbfe", display: "flex", alignItems: "center", justifyContent: "center" }}>
+              <Bot size={20} color="#2563eb" />
+            </div>
+            <div>
+              <h3 style={{ fontSize: 17, fontWeight: 800, color: "#0f172a" }}>
+                AI Analytics Copilot (Natural Language Query)
+              </h3>
+              <p style={{ fontSize: 12.5, color: "#64748b" }}>
+                Ask business questions in plain English and receive instant data-backed answers
+              </p>
+            </div>
+          </div>
         </div>
-        <span className="hero-status-pill"><Sparkles size={12} /> Semantic Search Active</span>
+        <span className="hero-status-pill" style={{ background: "#ecfdf5", border: "1px solid #a7f3d0" }}>
+          <Sparkles size={13} color="#059669" /> NLP Assistant Ready
+        </span>
       </div>
 
-      {/* Chat Messages Log */}
-      <div style={{ height: "240px", overflowY: "auto", padding: 14, background: "rgba(0, 0, 0, 0.25)", borderRadius: 10, display: "flex", flexDirection: "column", gap: 10 }}>
+      {/* Suggested Quick Prompt Pills */}
+      <div style={{ marginBottom: 18 }}>
+        <span style={{ fontSize: 12, fontWeight: 700, color: "#475569", display: "block", marginBottom: 8 }}>
+          💡 Suggested Inquiries (Click to Ask):
+        </span>
+        <div style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>
+          {quickPrompts.map((prompt, i) => (
+            <button
+              key={i}
+              type="button"
+              className="control-pill"
+              onClick={() => processQuery(prompt)}
+              style={{
+                background: "#f8fafc",
+                borderColor: "#cbd5e1",
+                fontSize: 12,
+                padding: "6px 12px",
+                color: "#1e40af",
+              }}
+            >
+              <span>{prompt}</span>
+              <ArrowUpRight size={12} color="#2563eb" />
+            </button>
+          ))}
+        </div>
+      </div>
+
+      {/* Modern Clean Chat Container */}
+      <div
+        style={{
+          height: "360px",
+          overflowY: "auto",
+          padding: "18px",
+          background: "#f8fafc",
+          border: "1px solid #e2e8f0",
+          borderRadius: 14,
+          display: "flex",
+          flexDirection: "column",
+          gap: 14,
+        }}
+      >
         {messages.map((m, idx) => (
-          <div key={idx} className={`chat-bubble ${m.sender === "user" ? "user" : "assistant"}`} style={{ display: "flex", gap: 8, alignItems: "flex-start" }}>
-            {m.sender === "bot" ? <Bot size={16} color="#38bdf8" style={{ flexShrink: 0, marginTop: 2 }} /> : <User size={16} color="#818cf8" style={{ flexShrink: 0, marginTop: 2 }} />}
-            <pre style={{ whiteSpace: "pre-wrap", fontFamily: "inherit", margin: 0 }}>{m.text}</pre>
+          <div
+            key={idx}
+            style={{
+              display: "flex",
+              justifyContent: m.sender === "user" ? "flex-end" : "flex-start",
+              alignItems: "flex-start",
+              gap: 10,
+            }}
+          >
+            {m.sender === "bot" && (
+              <div style={{ width: 32, height: 32, borderRadius: "50%", background: "#eff6ff", border: "1px solid #bfdbfe", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0 }}>
+                <Bot size={17} color="#2563eb" />
+              </div>
+            )}
+
+            <div
+              style={{
+                maxWidth: "75%",
+                padding: "12px 18px",
+                borderRadius: 14,
+                fontSize: 13,
+                lineHeight: 1.6,
+                boxShadow: "0 1px 3px rgba(0, 0, 0, 0.05)",
+                ...(m.sender === "user"
+                  ? {
+                      background: "linear-gradient(135deg, #1d4ed8 0%, #2563eb 100%)",
+                      color: "#ffffff",
+                      borderBottomRightRadius: 2,
+                    }
+                  : {
+                      background: "#ffffff",
+                      color: "#1e293b",
+                      border: "1px solid #e2e8f0",
+                      borderBottomLeftRadius: 2,
+                    }),
+              }}
+            >
+              <pre style={{ whiteSpace: "pre-wrap", fontFamily: "inherit", margin: 0, fontWeight: 500 }}>
+                {m.text}
+              </pre>
+            </div>
+
+            {m.sender === "user" && (
+              <div style={{ width: 32, height: 32, borderRadius: "50%", background: "#2563eb", display: "flex", alignItems: "center", justifyContent: "center", flexShrink: 0, color: "white" }}>
+                <User size={16} />
+              </div>
+            )}
           </div>
         ))}
+        <div ref={messagesEndRef} />
       </div>
 
-      {/* Input bar */}
-      <form onSubmit={handleSend} style={{ display: "flex", gap: 10, marginTop: 14 }}>
+      {/* Input Form Bar */}
+      <form onSubmit={handleSend} style={{ display: "flex", gap: 10, marginTop: 16 }}>
         <input
           type="text"
-          placeholder="Ask anything (e.g. 'Show me top 3 VIP spenders', 'What is our churn risk in Bengaluru?')..."
+          placeholder="Ask a question about customers, revenue, churn risk, or marketing channels..."
           className="modern-input"
+          style={{
+            background: "#ffffff",
+            padding: "13px 18px",
+            fontSize: 13.5,
+            borderColor: "#cbd5e1",
+          }}
           value={inputQuery}
           onChange={(e) => setInputQuery(e.target.value)}
         />
-        <button type="submit" className="btn-predict">
-          Send <Send size={13} />
+        <button
+          type="submit"
+          className="btn-predict"
+          style={{ padding: "0 24px", height: "46px" }}
+        >
+          <span>Ask Copilot</span>
+          <Send size={14} />
         </button>
       </form>
     </div>
