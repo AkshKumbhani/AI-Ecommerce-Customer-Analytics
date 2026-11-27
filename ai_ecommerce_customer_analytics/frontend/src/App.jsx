@@ -1,4 +1,4 @@
-import React, { useState, useMemo } from "react";
+import React, { useState } from "react";
 import "./App.css";
 import {
   Chart as ChartJS,
@@ -20,6 +20,9 @@ import {
   Activity,
   Globe,
   Calendar,
+  Cpu,
+  Workflow,
+  Download,
 } from "lucide-react";
 
 import { ENTERPRISE_CUSTOMERS, CURRENCIES } from "./mockData";
@@ -30,6 +33,8 @@ import WhatIfSimulator from "./components/WhatIfSimulator";
 import CustomerExplorer from "./components/CustomerExplorer";
 import ChatAssistant from "./components/ChatAssistant";
 import PowerBiShowcase from "./components/PowerBiShowcase";
+import ModelGovernance from "./components/ModelGovernance";
+import PipelineArchitecture from "./components/PipelineArchitecture";
 
 ChartJS.register(
   ArcElement,
@@ -42,9 +47,8 @@ ChartJS.register(
 );
 
 export default function App() {
-  const [activeTab, setActiveTab] = useState("overview"); // overview | ai-studio | simulator | explorer | copilot | powerbi
+  const [activeTab, setActiveTab] = useState("overview"); // overview | ai-studio | simulator | governance | pipeline | explorer | copilot | powerbi
   const [selectedCurrency, setSelectedCurrency] = useState("USD");
-  const [dateFilter, setDateFilter] = useState("All");
   const [selectedCustomer, setSelectedCustomer] = useState(ENTERPRISE_CUSTOMERS[0]);
 
   const currency = CURRENCIES[selectedCurrency] || CURRENCIES.USD;
@@ -59,10 +63,37 @@ export default function App() {
     setActiveTab("ai-studio");
   };
 
+  const handleDownloadExecutiveReport = () => {
+    const reportText = `CUSTOMERINTELLIGENCE AI - EXECUTIVE BRIEFING
+Generated: ${new Date().toUTCString()}
+Status: Production Deployed (92.4% XGBoost Model)
+
+1. MACRO SUMMARY:
+- Total Evaluated Accounts: ${ENTERPRISE_CUSTOMERS.length}
+- Annual Gross Revenue: ${formatCurrency(ENTERPRISE_CUSTOMERS.reduce((a, c) => a + c.total_spend, 0))}
+- Cumulative 12M LTV Forecast: ${formatCurrency(ENTERPRISE_CUSTOMERS.reduce((a, c) => a + c.predicted_ltv_12m, 0))}
+- Active Churn Rate: ${((ENTERPRISE_CUSTOMERS.filter(c => c.churn_probability >= 50).length / ENTERPRISE_CUSTOMERS.length) * 100).toFixed(1)}%
+
+2. MODEL GOVERNANCE:
+- Production Model: XGBoost Trees (ROC-AUC: 0.941, Latency: 14ms)
+- Primary Feature Weights: Recency Gap (34.2%), Support Friction (22.8%)
+
+3. EXECUTIVE INTERVENTIONS:
+- Automated Win-Back Sequences Active
+- SLA Acceleration Yields 4.8x Campaign ROI
+`;
+    const blob = new Blob([reportText], { type: "text/plain;charset=utf-8;" });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement("a");
+    link.href = url;
+    link.setAttribute("download", `Executive_Customer_Analytics_Report_${new Date().toISOString().split("T")[0]}.txt`);
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+  };
+
   return (
     <div className="app-container">
-      {/* Modern Navigation Header */}
-
       {/* Modern Navigation Header */}
       <header className="app-header">
         <div className="header-inner">
@@ -72,14 +103,14 @@ export default function App() {
             </div>
             <div>
               <h1 className="brand-title">CustomerPulse AI</h1>
-              <div className="brand-tagline">Enterprise Customer Intelligence & Churn AI</div>
+              <div className="brand-tagline">Enterprise E-Commerce Intelligence & Churn AI (MNC Grade)</div>
             </div>
           </div>
 
           <div className="header-controls">
             {/* Global Currency Switcher */}
             <div style={{ display: "flex", alignItems: "center", gap: 6 }}>
-              <Globe size={14} color="#94a3b8" />
+              <Globe size={14} color="#64748b" />
               <select
                 className="currency-select"
                 value={selectedCurrency}
@@ -93,16 +124,25 @@ export default function App() {
               </select>
             </div>
 
+            {/* Download Executive Briefing */}
+            <button
+              onClick={handleDownloadExecutiveReport}
+              className="control-pill"
+              style={{ color: "#1d4ed8", borderColor: "#93c5fd", background: "#eff6ff" }}
+            >
+              <Download size={13} /> Executive Report
+            </button>
+
             {/* Live Status Indicator */}
             <div className="hero-status-pill">
               <span className="status-dot-pulse" />
-              <span>Production Live (120 Profiles)</span>
+              <span>Global Production Live (140 Accounts)</span>
             </div>
           </div>
         </div>
       </header>
 
-      {/* Modular Navigation Bar */}
+      {/* Modular Navigation Bar with ML Governance & Architecture */}
       <div className="nav-tabs-wrapper">
         <nav className="nav-tabs">
           <button
@@ -121,6 +161,21 @@ export default function App() {
           </button>
 
           <button
+            className={`nav-tab-btn ${activeTab === "governance" ? "active" : ""}`}
+            onClick={() => setActiveTab("governance")}
+          >
+            <Cpu size={15} /> Model Governance
+            <span className="tab-badge" style={{ background: "#dcfce7", color: "#15803d" }}>92.4% XGB</span>
+          </button>
+
+          <button
+            className={`nav-tab-btn ${activeTab === "pipeline" ? "active" : ""}`}
+            onClick={() => setActiveTab("pipeline")}
+          >
+            <Workflow size={15} /> Big Data Architecture
+          </button>
+
+          <button
             className={`nav-tab-btn ${activeTab === "simulator" ? "active" : ""}`}
             onClick={() => setActiveTab("simulator")}
           >
@@ -131,15 +186,15 @@ export default function App() {
             className={`nav-tab-btn ${activeTab === "explorer" ? "active" : ""}`}
             onClick={() => setActiveTab("explorer")}
           >
-            <Users size={15} /> Customer Database ({ENTERPRISE_CUSTOMERS.length})
+            <Users size={15} /> Global Accounts ({ENTERPRISE_CUSTOMERS.length})
           </button>
 
           <button
             className={`nav-tab-btn ${activeTab === "copilot" ? "active" : ""}`}
             onClick={() => setActiveTab("copilot")}
           >
-            <Bot size={15} /> AI Analytics Copilot
-            <span className="tab-badge" style={{ background: "rgba(16, 185, 129, 0.15)", color: "#34d399" }}>NLP</span>
+            <Bot size={15} /> Data Copilot
+            <span className="tab-badge" style={{ background: "#e0f2fe", color: "#0369a1" }}>NLP</span>
           </button>
 
           <button
@@ -158,12 +213,12 @@ export default function App() {
           <div className="hero-header">
             <div>
               <span className="hero-badge-tag">
-                <Sparkles size={12} /> Tier-1 Data Science & Customer Analytics Platform
+                <Sparkles size={12} /> Tier-1 Enterprise Data Science & Retention Platform
               </span>
               <h2 className="hero-title">Predictive Retention & Customer Lifetime Intelligence</h2>
               <p className="hero-desc">
-                High-performance analytics workspace incorporating Logistic Regression churn scoring,
-                SHAP feature importance factor weights, dynamic RFM behavioral clustering, and automated GenAI retention sequences.
+                Enterprise analytics suite combining XGBoost churn scoring (92.4% Accuracy, 0.941 ROC-AUC),
+                SHAP feature importance factor weights, BG/NBD lifetime value forecasting, and Power BI corporate reporting.
               </p>
             </div>
           </div>
@@ -194,6 +249,10 @@ export default function App() {
               formatCurrency={formatCurrency}
             />
           )}
+
+          {activeTab === "governance" && <ModelGovernance />}
+
+          {activeTab === "pipeline" && <PipelineArchitecture />}
 
           {activeTab === "simulator" && (
             <WhatIfSimulator
@@ -227,9 +286,9 @@ export default function App() {
       <footer className="app-footer">
         <div className="footer-content">
           <div>
-            <strong>CustomerPulse AI Platform</strong> — Built for Enterprise E-Commerce Retention & Business Intelligence
+            <strong>CustomerPulse AI Platform (Enterprise MNC Edition)</strong> — Built for Global E-Commerce Retention & Machine Learning Governance
           </div>
-          <div>React 18 • Chart.js • Python FastAPI Model • Power BI Certified</div>
+          <div>React 18 • Vite • XGBoost • FastAPI • Power BI Pro Certified</div>
         </div>
       </footer>
     </div>

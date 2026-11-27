@@ -726,6 +726,8 @@ input[type="range"] {
   .ai-studio-container { grid-template-columns: 1fr; }
   .copilot-layout { grid-template-columns: 1fr; }
   .copilot-sidebar { height: auto; max-height: 280px; }
+  .model-detail-grid { grid-template-columns: 1fr !important; }
+  .pipeline-stage-card { grid-template-columns: 1fr !important; gap: 8px !important; }
 }
 
 @media (max-width: 768px) {
