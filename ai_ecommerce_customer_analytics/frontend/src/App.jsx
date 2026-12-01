@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useState, useEffect, useMemo } from "react";
 import "./App.css";
 import {
   Chart as ChartJS,
@@ -8,6 +8,9 @@ import {
   CategoryScale,
   LinearScale,
   BarElement,
+  PointElement,
+  LineElement,
+  Filler,
   Title,
 } from "chart.js";
 import {
@@ -16,16 +19,16 @@ import {
   Bot,
   Users,
   Sliders,
-  DollarSign,
   Activity,
   Globe,
-  Calendar,
   Cpu,
   Workflow,
   Download,
+  Server,
 } from "lucide-react";
 
-import { ENTERPRISE_CUSTOMERS, CURRENCIES } from "./mockData";
+import { ENTERPRISE_CUSTOMERS, CURRENCIES, BUNDLE_METADATA, ML_BENCHMARK_MODELS } from "./mockData";
+import { checkBackendHealth } from "./services/analyticsService";
 import KpiCards from "./components/KpiCards";
 import OverviewDashboard from "./components/OverviewDashboard";
 import AIStudio from "./components/AIStudio";
@@ -43,18 +46,37 @@ ChartJS.register(
   CategoryScale,
   LinearScale,
   BarElement,
+  PointElement,
+  LineElement,
+  Filler,
   Title
 );
 
 export default function App() {
-  const [activeTab, setActiveTab] = useState("overview"); // overview | ai-studio | simulator | governance | pipeline | explorer | copilot | powerbi
-  const [selectedCurrency, setSelectedCurrency] = useState("USD");
+  const [activeTab, setActiveTab] = useState("overview");
+  const [selectedCurrency, setSelectedCurrency] = useState("INR");
+  const [selectedRegion, setSelectedRegion] = useState("All");
   const [selectedCustomer, setSelectedCustomer] = useState(ENTERPRISE_CUSTOMERS[0]);
+  const [apiStatus, setApiStatus] = useState({
+    connected: false,
+    mode: "artifact",
+    detail: `Python ML Artifact (${ENTERPRISE_CUSTOMERS.length.toLocaleString()} Rows)`,
+  });
 
-  const currency = CURRENCIES[selectedCurrency] || CURRENCIES.USD;
+  useEffect(() => {
+    checkBackendHealth().then((res) => setApiStatus(res));
+  }, []);
+
+  const filteredCustomers = useMemo(() => {
+    if (selectedRegion === "All") return ENTERPRISE_CUSTOMERS;
+    if (selectedRegion === "India") return ENTERPRISE_CUSTOMERS.filter((c) => c.region === "India");
+    return ENTERPRISE_CUSTOMERS.filter((c) => c.region !== "India");
+  }, [selectedRegion]);
+
+  const currency = CURRENCIES[selectedCurrency] || CURRENCIES.INR;
 
   const formatCurrency = (val) => {
-    const converted = Math.round(val * currency.rate);
+    const converted = Math.round(Number(val || 0) * currency.rate);
     return `${currency.symbol}${converted.toLocaleString()}`;
   };
 
@@ -63,30 +85,33 @@ export default function App() {
     setActiveTab("ai-studio");
   };
 
+  const championModel =
+    ML_BENCHMARK_MODELS.find((m) => m.status === "Production Champion") || ML_BENCHMARK_MODELS[0];
+
   const handleDownloadExecutiveReport = () => {
-    const reportText = `CUSTOMERINTELLIGENCE AI - EXECUTIVE BRIEFING
+    const totalRev = filteredCustomers.reduce((a, c) => a + c.total_spend, 0);
+    const totalLtv = filteredCustomers.reduce((a, c) => a + c.predicted_ltv_12m, 0);
+    const highRiskCount = filteredCustomers.filter((c) => c.churn_probability >= 50).length;
+
+    const reportText = `CUSTOMERPULSE AI - EXECUTIVE ANALYTICS BRIEFING
 Generated: ${new Date().toUTCString()}
-Status: Production Deployed (92.4% XGBoost Model)
+Market Scope: ${selectedRegion} (${filteredCustomers.length.toLocaleString()} Customer Profiles)
+ML Champion: ${championModel.name} (ROC-AUC: ${championModel.rocAuc}, 5-Fold CV: ${championModel.cvRocMean} +/- ${championModel.cvRocStd})
 
-1. MACRO SUMMARY:
-- Total Evaluated Accounts: ${ENTERPRISE_CUSTOMERS.length}
-- Annual Gross Revenue: ${formatCurrency(ENTERPRISE_CUSTOMERS.reduce((a, c) => a + c.total_spend, 0))}
-- Cumulative 12M LTV Forecast: ${formatCurrency(ENTERPRISE_CUSTOMERS.reduce((a, c) => a + c.predicted_ltv_12m, 0))}
-- Active Churn Rate: ${((ENTERPRISE_CUSTOMERS.filter(c => c.churn_probability >= 50).length / ENTERPRISE_CUSTOMERS.length) * 100).toFixed(1)}%
+1. PORTFOLIO METRICS (${currency.label}):
+- Evaluated Customer Accounts: ${filteredCustomers.length.toLocaleString()}
+- Historical Gross Revenue: ${formatCurrency(totalRev)}
+- Projected 12M LTV Portfolio: ${formatCurrency(totalLtv)}
+- High Churn Risk (>=50%): ${highRiskCount} (${((highRiskCount / Math.max(1, filteredCustomers.length)) * 100).toFixed(1)}%)
 
-2. MODEL GOVERNANCE:
-- Production Model: XGBoost Trees (ROC-AUC: 0.941, Latency: 14ms)
-- Primary Feature Weights: Recency Gap (34.2%), Support Friction (22.8%)
-
-3. EXECUTIVE INTERVENTIONS:
-- Automated Win-Back Sequences Active
-- SLA Acceleration Yields 4.8x Campaign ROI
+2. MODEL BENCHMARKING (80/20 Stratified Holdout):
+${ML_BENCHMARK_MODELS.map((m) => `- ${m.name}: ROC-AUC ${m.rocAuc} | F1 ${m.f1Score} | Accuracy ${m.accuracy}%`).join("\n")}
 `;
     const blob = new Blob([reportText], { type: "text/plain;charset=utf-8;" });
     const url = URL.createObjectURL(blob);
     const link = document.createElement("a");
     link.href = url;
-    link.setAttribute("download", `Executive_Customer_Analytics_Report_${new Date().toISOString().split("T")[0]}.txt`);
+    link.setAttribute("download", `CustomerPulse_Executive_Brief_${new Date().toISOString().split("T")[0]}.txt`);
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
@@ -94,7 +119,6 @@ Status: Production Deployed (92.4% XGBoost Model)
 
   return (
     <div className="app-container">
-      {/* Modern Navigation Header */}
       <header className="app-header">
         <div className="header-inner">
           <div className="brand-section">
@@ -103,18 +127,36 @@ Status: Production Deployed (92.4% XGBoost Model)
             </div>
             <div>
               <h1 className="brand-title">CustomerPulse AI</h1>
-              <div className="brand-tagline">Enterprise E-Commerce Intelligence & Churn AI (MNC Grade)</div>
+              <div className="brand-tagline">
+                End-to-End Customer Churn ML, Unit-Economics & Cohort Intelligence
+              </div>
             </div>
           </div>
 
           <div className="header-controls">
-            {/* Global Currency Switcher */}
+            {/* Market Scope Filter (Preserves India + Global Data) */}
+            <div style={{ display: "flex", alignItems: "center", gap: 6 }}>
+              <Users size={14} color="#64748b" />
+              <select
+                className="currency-select"
+                value={selectedRegion}
+                onChange={(e) => setSelectedRegion(e.target.value)}
+                aria-label="Market Scope"
+              >
+                <option value="All">All Markets ({BUNDLE_METADATA.dataset_rows.toLocaleString()})</option>
+                <option value="India">India Hubs ({BUNDLE_METADATA.india_rows.toLocaleString()})</option>
+                <option value="Global">Global Hubs ({BUNDLE_METADATA.global_rows.toLocaleString()})</option>
+              </select>
+            </div>
+
+            {/* Currency Switcher */}
             <div style={{ display: "flex", alignItems: "center", gap: 6 }}>
               <Globe size={14} color="#64748b" />
               <select
                 className="currency-select"
                 value={selectedCurrency}
                 onChange={(e) => setSelectedCurrency(e.target.value)}
+                aria-label="Currency"
               >
                 {Object.keys(CURRENCIES).map((curr) => (
                   <option key={curr} value={curr}>
@@ -124,25 +166,23 @@ Status: Production Deployed (92.4% XGBoost Model)
               </select>
             </div>
 
-            {/* Download Executive Briefing */}
             <button
               onClick={handleDownloadExecutiveReport}
               className="control-pill"
               style={{ color: "#1d4ed8", borderColor: "#93c5fd", background: "#eff6ff" }}
             >
-              <Download size={13} /> Executive Report
+              <Download size={13} /> Briefing
             </button>
 
-            {/* Live Status Indicator */}
-            <div className="hero-status-pill">
+            <div className="hero-status-pill" title={apiStatus.detail}>
               <span className="status-dot-pulse" />
-              <span>Global Production Live (140 Accounts)</span>
+              <Server size={12} />
+              <span>{apiStatus.connected ? "FastAPI Live" : `${filteredCustomers.length.toLocaleString()} ML Records`}</span>
             </div>
           </div>
         </div>
       </header>
 
-      {/* Modular Navigation Bar with ML Governance & Architecture */}
       <div className="nav-tabs-wrapper">
         <nav className="nav-tabs">
           <button
@@ -156,94 +196,84 @@ Status: Production Deployed (92.4% XGBoost Model)
             className={`nav-tab-btn ${activeTab === "ai-studio" ? "active" : ""}`}
             onClick={() => setActiveTab("ai-studio")}
           >
-            <Sparkles size={15} /> AI Churn Studio (XAI)
-            <span className="tab-badge">SHAP</span>
+            <Sparkles size={15} /> Live Churn Studio
+            <span className="tab-badge">XAI</span>
           </button>
 
           <button
             className={`nav-tab-btn ${activeTab === "governance" ? "active" : ""}`}
             onClick={() => setActiveTab("governance")}
           >
-            <Cpu size={15} /> Model Governance
-            <span className="tab-badge" style={{ background: "#dcfce7", color: "#15803d" }}>92.4% XGB</span>
-          </button>
-
-          <button
-            className={`nav-tab-btn ${activeTab === "pipeline" ? "active" : ""}`}
-            onClick={() => setActiveTab("pipeline")}
-          >
-            <Workflow size={15} /> Big Data Architecture
+            <Cpu size={15} /> ML Benchmarking
+            <span className="tab-badge" style={{ background: "#dcfce7", color: "#15803d" }}>
+              {championModel.rocAuc} AUC
+            </span>
           </button>
 
           <button
             className={`nav-tab-btn ${activeTab === "simulator" ? "active" : ""}`}
             onClick={() => setActiveTab("simulator")}
           >
-            <Sliders size={15} /> "What-If" Revenue Simulator
+            <Sliders size={15} /> ROI & Profit Simulator
           </button>
 
           <button
             className={`nav-tab-btn ${activeTab === "explorer" ? "active" : ""}`}
             onClick={() => setActiveTab("explorer")}
           >
-            <Users size={15} /> Global Accounts ({ENTERPRISE_CUSTOMERS.length})
+            <Users size={15} /> Customer Explorer ({filteredCustomers.length.toLocaleString()})
           </button>
 
           <button
             className={`nav-tab-btn ${activeTab === "copilot" ? "active" : ""}`}
             onClick={() => setActiveTab("copilot")}
           >
-            <Bot size={15} /> Data Copilot
-            <span className="tab-badge" style={{ background: "#e0f2fe", color: "#0369a1" }}>NLP</span>
+            <Bot size={15} /> SQL & Data Copilot
+            <span className="tab-badge" style={{ background: "#e0f2fe", color: "#0369a1" }}>SQL</span>
+          </button>
+
+          <button
+            className={`nav-tab-btn ${activeTab === "pipeline" ? "active" : ""}`}
+            onClick={() => setActiveTab("pipeline")}
+          >
+            <Workflow size={15} /> ETL & Data Quality
           </button>
 
           <button
             className={`nav-tab-btn ${activeTab === "powerbi" ? "active" : ""}`}
             onClick={() => setActiveTab("powerbi")}
           >
-            <BarChart3 size={15} /> Power BI Executive Report
+            <BarChart3 size={15} /> Power BI Report
           </button>
         </nav>
       </div>
 
-      {/* Main Content Workspace */}
       <main className="main-wrapper">
-        {/* Executive Hero Banner */}
         <section className="hero-banner">
           <div className="hero-header">
             <div>
               <span className="hero-badge-tag">
-                <Sparkles size={12} /> Tier-1 Enterprise Data Science & Retention Platform
+                <Sparkles size={12} /> Verified Python Scikit-Learn Pipeline • 5-Fold Stratified CV
               </span>
               <h2 className="hero-title">Predictive Retention & Customer Lifetime Intelligence</h2>
               <p className="hero-desc">
-                Enterprise analytics suite combining XGBoost churn scoring (92.4% Accuracy, 0.941 ROC-AUC),
-                SHAP feature importance factor weights, BG/NBD lifetime value forecasting, and Power BI corporate reporting.
+                Real-time analytics across {filteredCustomers.length.toLocaleString()} unified accounts (India & Global Hubs) powered by{" "}
+                <strong>{championModel.name}</strong> (Holdout ROC-AUC {championModel.rocAuc}), local log-odds attribution, PSI drift checks, and unit-economics ROI optimization.
               </p>
             </div>
           </div>
+
+          <KpiCards customers={filteredCustomers} currency={currency} formatCurrency={formatCurrency} />
         </section>
 
-        {/* Global KPI Cards (always visible on top) */}
-        <KpiCards
-          customers={ENTERPRISE_CUSTOMERS}
-          currency={currency}
-          formatCurrency={formatCurrency}
-        />
-
-        {/* Active Tab Component View */}
-        <div style={{ marginTop: 24 }}>
+        <div style={{ marginTop: 20 }}>
           {activeTab === "overview" && (
-            <OverviewDashboard
-              customers={ENTERPRISE_CUSTOMERS}
-              currency={currency}
-              formatCurrency={formatCurrency}
-            />
+            <OverviewDashboard customers={filteredCustomers} currency={currency} formatCurrency={formatCurrency} />
           )}
 
           {activeTab === "ai-studio" && (
             <AIStudio
-              customers={ENTERPRISE_CUSTOMERS}
+              customers={filteredCustomers}
               selectedCustomer={selectedCustomer}
               onSelectCustomer={setSelectedCustomer}
               formatCurrency={formatCurrency}
@@ -252,43 +282,38 @@ Status: Production Deployed (92.4% XGBoost Model)
 
           {activeTab === "governance" && <ModelGovernance />}
 
-          {activeTab === "pipeline" && <PipelineArchitecture />}
+          {activeTab === "pipeline" && <PipelineArchitecture apiStatus={apiStatus} />}
 
           {activeTab === "simulator" && (
-            <WhatIfSimulator
-              customers={ENTERPRISE_CUSTOMERS}
-              formatCurrency={formatCurrency}
-            />
+            <WhatIfSimulator customers={filteredCustomers} formatCurrency={formatCurrency} />
           )}
 
           {activeTab === "explorer" && (
             <CustomerExplorer
-              customers={ENTERPRISE_CUSTOMERS}
+              customers={filteredCustomers}
               formatCurrency={formatCurrency}
               onSelectForAi={handleSelectForAi}
             />
           )}
 
           {activeTab === "copilot" && (
-            <ChatAssistant
-              customers={ENTERPRISE_CUSTOMERS}
-              formatCurrency={formatCurrency}
-            />
+            <ChatAssistant customers={filteredCustomers} formatCurrency={formatCurrency} />
           )}
 
           {activeTab === "powerbi" && (
-            <PowerBiShowcase formatCurrency={formatCurrency} />
+            <PowerBiShowcase customers={filteredCustomers} formatCurrency={formatCurrency} />
           )}
         </div>
       </main>
 
-      {/* Corporate Modern Footer */}
       <footer className="app-footer">
         <div className="footer-content">
           <div>
-            <strong>CustomerPulse AI Platform (Enterprise MNC Edition)</strong> — Built for Global E-Commerce Retention & Machine Learning Governance
+            <strong>CustomerPulse AI</strong> — Unified Customer Analytics & ML Churn Platform ({BUNDLE_METADATA.dataset_rows.toLocaleString()} Profiles)
           </div>
-          <div>React 18 • Vite • XGBoost • FastAPI • Power BI Pro Certified</div>
+          <div>
+            React 18 • Chart.js • FastAPI • Scikit-Learn (ROC-AUC {championModel.rocAuc}) • Power BI
+          </div>
         </div>
       </footer>
     </div>

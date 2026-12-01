@@ -1,10 +1,29 @@
-from fastapi import FastAPI, HTTPException
-import pandas as pd
-from ai_model import predict_customer
-from fastapi.middleware.cors import CORSMiddleware
 from pathlib import Path
+from typing import Optional
+import json
+import pandas as pd
+from fastapi import FastAPI, HTTPException, Query
+from fastapi.middleware.cors import CORSMiddleware
 
-app = FastAPI(title="AI E-Commerce Customer Analytics API")
+from schemas import PredictCustomerRequest, WhatIfSimulationRequest, CopilotQueryRequest
+from ai_model import (
+    MODEL_EVAL,
+    load_customers_df,
+    predict_customer,
+    run_whatif_simulation,
+    execute_copilot_query,
+)
+from etl_pipeline import OUT_DIR
+
+FRONTEND_BUNDLE_PATH = (
+    Path(__file__).resolve().parents[1] / "frontend" / "src" / "data" / "analytics_bundle.json"
+)
+
+app = FastAPI(
+    title="CustomerPulse AI - E-Commerce Analytics & Churn Inference API",
+    description="Production ML inference, cohort analytics, drift monitoring, and simulation microservice.",
+    version="2.0.0",
+)
 
 app.add_middleware(
     CORSMiddleware,
@@ -14,111 +33,133 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-DATA_PATH = Path(__file__).resolve().parents[1] / "outputs" / "customer_data.csv"
-
 
 @app.get("/")
-def home():
+@app.get("/health")
+def health_check():
+    df = load_customers_df("All")
     return {
-        "message": "AI E-Commerce Customer Analytics API is running"
+        "status": "healthy",
+        "service": "CustomerPulse AI FastAPI Engine",
+        "version": "2.0.0",
+        "champion_model": MODEL_EVAL["champion_key"],
+        "indexed_customers": int(len(df)),
+        "test_roc_auc": next(
+            m["rocAuc"] for m in MODEL_EVAL["models"] if m["key"] == MODEL_EVAL["champion_key"]
+        ),
     }
 
 
+@app.get("/api/v1/bootstrap")
+def get_bootstrap_bundle():
+    """Returns full synchronized analytics snapshot from Python artifacts."""
+    if FRONTEND_BUNDLE_PATH.exists():
+        with open(FRONTEND_BUNDLE_PATH, "r", encoding="utf-8") as f:
+            return json.load(f)
+    raise HTTPException(status_code=404, detail="Analytics bundle not generated yet.")
+
+
 @app.get("/customers")
-def get_customers():
-    df = pd.read_csv(DATA_PATH)
-    return df.to_dict(orient="records")
+@app.get("/api/v1/customers")
+def get_customers(
+    region: str = Query(default="All"),
+    segment: str = Query(default="All"),
+    channel: str = Query(default="All"),
+    search: str = Query(default=""),
+    page: int = Query(default=1, ge=1),
+    limit: int = Query(default=50, ge=1, le=3000),
+):
+    df = load_customers_df(region)
+    if segment != "All":
+        df = df[df["segment"] == segment]
+    if channel != "All":
+        df = df[df["acquisition_channel"] == channel]
+    if search.strip():
+        q = search.strip().lower()
+        df = df[
+            df["name"].str.lower().str.contains(q, na=False)
+            | df["city"].str.lower().str.contains(q, na=False)
+            | df["customer_id"].astype(str).str.contains(q, na=False)
+        ]
+
+    total = len(df)
+    start = (page - 1) * limit
+    page_df = df.iloc[start : start + limit]
+    return {
+        "total": int(total),
+        "page": page,
+        "limit": limit,
+        "records": page_df.to_dict(orient="records"),
+    }
 
 
 @app.get("/summary")
-def get_summary():
-    df = pd.read_csv(DATA_PATH)
-
+@app.get("/api/v1/summary")
+def get_summary(region: str = Query(default="All")):
+    df = load_customers_df(region)
+    cohort_path = OUT_DIR / "cohort_retention.csv"
+    cohorts = pd.read_csv(cohort_path).to_dict(orient="records") if cohort_path.exists() else []
     return {
         "total_customers": int(len(df)),
-        "total_revenue": float(df["total_spend"].sum()),
-        "average_order_value": float(df["avg_order_value"].mean()),
-        "churned_customers": int(df["churned"].sum())
+        "total_revenue": round(float(df["total_spend"].sum()), 2),
+        "average_order_value": round(float(df["avg_order_value"].mean()), 2),
+        "churn_rate_pct": round(float(df["churned"].mean() * 100), 2),
+        "cohort_retention": cohorts,
     }
 
 
 @app.get("/segments")
-def get_segments():
-    df = pd.read_csv(DATA_PATH)
-
-    result = df[
-        [
-            "customer_id",
-            "last_purchase_days",
-            "orders",
-            "total_spend"
-        ]
-    ].copy()
-
-    result["recency"] = result["last_purchase_days"]
-    result["frequency"] = result["orders"]
-    result["monetary"] = result["total_spend"]
-
-    result["segment"] = "Regular"
-
-    result.loc[
-        (result["recency"] <= 30) &
-        (result["frequency"] >= 5) &
-        (result["monetary"] >= 5000),
-        "segment"
-    ] = "VIP"
-
-    result.loc[
-        result["recency"] > 90,
-        "segment"
-    ] = "At Risk"
-
-    result.loc[
-        result["recency"] > 180,
-        "segment"
-    ] = "Churn Risk"
-
-    return result.to_dict(orient="records")
-
-
-@app.post("/predict")
-def predict(data: dict):
-    return predict_customer(data)
-
-
-@app.get("/predict/{customer_id}")
-def predict_by_customer(customer_id: int):
-    df = pd.read_csv(DATA_PATH)
-
-    customer = df[df["customer_id"] == customer_id]
-
-    if customer.empty:
-        raise HTTPException(
-            status_code=404,
-            detail="Customer not found"
+@app.get("/api/v1/segments")
+def get_segments(region: str = Query(default="All")):
+    df = load_customers_df(region)
+    seg = (
+        df.groupby("segment", as_index=False)
+        .agg(
+            customers=("customer_id", "count"),
+            revenue=("total_spend", "sum"),
+            avg_order_value=("avg_order_value", "mean"),
+            churn_rate=("churned", "mean"),
         )
+    )
+    seg["churn_rate"] = (seg["churn_rate"] * 100).round(2)
+    return seg.to_dict(orient="records")
 
-    data = customer.iloc[0].to_dict()
 
-    prediction = predict_customer(data)
-
+@app.get("/api/v1/models/governance")
+def get_model_governance():
+    quality_path = OUT_DIR / "data_quality_report.csv"
+    quality = pd.read_csv(quality_path).to_dict(orient="records") if quality_path.exists() else []
     return {
-        "customer_id": int(customer_id),
-        "churn_probability": prediction["churn_probability"],
-        "risk_level": prediction["risk_level"]
+        **MODEL_EVAL,
+        "quality_checks": quality,
     }
 
 
-@app.get("/customer/{customer_id}")
-def get_customer_by_id(customer_id: int):
-    df = pd.read_csv(DATA_PATH)
+@app.post("/predict")
+@app.post("/api/v1/predict")
+def predict(payload: PredictCustomerRequest):
+    return predict_customer(payload.model_dump())
 
-    customer = df[df["customer_id"] == customer_id]
 
-    if customer.empty:
-        raise HTTPException(
-            status_code=404,
-            detail="Customer not found"
-        )
+@app.get("/predict/{customer_id}")
+@app.get("/api/v1/predict/{customer_id}")
+def predict_by_customer(customer_id: int):
+    df = load_customers_df("All")
+    match = df[df["customer_id"] == customer_id]
+    if match.empty:
+        raise HTTPException(status_code=404, detail="Customer not found")
+    row = match.iloc[0].to_dict()
+    prediction = predict_customer(row)
+    return {"customer_id": int(customer_id), "name": row.get("name"), **prediction}
 
-    return customer.iloc[0].to_dict()
+
+@app.post("/api/v1/simulate")
+def simulate_retention(payload: WhatIfSimulationRequest):
+    df = load_customers_df(payload.region or "All")
+    return run_whatif_simulation(df, payload.discount_pct, payload.support_reduction_hrs)
+
+
+@app.post("/api/v1/copilot/query")
+def query_copilot(payload: CopilotQueryRequest):
+    df = load_customers_df(payload.region or "All")
+    return execute_copilot_query(df, payload.query)

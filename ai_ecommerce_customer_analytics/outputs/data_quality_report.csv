@@ -1,5 +1,8 @@
-metric,value
-rows,2500
-columns,11
-duplicate_rows,0
-missing_cells,0
+check,metric,value,status
+Total Records Processed,row_count,3000,PASS
+Indian Hub Accounts Preserved,india_rows,2500,PASS
+Global Hub Accounts Unified,global_rows,500,PASS
+Duplicate Customer IDs,duplicate_ids,0,PASS
+Missing Cells Across Matrix,null_cells,0,PASS
+Negative Spend / Order Violations,bounds_violations,0,PASS
+Target Churn Class Rate (%),churn_positive_pct,21.07%,INFO

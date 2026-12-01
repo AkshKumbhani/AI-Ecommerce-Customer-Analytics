@@ -1,9 +1,9 @@
 import React from "react";
 import { Doughnut, Bar } from "react-chartjs-2";
 import { CHANNELS, COHORT_RETENTION_DATA } from "../mockData";
-import { BarChart3, PieChart, Layers, Calendar, DollarSign } from "lucide-react";
+import { BarChart3, PieChart, Calendar } from "lucide-react";
 
-export default function OverviewDashboard({ customers, currency, formatCurrency }) {
+export default function OverviewDashboard({ customers, currency }) {
   // RFM Segmentation counts
   const segmentCounts = customers.reduce((acc, c) => {
     acc[c.segment] = (acc[c.segment] || 0) + 1;
@@ -102,6 +102,8 @@ export default function OverviewDashboard({ customers, currency, formatCurrency 
     },
   };
 
+  const peakM1 = Math.max(...COHORT_RETENTION_DATA.map((r) => r.m1));
+
   return (
     <div className="overview-tab-container">
       {/* Visual Analytics Charts Row */}
@@ -114,9 +116,9 @@ export default function OverviewDashboard({ customers, currency, formatCurrency 
                 <PieChart size={16} style={{ display: "inline", verticalAlign: "middle", marginRight: 6, color: "#2563eb" }} /> 
                 Behavioral RFM Segmentation
               </h3>
-              <p>Dynamic clustering based on Recency, Frequency & Monetary Value</p>
+              <p>Quantile RFM clustering across {customers.length.toLocaleString()} accounts</p>
             </div>
-            <span className="tab-badge">ML Clustered</span>
+            <span className="tab-badge">RFM Quantile</span>
           </div>
           <div style={{ height: "300px", padding: "10px 0" }}>
             <Doughnut data={doughnutData} options={{ responsive: true, maintainAspectRatio: false }} />
@@ -133,7 +135,7 @@ export default function OverviewDashboard({ customers, currency, formatCurrency 
               </h3>
               <p>Gross revenue performance across marketing sources ({currency.label})</p>
             </div>
-            <span className="tab-badge" style={{ background: "#e0f2fe", color: "#0369a1" }}>ROI Verified</span>
+            <span className="tab-badge" style={{ background: "#e0f2fe", color: "#0369a1" }}>ETL Verified</span>
           </div>
           <div style={{ height: "300px", position: "relative" }}>
             <Bar data={barData} options={chartOptions} />
@@ -149,9 +151,9 @@ export default function OverviewDashboard({ customers, currency, formatCurrency 
               <Calendar size={16} style={{ display: "inline", verticalAlign: "middle", marginRight: 6, color: "#059669" }} /> 
               Month-over-Month Retention Cohort Matrix
             </h3>
-            <p>Percentage of users retained after initial acquisition signup month</p>
+            <p>Computed in Python ETL (`cohort_retention.csv`) across signup cohorts</p>
           </div>
-          <span className="hero-status-pill"><span className="status-dot-pulse"></span> 91% Peak M1</span>
+          <span className="hero-status-pill"><span className="status-dot-pulse"></span> {peakM1}% Peak M1</span>
         </div>
 
         <div className="data-table-container">

@@ -1,7 +1,8 @@
 kpi,value
-Customers,2500.0
-Revenue,22900555.41
-Average Order Value,1813.64
-Average Orders / Customer,5.03
-Churn Rate,22.28
-High-Risk Customers,500.0
+Total Customers,3000.0
+Annual Gross Revenue,29606682.99
+Projected 12M LTV,49752540.0
+Average Order Value,1885.15
+Observed Churn Rate (%),21.07
+High-Risk Accounts (>=50%),1045.0
+Champion Model ROC-AUC,0.773

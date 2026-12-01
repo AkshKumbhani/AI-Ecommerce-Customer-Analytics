@@ -1,0 +1,53 @@
+name: CustomerPulse CI Pipeline
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  backend-ml-and-api-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install backend dependencies
+        run: |
+          pip install --upgrade pip
+          pip install -r ai_ecommerce_customer_analytics/requirements.txt
+
+      - name: Run ETL & Multi-Model ML Pipeline
+        run: |
+          python ai_ecommerce_customer_analytics/backend/ml_pipeline.py
+
+      - name: Run Backend & ML Quality Gate Tests
+        run: |
+          python -m unittest discover -s ai_ecommerce_customer_analytics/backend/tests -v
+
+  frontend-build-and-lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install frontend dependencies
+        working-directory: ai_ecommerce_customer_analytics/frontend
+        run: npm ci
+
+      - name: Lint frontend
+        working-directory: ai_ecommerce_customer_analytics/frontend
+        run: npm run lint
+
+      - name: Build production bundle
+        working-directory: ai_ecommerce_customer_analytics/frontend
+        run: npm run build

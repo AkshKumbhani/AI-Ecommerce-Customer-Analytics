@@ -1,0 +1,559 @@
+{
+  "champion_key": "logistic_regression",
+  "train_samples": 2400,
+  "test_samples": 600,
+  "total_records": 3000,
+  "models": [
+    {
+      "key": "hist_gb",
+      "name": "HistGradientBoosting",
+      "type": "Histogram Gradient Boosted Trees",
+      "status": "Shadow Challenger",
+      "accuracy": 74.7,
+      "rocAuc": 0.763,
+      "prAuc": 0.535,
+      "cvRocMean": 0.771,
+      "cvRocStd": 0.018,
+      "precision": 42.3,
+      "recall": 56.3,
+      "f1Score": 0.483,
+      "logLoss": 0.538,
+      "brierScore": 0.178,
+      "confusionMatrix": {
+        "tn": 377,
+        "fp": 97,
+        "fn": 55,
+        "tp": 71
+      },
+      "rocCurve": [
+        {
+          "fpr": 0.0,
+          "tpr": 0.0
+        },
+        {
+          "fpr": 0.008,
+          "tpr": 0.063
+        },
+        {
+          "fpr": 0.015,
+          "tpr": 0.19
+        },
+        {
+          "fpr": 0.034,
+          "tpr": 0.27
+        },
+        {
+          "fpr": 0.04,
+          "tpr": 0.357
+        },
+        {
+          "fpr": 0.059,
+          "tpr": 0.397
+        },
+        {
+          "fpr": 0.08,
+          "tpr": 0.444
+        },
+        {
+          "fpr": 0.101,
+          "tpr": 0.476
+        },
+        {
+          "fpr": 0.129,
+          "tpr": 0.508
+        },
+        {
+          "fpr": 0.16,
+          "tpr": 0.548
+        },
+        {
+          "fpr": 0.213,
+          "tpr": 0.571
+        },
+        {
+          "fpr": 0.243,
+          "tpr": 0.627
+        },
+        {
+          "fpr": 0.314,
+          "tpr": 0.659
+        },
+        {
+          "fpr": 0.348,
+          "tpr": 0.683
+        },
+        {
+          "fpr": 0.376,
+          "tpr": 0.714
+        },
+        {
+          "fpr": 0.409,
+          "tpr": 0.77
+        },
+        {
+          "fpr": 0.456,
+          "tpr": 0.802
+        },
+        {
+          "fpr": 0.498,
+          "tpr": 0.833
+        },
+        {
+          "fpr": 0.593,
+          "tpr": 0.865
+        },
+        {
+          "fpr": 0.635,
+          "tpr": 0.889
+        },
+        {
+          "fpr": 0.703,
+          "tpr": 0.929
+        },
+        {
+          "fpr": 0.772,
+          "tpr": 0.96
+        },
+        {
+          "fpr": 0.871,
+          "tpr": 0.976
+        },
+        {
+          "fpr": 1.0,
+          "tpr": 1.0
+        }
+      ],
+      "featureWeights": [
+        {
+          "feature": "last_purchase_days",
+          "weight": 73.3
+        },
+        {
+          "feature": "cart_abandonment_rate",
+          "weight": 20.9
+        },
+        {
+          "feature": "avg_order_value",
+          "weight": 1.9
+        },
+        {
+          "feature": "orders",
+          "weight": 1.1
+        },
+        {
+          "feature": "app_sessions_30d",
+          "weight": 1.1
+        },
+        {
+          "feature": "nps_score",
+          "weight": 0.7
+        },
+        {
+          "feature": "age",
+          "weight": 0.5
+        }
+      ],
+      "testSamples": 600
+    },
+    {
+      "key": "random_forest",
+      "name": "Random Forest Ensemble",
+      "type": "Bagged Decision Trees (200 Estimators)",
+      "status": "Shadow Challenger",
+      "accuracy": 75.3,
+      "rocAuc": 0.766,
+      "prAuc": 0.534,
+      "cvRocMean": 0.774,
+      "cvRocStd": 0.019,
+      "precision": 43.3,
+      "recall": 56.3,
+      "f1Score": 0.49,
+      "logLoss": 0.523,
+      "brierScore": 0.172,
+      "confusionMatrix": {
+        "tn": 381,
+        "fp": 93,
+        "fn": 55,
+        "tp": 71
+      },
+      "rocCurve": [
+        {
+          "fpr": 0.0,
+          "tpr": 0.0
+        },
+        {
+          "fpr": 0.004,
+          "tpr": 0.071
+        },
+        {
+          "fpr": 0.015,
+          "tpr": 0.19
+        },
+        {
+          "fpr": 0.03,
+          "tpr": 0.286
+        },
+        {
+          "fpr": 0.038,
+          "tpr": 0.365
+        },
+        {
+          "fpr": 0.061,
+          "tpr": 0.413
+        },
+        {
+          "fpr": 0.095,
+          "tpr": 0.468
+        },
+        {
+          "fpr": 0.124,
+          "tpr": 0.492
+        },
+        {
+          "fpr": 0.133,
+          "tpr": 0.516
+        },
+        {
+          "fpr": 0.173,
+          "tpr": 0.556
+        },
+        {
+          "fpr": 0.226,
+          "tpr": 0.587
+        },
+        {
+          "fpr": 0.243,
+          "tpr": 0.627
+        },
+        {
+          "fpr": 0.274,
+          "tpr": 0.667
+        },
+        {
+          "fpr": 0.312,
+          "tpr": 0.698
+        },
+        {
+          "fpr": 0.357,
+          "tpr": 0.746
+        },
+        {
+          "fpr": 0.443,
+          "tpr": 0.77
+        },
+        {
+          "fpr": 0.506,
+          "tpr": 0.802
+        },
+        {
+          "fpr": 0.53,
+          "tpr": 0.833
+        },
+        {
+          "fpr": 0.576,
+          "tpr": 0.857
+        },
+        {
+          "fpr": 0.608,
+          "tpr": 0.897
+        },
+        {
+          "fpr": 0.719,
+          "tpr": 0.921
+        },
+        {
+          "fpr": 0.8,
+          "tpr": 0.944
+        },
+        {
+          "fpr": 0.816,
+          "tpr": 0.976
+        },
+        {
+          "fpr": 1.0,
+          "tpr": 1.0
+        }
+      ],
+      "featureWeights": [
+        {
+          "feature": "last_purchase_days",
+          "weight": 45.7
+        },
+        {
+          "feature": "cart_abandonment_rate",
+          "weight": 41.1
+        },
+        {
+          "feature": "app_sessions_30d",
+          "weight": 9.1
+        },
+        {
+          "feature": "avg_order_value",
+          "weight": 2.1
+        },
+        {
+          "feature": "age",
+          "weight": 1.1
+        },
+        {
+          "feature": "device",
+          "weight": 0.8
+        },
+        {
+          "feature": "orders",
+          "weight": 0.0
+        }
+      ],
+      "testSamples": 600
+    },
+    {
+      "key": "logistic_regression",
+      "name": "Logistic Regression",
+      "type": "L2-Regularized Generalized Linear Model",
+      "status": "Production Champion",
+      "accuracy": 74.8,
+      "rocAuc": 0.773,
+      "prAuc": 0.545,
+      "cvRocMean": 0.77,
+      "cvRocStd": 0.021,
+      "precision": 43.3,
+      "recall": 64.3,
+      "f1Score": 0.518,
+      "logLoss": 0.546,
+      "brierScore": 0.181,
+      "confusionMatrix": {
+        "tn": 368,
+        "fp": 106,
+        "fn": 45,
+        "tp": 81
+      },
+      "rocCurve": [
+        {
+          "fpr": 0.0,
+          "tpr": 0.0
+        },
+        {
+          "fpr": 0.008,
+          "tpr": 0.079
+        },
+        {
+          "fpr": 0.021,
+          "tpr": 0.238
+        },
+        {
+          "fpr": 0.034,
+          "tpr": 0.286
+        },
+        {
+          "fpr": 0.044,
+          "tpr": 0.317
+        },
+        {
+          "fpr": 0.055,
+          "tpr": 0.421
+        },
+        {
+          "fpr": 0.084,
+          "tpr": 0.452
+        },
+        {
+          "fpr": 0.114,
+          "tpr": 0.492
+        },
+        {
+          "fpr": 0.124,
+          "tpr": 0.54
+        },
+        {
+          "fpr": 0.148,
+          "tpr": 0.563
+        },
+        {
+          "fpr": 0.156,
+          "tpr": 0.587
+        },
+        {
+          "fpr": 0.175,
+          "tpr": 0.627
+        },
+        {
+          "fpr": 0.262,
+          "tpr": 0.651
+        },
+        {
+          "fpr": 0.308,
+          "tpr": 0.698
+        },
+        {
+          "fpr": 0.359,
+          "tpr": 0.738
+        },
+        {
+          "fpr": 0.376,
+          "tpr": 0.778
+        },
+        {
+          "fpr": 0.441,
+          "tpr": 0.81
+        },
+        {
+          "fpr": 0.468,
+          "tpr": 0.833
+        },
+        {
+          "fpr": 0.582,
+          "tpr": 0.857
+        },
+        {
+          "fpr": 0.703,
+          "tpr": 0.889
+        },
+        {
+          "fpr": 0.743,
+          "tpr": 0.921
+        },
+        {
+          "fpr": 0.821,
+          "tpr": 0.944
+        },
+        {
+          "fpr": 0.884,
+          "tpr": 0.976
+        },
+        {
+          "fpr": 1.0,
+          "tpr": 1.0
+        }
+      ],
+      "featureWeights": [
+        {
+          "feature": "last_purchase_days",
+          "weight": 73.7
+        },
+        {
+          "feature": "orders",
+          "weight": 12.5
+        },
+        {
+          "feature": "cart_abandonment_rate",
+          "weight": 9.9
+        },
+        {
+          "feature": "device",
+          "weight": 1.9
+        },
+        {
+          "feature": "acquisition_channel",
+          "weight": 0.6
+        },
+        {
+          "feature": "nps_score",
+          "weight": 0.5
+        },
+        {
+          "feature": "avg_order_value",
+          "weight": 0.3
+        }
+      ],
+      "testSamples": 600
+    }
+  ],
+  "drift_monitor": [
+    {
+      "feature": "last_purchase_days",
+      "psi": 0.0059,
+      "baseline_mean": 75.13,
+      "recent_mean": 74.44,
+      "status": "Stable"
+    },
+    {
+      "feature": "orders",
+      "psi": 0.0099,
+      "baseline_mean": 5.19,
+      "recent_mean": 5.18,
+      "status": "Stable"
+    },
+    {
+      "feature": "avg_order_value",
+      "psi": 0.0125,
+      "baseline_mean": 1880.78,
+      "recent_mean": 1889.12,
+      "status": "Stable"
+    },
+    {
+      "feature": "support_tickets",
+      "psi": 0.0029,
+      "baseline_mean": 1.19,
+      "recent_mean": 1.14,
+      "status": "Stable"
+    },
+    {
+      "feature": "cart_abandonment_rate",
+      "psi": 0.0169,
+      "baseline_mean": 39.65,
+      "recent_mean": 39.31,
+      "status": "Stable"
+    }
+  ],
+  "scoring_weights": {
+    "intercept": -0.450097,
+    "numeric_features": [
+      "age",
+      "orders",
+      "avg_order_value",
+      "support_tickets",
+      "total_spend",
+      "last_purchase_days",
+      "nps_score",
+      "app_sessions_30d",
+      "cart_abandonment_rate"
+    ],
+    "numeric_means": [
+      41.1725,
+      5.1825,
+      1887.2198,
+      1.1483,
+      9866.1022,
+      75.3012,
+      7.0479,
+      26.3529,
+      39.5363
+    ],
+    "numeric_scales": [
+      13.3579,
+      2.1146,
+      538.2036,
+      1.0773,
+      5236.0821,
+      50.7779,
+      1.554,
+      7.5591,
+      13.2323
+    ],
+    "numeric_coefs": [
+      0.026344,
+      -0.331026,
+      -0.037313,
+      0.028556,
+      -0.023276,
+      0.762645,
+      -0.127733,
+      0.096376,
+      0.312692
+    ],
+    "categorical_coefs": {
+      "device_Desktop": -0.187781,
+      "device_Mobile": 0.011189,
+      "device_Tablet": 0.096625,
+      "acquisition_channel_Email Marketing": -0.153954,
+      "acquisition_channel_Google Ads": 0.04507,
+      "acquisition_channel_Organic Search": 0.151569,
+      "acquisition_channel_Referral Partner": -0.319418,
+      "acquisition_channel_Social Media": 0.196765,
+      "region_APAC": -0.08254,
+      "region_Europe": -0.425776,
+      "region_India": 0.211641,
+      "region_North America": 0.216708
+    }
+  }
+}
