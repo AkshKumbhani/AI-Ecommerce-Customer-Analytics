@@ -71,11 +71,11 @@ export default function AIStudio({ customers, selectedCustomer, onSelectCustomer
       <div className="glass-panel" style={{ padding: "12px 16px", display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: 10 }}>
         <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
           <Cpu size={16} color="#2563eb" />
-          <strong style={{ fontSize: 13.5, color: "#0f172a" }}>Explainable Churn Studio</strong>
-          <span style={{ fontSize: 12, color: "#64748b" }}>• Local Log-Odds Attribution + Live Feature Scoring</span>
+          <strong style={{ fontSize: 13.5, color: "#0f172a" }}>AI Churn Prediction Studio</strong>
+          <span style={{ fontSize: 12, color: "#64748b" }}>• Key Risk Drivers + Live Custom Scorer</span>
         </div>
 
-        <div style={{ display: "flex", gap: 8 }}>
+        <div style={{ display: "flex", gap: 8, flexWrap: "wrap", maxWidth: "100%" }}>
           <button
             onClick={() => setMode("inspect")}
             className="control-pill"
@@ -83,6 +83,7 @@ export default function AIStudio({ customers, selectedCustomer, onSelectCustomer
               background: mode === "inspect" ? "#2563eb" : "#ffffff",
               color: mode === "inspect" ? "#ffffff" : "#334155",
               borderColor: mode === "inspect" ? "#2563eb" : "#cbd5e1",
+              justifyContent: "center",
             }}
           >
             Inspect Account ({customers.length.toLocaleString()})
@@ -97,6 +98,7 @@ export default function AIStudio({ customers, selectedCustomer, onSelectCustomer
               background: mode === "sandbox" ? "#2563eb" : "#ffffff",
               color: mode === "sandbox" ? "#ffffff" : "#334155",
               borderColor: mode === "sandbox" ? "#2563eb" : "#cbd5e1",
+              justifyContent: "center",
             }}
           >
             <Sliders size={12} /> Live What-If Scorer
@@ -290,7 +292,7 @@ export default function AIStudio({ customers, selectedCustomer, onSelectCustomer
                 <div>
                   <span style={{ fontSize: 11.5, color: "#2563eb", fontWeight: 700, textTransform: "uppercase", letterSpacing: "0.05em" }}>
                     {mode === "sandbox"
-                      ? sandboxResult?.source || "Scoring..."
+                      ? "Live Custom Scenario Prediction"
                       : `Profile #${selectedCustomer.id} • ${selectedCustomer.segment}`}
                   </span>
                   <h2 style={{ fontSize: 22, fontWeight: 800, color: "#0f172a", marginTop: 4 }}>
@@ -328,7 +330,7 @@ export default function AIStudio({ customers, selectedCustomer, onSelectCustomer
                 />
               </div>
 
-              <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(130px, 1fr))", gap: 10, marginTop: 16 }}>
+              <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 130px), 1fr))", gap: 10, marginTop: 16 }}>
                 <div style={{ background: "#f8fafc", border: "1px solid #e2e8f0", padding: "10px 12px", borderRadius: 10 }}>
                   <span style={{ fontSize: 11, color: "#64748b", fontWeight: 600 }}>Lifetime Spend</span>
                   <div style={{ fontSize: 17, fontWeight: 800, color: "#0f172a" }}>
@@ -368,7 +370,7 @@ export default function AIStudio({ customers, selectedCustomer, onSelectCustomer
             <div className="xai-breakdown-grid">
               <div className="xai-card">
                 <h4>
-                  <Zap size={15} color="#f59e0b" /> Local Log-Odds Feature Attribution
+                  <Zap size={15} color="#f59e0b" /> Top Risk & Retention Drivers
                 </h4>
                 <div className="factor-list">
                   {activeFactors.map((f, i) => (

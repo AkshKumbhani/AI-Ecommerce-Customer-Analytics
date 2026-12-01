@@ -15,7 +15,6 @@ import {
   Flame,
   Globe,
   Compass,
-  Code2,
 } from "lucide-react";
 
 export default function ChatAssistant({ customers, formatCurrency }) {
@@ -453,13 +452,13 @@ export default function ChatAssistant({ customers, formatCurrency }) {
               </div>
               <div style={{ minWidth: 0 }}>
                 <div style={{ display: "flex", alignItems: "center", gap: 6, flexWrap: "wrap" }}>
-                  <h3 style={{ fontSize: 15, fontWeight: 800, color: "#0f172a", margin: 0 }}>SQL & Analytics Copilot</h3>
+                  <h3 style={{ fontSize: 15, fontWeight: 800, color: "#0f172a", margin: 0 }}>CustomerPulse AI Copilot</h3>
                   <span style={{ fontSize: 10, fontWeight: 700, background: "#dbeafe", color: "#1e40af", padding: "2px 6px", borderRadius: 10 }}>
-                    {customers.length.toLocaleString()} Indexed Rows
+                    {customers.length.toLocaleString()} Accounts
                   </span>
                 </div>
                 <div style={{ display: "flex", alignItems: "center", gap: 6, fontSize: 11, color: "#059669", fontWeight: 700, marginTop: 2 }}>
-                  <span className="status-dot-pulse" style={{ width: 6, height: 6 }} /> Real-Time Aggregation + Equivalent SQL Output
+                  <span className="status-dot-pulse" style={{ width: 6, height: 6 }} /> Live Customer & Revenue Intelligence
                 </div>
               </div>
             </div>
@@ -501,9 +500,9 @@ export default function ChatAssistant({ customers, formatCurrency }) {
                         </h4>
                       </div>
                       <p style={{ fontSize: 12.5, color: "#334155", lineHeight: 1.55, margin: "0 0 12px 0" }}>
-                        Query across all <strong>{customers.length.toLocaleString()} accounts</strong> (India & Global hubs). Every response executes real aggregations and prints the equivalent SQL query.
+                        Ask any question across all <strong>{customers.length.toLocaleString()} India & Global customer accounts</strong> to get instant cohort insights, churn audits, and VIP revenue metrics.
                       </p>
-                      <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(175px, 1fr))", gap: 8 }}>
+                      <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 170px), 1fr))", gap: 8 }}>
                         {quickPills.slice(0, 4).map((p, i) => (
                           <div
                             key={i}
@@ -532,15 +531,8 @@ export default function ChatAssistant({ customers, formatCurrency }) {
                         </button>
                       </div>
 
-                      {m.data.sql && (
-                        <div style={{ background: "#0f172a", color: "#e2e8f0", padding: "7px 10px", borderRadius: 8, fontSize: 11, fontFamily: "monospace", display: "flex", alignItems: "center", gap: 6, overflowX: "auto" }}>
-                          <Code2 size={13} color="#38bdf8" style={{ flexShrink: 0 }} />
-                          <span>{m.data.sql}</span>
-                        </div>
-                      )}
-
                       {m.data.stats && (
-                        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(120px, 1fr))", gap: 8 }}>
+                        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 120px), 1fr))", gap: 8 }}>
                           {m.data.stats.map((s, i) => (
                             <div key={i} style={{ background: s.isDanger ? "#fff1f2" : "#f8fafc", border: `1px solid ${s.isDanger ? "#fecdd3" : "#e2e8f0"}`, borderRadius: 8, padding: "8px 10px" }}>
                               <div style={{ fontSize: 10, color: s.isDanger ? "#be123c" : "#64748b", fontWeight: 700, textTransform: "uppercase" }}>{s.label}</div>

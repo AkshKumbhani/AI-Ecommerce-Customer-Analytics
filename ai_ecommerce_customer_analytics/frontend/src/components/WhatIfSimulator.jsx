@@ -75,9 +75,9 @@ export default function WhatIfSimulator({ customers, formatCurrency }) {
           <span className="hero-status-pill"><Award size={13} /> Elasticity Calibrated</span>
         </div>
 
-        <div className="simulator-grid" style={{ width: "100%", minWidth: 0 }}>
+        <div className="simulator-grid" style={{ width: "100%", minWidth: 0, alignItems: "stretch" }}>
           {/* Sliders */}
-          <div className="simulator-slider-box" style={{ width: "100%", minWidth: 0, boxSizing: "border-box" }}>
+          <div className="simulator-slider-box" style={{ width: "100%", minWidth: 0, boxSizing: "border-box", display: "flex", flexDirection: "column", justifyContent: "center" }}>
             <div className="slider-group">
               <div className="slider-label" style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 6 }}>
                 <span style={{ fontSize: 13, fontWeight: 700, color: "#1e293b" }}>Retention Discount</span>

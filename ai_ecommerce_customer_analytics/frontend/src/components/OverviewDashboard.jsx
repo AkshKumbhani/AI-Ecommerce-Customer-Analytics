@@ -151,7 +151,7 @@ export default function OverviewDashboard({ customers, currency }) {
               <Calendar size={16} style={{ display: "inline", verticalAlign: "middle", marginRight: 6, color: "#059669" }} /> 
               Month-over-Month Retention Cohort Matrix
             </h3>
-            <p>Computed in Python ETL (`cohort_retention.csv`) across signup cohorts</p>
+            <p>6-month retention progression across customer acquisition cohorts</p>
           </div>
           <span className="hero-status-pill"><span className="status-dot-pulse"></span> {peakM1}% Peak M1</span>
         </div>

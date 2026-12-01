@@ -22,9 +22,7 @@ import {
   Activity,
   Globe,
   Cpu,
-  Workflow,
   Download,
-  Server,
 } from "lucide-react";
 
 import { ENTERPRISE_CUSTOMERS, CURRENCIES, BUNDLE_METADATA, ML_BENCHMARK_MODELS } from "./mockData";
@@ -37,7 +35,6 @@ import CustomerExplorer from "./components/CustomerExplorer";
 import ChatAssistant from "./components/ChatAssistant";
 import PowerBiShowcase from "./components/PowerBiShowcase";
 import ModelGovernance from "./components/ModelGovernance";
-import PipelineArchitecture from "./components/PipelineArchitecture";
 
 ChartJS.register(
   ArcElement,
@@ -57,11 +54,7 @@ export default function App() {
   const [selectedCurrency, setSelectedCurrency] = useState("INR");
   const [selectedRegion, setSelectedRegion] = useState("All");
   const [selectedCustomer, setSelectedCustomer] = useState(ENTERPRISE_CUSTOMERS[0]);
-  const [apiStatus, setApiStatus] = useState({
-    connected: false,
-    mode: "artifact",
-    detail: `Python ML Artifact (${ENTERPRISE_CUSTOMERS.length.toLocaleString()} Rows)`,
-  });
+  const [apiStatus, setApiStatus] = useState({ connected: false });
 
   useEffect(() => {
     checkBackendHealth().then((res) => setApiStatus(res));
@@ -96,7 +89,6 @@ export default function App() {
     const reportText = `CUSTOMERPULSE AI - EXECUTIVE ANALYTICS BRIEFING
 Generated: ${new Date().toUTCString()}
 Market Scope: ${selectedRegion} (${filteredCustomers.length.toLocaleString()} Customer Profiles)
-ML Champion: ${championModel.name} (ROC-AUC: ${championModel.rocAuc}, 5-Fold CV: ${championModel.cvRocMean} +/- ${championModel.cvRocStd})
 
 1. PORTFOLIO METRICS (${currency.label}):
 - Evaluated Customer Accounts: ${filteredCustomers.length.toLocaleString()}
@@ -104,7 +96,7 @@ ML Champion: ${championModel.name} (ROC-AUC: ${championModel.rocAuc}, 5-Fold CV:
 - Projected 12M LTV Portfolio: ${formatCurrency(totalLtv)}
 - High Churn Risk (>=50%): ${highRiskCount} (${((highRiskCount / Math.max(1, filteredCustomers.length)) * 100).toFixed(1)}%)
 
-2. MODEL BENCHMARKING (80/20 Stratified Holdout):
+2. ML MODEL PERFORMANCE:
 ${ML_BENCHMARK_MODELS.map((m) => `- ${m.name}: ROC-AUC ${m.rocAuc} | F1 ${m.f1Score} | Accuracy ${m.accuracy}%`).join("\n")}
 `;
     const blob = new Blob([reportText], { type: "text/plain;charset=utf-8;" });
@@ -128,13 +120,12 @@ ${ML_BENCHMARK_MODELS.map((m) => `- ${m.name}: ROC-AUC ${m.rocAuc} | F1 ${m.f1Sc
             <div>
               <h1 className="brand-title">CustomerPulse AI</h1>
               <div className="brand-tagline">
-                End-to-End Customer Churn ML, Unit-Economics & Cohort Intelligence
+                E-Commerce Customer Intelligence & Churn Analytics
               </div>
             </div>
           </div>
 
           <div className="header-controls">
-            {/* Market Scope Filter (Preserves India + Global Data) */}
             <div style={{ display: "flex", alignItems: "center", gap: 6 }}>
               <Users size={14} color="#64748b" />
               <select
@@ -149,7 +140,6 @@ ${ML_BENCHMARK_MODELS.map((m) => `- ${m.name}: ROC-AUC ${m.rocAuc} | F1 ${m.f1Sc
               </select>
             </div>
 
-            {/* Currency Switcher */}
             <div style={{ display: "flex", alignItems: "center", gap: 6 }}>
               <Globe size={14} color="#64748b" />
               <select
@@ -171,13 +161,12 @@ ${ML_BENCHMARK_MODELS.map((m) => `- ${m.name}: ROC-AUC ${m.rocAuc} | F1 ${m.f1Sc
               className="control-pill"
               style={{ color: "#1d4ed8", borderColor: "#93c5fd", background: "#eff6ff" }}
             >
-              <Download size={13} /> Briefing
+              <Download size={13} /> Report
             </button>
 
-            <div className="hero-status-pill" title={apiStatus.detail}>
+            <div className="hero-status-pill">
               <span className="status-dot-pulse" />
-              <Server size={12} />
-              <span>{apiStatus.connected ? "FastAPI Live" : `${filteredCustomers.length.toLocaleString()} ML Records`}</span>
+              <span>{apiStatus.connected ? "Live API" : `${filteredCustomers.length.toLocaleString()} Active`}</span>
             </div>
           </div>
         </div>
@@ -189,61 +178,53 @@ ${ML_BENCHMARK_MODELS.map((m) => `- ${m.name}: ROC-AUC ${m.rocAuc} | F1 ${m.f1Sc
             className={`nav-tab-btn ${activeTab === "overview" ? "active" : ""}`}
             onClick={() => setActiveTab("overview")}
           >
-            <Activity size={15} /> Executive Overview
+            <Activity size={15} /> Overview
           </button>
 
           <button
             className={`nav-tab-btn ${activeTab === "ai-studio" ? "active" : ""}`}
             onClick={() => setActiveTab("ai-studio")}
           >
-            <Sparkles size={15} /> Live Churn Studio
-            <span className="tab-badge">XAI</span>
-          </button>
-
-          <button
-            className={`nav-tab-btn ${activeTab === "governance" ? "active" : ""}`}
-            onClick={() => setActiveTab("governance")}
-          >
-            <Cpu size={15} /> ML Benchmarking
-            <span className="tab-badge" style={{ background: "#dcfce7", color: "#15803d" }}>
-              {championModel.rocAuc} AUC
-            </span>
+            <Sparkles size={15} /> Churn Studio
+            <span className="tab-badge">AI</span>
           </button>
 
           <button
             className={`nav-tab-btn ${activeTab === "simulator" ? "active" : ""}`}
             onClick={() => setActiveTab("simulator")}
           >
-            <Sliders size={15} /> ROI & Profit Simulator
+            <Sliders size={15} /> ROI Simulator
+          </button>
+
+          <button
+            className={`nav-tab-btn ${activeTab === "governance" ? "active" : ""}`}
+            onClick={() => setActiveTab("governance")}
+          >
+            <Cpu size={15} /> ML Insights
+            <span className="tab-badge" style={{ background: "#dcfce7", color: "#15803d" }}>
+              {championModel.rocAuc} AUC
+            </span>
           </button>
 
           <button
             className={`nav-tab-btn ${activeTab === "explorer" ? "active" : ""}`}
             onClick={() => setActiveTab("explorer")}
           >
-            <Users size={15} /> Customer Explorer ({filteredCustomers.length.toLocaleString()})
+            <Users size={15} /> Customers ({filteredCustomers.length.toLocaleString()})
           </button>
 
           <button
             className={`nav-tab-btn ${activeTab === "copilot" ? "active" : ""}`}
             onClick={() => setActiveTab("copilot")}
           >
-            <Bot size={15} /> SQL & Data Copilot
-            <span className="tab-badge" style={{ background: "#e0f2fe", color: "#0369a1" }}>SQL</span>
-          </button>
-
-          <button
-            className={`nav-tab-btn ${activeTab === "pipeline" ? "active" : ""}`}
-            onClick={() => setActiveTab("pipeline")}
-          >
-            <Workflow size={15} /> ETL & Data Quality
+            <Bot size={15} /> AI Copilot
           </button>
 
           <button
             className={`nav-tab-btn ${activeTab === "powerbi" ? "active" : ""}`}
             onClick={() => setActiveTab("powerbi")}
           >
-            <BarChart3 size={15} /> Power BI Report
+            <BarChart3 size={15} /> Power BI
           </button>
         </nav>
       </div>
@@ -251,24 +232,33 @@ ${ML_BENCHMARK_MODELS.map((m) => `- ${m.name}: ROC-AUC ${m.rocAuc} | F1 ${m.f1Sc
       <main className="main-wrapper">
         <section className="hero-banner">
           <div className="hero-header">
-            <div>
+            <div style={{ flex: 1, minWidth: 0 }}>
               <span className="hero-badge-tag">
-                <Sparkles size={12} /> Verified Python Scikit-Learn Pipeline • 5-Fold Stratified CV
+                <Sparkles size={12} /> Customer Retention & Revenue Intelligence
               </span>
-              <h2 className="hero-title">Predictive Retention & Customer Lifetime Intelligence</h2>
+              <h2 className="hero-title">Predictive Retention & Lifetime Value Analytics</h2>
               <p className="hero-desc">
-                Real-time analytics across {filteredCustomers.length.toLocaleString()} unified accounts (India & Global Hubs) powered by{" "}
-                <strong>{championModel.name}</strong> (Holdout ROC-AUC {championModel.rocAuc}), local log-odds attribution, PSI drift checks, and unit-economics ROI optimization.
+                Interactive customer analytics across {filteredCustomers.length.toLocaleString()} unified India & Global accounts — featuring real-time churn scoring, cohort retention tracking, and retention ROI optimization.
               </p>
             </div>
+            <div className="hero-meta-badges">
+              <div className="hero-meta-chip">
+                <span className="hero-meta-label">Production Model</span>
+                <strong>{championModel.name}</strong>
+              </div>
+              <div className="hero-meta-chip">
+                <span className="hero-meta-label">Validation Score</span>
+                <strong>{championModel.rocAuc} ROC-AUC</strong>
+              </div>
+            </div>
           </div>
-
-          <KpiCards customers={filteredCustomers} currency={currency} formatCurrency={formatCurrency} />
         </section>
+
+        <KpiCards customers={filteredCustomers} formatCurrency={formatCurrency} />
 
         <div style={{ marginTop: 20 }}>
           {activeTab === "overview" && (
-            <OverviewDashboard customers={filteredCustomers} currency={currency} formatCurrency={formatCurrency} />
+            <OverviewDashboard customers={filteredCustomers} currency={currency} />
           )}
 
           {activeTab === "ai-studio" && (
@@ -281,8 +271,6 @@ ${ML_BENCHMARK_MODELS.map((m) => `- ${m.name}: ROC-AUC ${m.rocAuc} | F1 ${m.f1Sc
           )}
 
           {activeTab === "governance" && <ModelGovernance />}
-
-          {activeTab === "pipeline" && <PipelineArchitecture apiStatus={apiStatus} />}
 
           {activeTab === "simulator" && (
             <WhatIfSimulator customers={filteredCustomers} formatCurrency={formatCurrency} />
@@ -309,10 +297,10 @@ ${ML_BENCHMARK_MODELS.map((m) => `- ${m.name}: ROC-AUC ${m.rocAuc} | F1 ${m.f1Sc
       <footer className="app-footer">
         <div className="footer-content">
           <div>
-            <strong>CustomerPulse AI</strong> — Unified Customer Analytics & ML Churn Platform ({BUNDLE_METADATA.dataset_rows.toLocaleString()} Profiles)
+            <strong>CustomerPulse AI</strong> — Customer Analytics & Churn Intelligence ({BUNDLE_METADATA.dataset_rows.toLocaleString()} Profiles)
           </div>
           <div>
-            React 18 • Chart.js • FastAPI • Scikit-Learn (ROC-AUC {championModel.rocAuc}) • Power BI
+            React 18 • Chart.js • FastAPI • Scikit-Learn • Power BI
           </div>
         </div>
       </footer>

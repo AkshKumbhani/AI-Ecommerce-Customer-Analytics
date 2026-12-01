@@ -186,8 +186,10 @@ export default function CustomerExplorer({ customers, formatCurrency, onSelectFo
               <tr key={c.id}>
                 <td style={{ color: "#475569", fontWeight: 700 }}>#{c.id}</td>
                 <td>
-                  <strong style={{ color: "#0f172a", display: "block", fontSize: 13 }}>{c.name}</strong>
-                  <span style={{ fontSize: 11, color: "#64748b" }}>{c.email}</span>
+                  <strong style={{ color: "#0f172a", display: "block", fontSize: 12.5 }}>{c.name}</strong>
+                  <span style={{ fontSize: 10.5, color: "#64748b", display: "block", maxWidth: 165, overflow: "hidden", textOverflow: "ellipsis" }} title={c.email}>
+                    {c.email}
+                  </span>
                 </td>
                 <td>
                   <span style={{ color: "#0f172a", fontWeight: 600 }}>{c.city}</span>

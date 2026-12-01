@@ -35,7 +35,7 @@ export default function PowerBiShowcase({ customers = [], formatCurrency }) {
       </div>
 
       {/* Live Reconciled KPI Row */}
-      <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(180px, 1fr))", gap: 14, marginBottom: 24 }}>
+      <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 170px), 1fr))", gap: 14, marginBottom: 24 }}>
         <div className="kpi-card-v2 emerald" style={{ padding: 16 }}>
           <span className="kpi-label">Active Dataset Revenue</span>
           <div className="kpi-value" style={{ color: "#059669", fontSize: 22, margin: "4px 0" }}>
@@ -68,13 +68,13 @@ export default function PowerBiShowcase({ customers = [], formatCurrency }) {
 
       {/* Clean Pure White Showcase Frame */}
       <div style={{ background: "#ffffff", border: "1px solid #cbd5e1", borderRadius: 14, overflow: "hidden", boxShadow: "0 4px 20px rgba(0, 0, 0, 0.08)" }}>
-        <div style={{ background: "#f8fafc", padding: "12px 18px", display: "flex", justifyContent: "space-between", alignItems: "center", borderBottom: "1px solid #e2e8f0", flexWrap: "wrap", gap: 8 }}>
-          <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
-            <span style={{ width: 10, height: 10, borderRadius: "50%", background: "#ef4444" }}></span>
-            <span style={{ width: 10, height: 10, borderRadius: "50%", background: "#f59e0b" }}></span>
-            <span style={{ width: 10, height: 10, borderRadius: "50%", background: "#10b981" }}></span>
-            <span style={{ marginLeft: 6, fontSize: 12.5, color: "#475569", fontWeight: 700 }}>
-              AI_Ecommerce_Customer_Analytics.pbix — Power BI Desktop Preview
+        <div style={{ background: "#f8fafc", padding: "12px 14px", display: "flex", justifyContent: "space-between", alignItems: "center", borderBottom: "1px solid #e2e8f0", flexWrap: "wrap", gap: 8 }}>
+          <div style={{ display: "flex", alignItems: "center", gap: 8, minWidth: 0, flex: "1 1 200px" }}>
+            <span style={{ width: 10, height: 10, borderRadius: "50%", background: "#ef4444", flexShrink: 0 }}></span>
+            <span style={{ width: 10, height: 10, borderRadius: "50%", background: "#f59e0b", flexShrink: 0 }}></span>
+            <span style={{ width: 10, height: 10, borderRadius: "50%", background: "#10b981", flexShrink: 0 }}></span>
+            <span style={{ marginLeft: 4, fontSize: 12, color: "#475569", fontWeight: 700, overflowWrap: "anywhere", wordBreak: "break-word" }}>
+              Power BI Executive Report (.pbix)
             </span>
           </div>
           <span className="tab-badge" style={{ background: "#fef3c7", color: "#b45309" }}>
