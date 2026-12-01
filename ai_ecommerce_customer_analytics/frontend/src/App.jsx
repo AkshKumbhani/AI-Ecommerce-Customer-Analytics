@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useMemo } from "react";
+import React, { useState, useEffect, useMemo, useRef } from "react";
 import "./App.css";
 import {
   Chart as ChartJS,
@@ -23,6 +23,8 @@ import {
   Globe,
   Cpu,
   Download,
+  ChevronDown,
+  Check,
 } from "lucide-react";
 
 import { ENTERPRISE_CUSTOMERS, CURRENCIES, BUNDLE_METADATA, ML_BENCHMARK_MODELS } from "./mockData";
@@ -48,6 +50,61 @@ ChartJS.register(
   Filler,
   Title
 );
+
+function HeaderDropdown({ icon, value, options, onChange, align = "left", ariaLabel }) {
+  const [open, setOpen] = useState(false);
+  const ref = useRef(null);
+
+  useEffect(() => {
+    const handleOutside = (e) => {
+      if (ref.current && !ref.current.contains(e.target)) setOpen(false);
+    };
+    document.addEventListener("mousedown", handleOutside);
+    return () => document.removeEventListener("mousedown", handleOutside);
+  }, []);
+
+  const current = options.find((o) => o.value === value) || options[0];
+
+  return (
+    <div ref={ref} className="custom-dropdown-wrap">
+      <button
+        type="button"
+        onClick={() => setOpen((o) => !o)}
+        className={`custom-dropdown-btn ${open ? "open" : ""}`}
+        aria-label={ariaLabel}
+        aria-expanded={open}
+      >
+        <span className="custom-dropdown-left">
+          {icon}
+          <span className="custom-dropdown-label">{current.short}</span>
+        </span>
+        <ChevronDown size={13} className={`custom-dropdown-chevron ${open ? "rotated" : ""}`} />
+      </button>
+
+      {open && (
+        <div className={`custom-dropdown-menu align-${align}`}>
+          {options.map((opt) => {
+            const active = opt.value === value;
+            return (
+              <button
+                key={opt.value}
+                type="button"
+                onClick={() => {
+                  onChange(opt.value);
+                  setOpen(false);
+                }}
+                className={`custom-dropdown-item ${active ? "active" : ""}`}
+              >
+                <span>{opt.label}</span>
+                {active && <Check size={13} color="#2563eb" />}
+              </button>
+            );
+          })}
+        </div>
+      )}
+    </div>
+  );
+}
 
 export default function App() {
   const [activeTab, setActiveTab] = useState("overview");
@@ -80,6 +137,18 @@ export default function App() {
 
   const championModel =
     ML_BENCHMARK_MODELS.find((m) => m.status === "Production Champion") || ML_BENCHMARK_MODELS[0];
+
+  const marketOptions = [
+    { value: "All", short: `All (${BUNDLE_METADATA.dataset_rows.toLocaleString()})`, label: `All Markets (${BUNDLE_METADATA.dataset_rows.toLocaleString()})` },
+    { value: "India", short: `India (${BUNDLE_METADATA.india_rows.toLocaleString()})`, label: `India Hubs (${BUNDLE_METADATA.india_rows.toLocaleString()})` },
+    { value: "Global", short: `Global (${BUNDLE_METADATA.global_rows.toLocaleString()})`, label: `Global Hubs (${BUNDLE_METADATA.global_rows.toLocaleString()})` },
+  ];
+
+  const currencyOptions = Object.keys(CURRENCIES).map((k) => ({
+    value: k,
+    short: CURRENCIES[k].short,
+    label: CURRENCIES[k].label,
+  }));
 
   const handleDownloadExecutiveReport = () => {
     const totalRev = filteredCustomers.reduce((a, c) => a + c.total_spend, 0);
@@ -126,45 +195,33 @@ ${ML_BENCHMARK_MODELS.map((m) => `- ${m.name}: ROC-AUC ${m.rocAuc} | F1 ${m.f1Sc
           </div>
 
           <div className="header-controls">
-            <div style={{ display: "flex", alignItems: "center", gap: 6 }}>
-              <Users size={14} color="#64748b" />
-              <select
-                className="currency-select"
-                value={selectedRegion}
-                onChange={(e) => setSelectedRegion(e.target.value)}
-                aria-label="Market Scope"
-              >
-                <option value="All">All Markets ({BUNDLE_METADATA.dataset_rows.toLocaleString()})</option>
-                <option value="India">India Hubs ({BUNDLE_METADATA.india_rows.toLocaleString()})</option>
-                <option value="Global">Global Hubs ({BUNDLE_METADATA.global_rows.toLocaleString()})</option>
-              </select>
-            </div>
+            <HeaderDropdown
+              icon={<Users size={13} color="#2563eb" />}
+              value={selectedRegion}
+              options={marketOptions}
+              onChange={setSelectedRegion}
+              align="left"
+              ariaLabel="Market Scope"
+            />
 
-            <div style={{ display: "flex", alignItems: "center", gap: 6 }}>
-              <Globe size={14} color="#64748b" />
-              <select
-                className="currency-select"
-                value={selectedCurrency}
-                onChange={(e) => setSelectedCurrency(e.target.value)}
-                aria-label="Currency"
-              >
-                {Object.keys(CURRENCIES).map((curr) => (
-                  <option key={curr} value={curr}>
-                    {CURRENCIES[curr].label}
-                  </option>
-                ))}
-              </select>
-            </div>
+            <HeaderDropdown
+              icon={<Globe size={13} color="#2563eb" />}
+              value={selectedCurrency}
+              options={currencyOptions}
+              onChange={setSelectedCurrency}
+              align="right"
+              ariaLabel="Currency"
+            />
 
             <button
               onClick={handleDownloadExecutiveReport}
-              className="control-pill"
-              style={{ color: "#1d4ed8", borderColor: "#93c5fd", background: "#eff6ff" }}
+              className="control-pill header-action-pill"
+              style={{ color: "#1d4ed8", borderColor: "#93c5fd", background: "#eff6ff", justifyContent: "center" }}
             >
               <Download size={13} /> Report
             </button>
 
-            <div className="hero-status-pill">
+            <div className="hero-status-pill header-action-pill" style={{ justifyContent: "center" }}>
               <span className="status-dot-pulse" />
               <span>{apiStatus.connected ? "Live API" : `${filteredCustomers.length.toLocaleString()} Active`}</span>
             </div>
@@ -234,7 +291,7 @@ ${ML_BENCHMARK_MODELS.map((m) => `- ${m.name}: ROC-AUC ${m.rocAuc} | F1 ${m.f1Sc
           <div className="hero-header">
             <div style={{ flex: 1, minWidth: 0 }}>
               <span className="hero-badge-tag">
-                <Sparkles size={12} /> Customer Retention & Revenue Intelligence
+                <Sparkles size={12} /> AI Retention Intelligence
               </span>
               <h2 className="hero-title">Predictive Retention & Lifetime Value Analytics</h2>
               <p className="hero-desc">

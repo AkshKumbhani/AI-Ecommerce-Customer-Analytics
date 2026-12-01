@@ -3,11 +3,11 @@
 import analyticsBundle from "./data/analytics_bundle.json";
 
 export const CURRENCIES = {
-  INR: { symbol: "₹", rate: 1, label: "INR (₹) - India (Base)" },
-  USD: { symbol: "$", rate: 0.012, label: "USD ($) - United States" },
-  EUR: { symbol: "€", rate: 0.011, label: "EUR (€) - Europe" },
-  GBP: { symbol: "£", rate: 0.0095, label: "GBP (£) - United Kingdom" },
-  SGD: { symbol: "S$", rate: 0.016, label: "SGD (S$) - Singapore" },
+  INR: { symbol: "₹", rate: 1, short: "INR (₹)", label: "INR (₹) — India" },
+  USD: { symbol: "$", rate: 0.012, short: "USD ($)", label: "USD ($) — United States" },
+  EUR: { symbol: "€", rate: 0.011, short: "EUR (€)", label: "EUR (€) — Europe" },
+  GBP: { symbol: "£", rate: 0.0095, short: "GBP (£)", label: "GBP (£) — United Kingdom" },
+  SGD: { symbol: "S$", rate: 0.016, short: "SGD (S$)", label: "SGD (S$) — Singapore" },
 };
 
 export const CHANNELS = [
